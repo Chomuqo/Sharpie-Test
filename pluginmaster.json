@@ -4,7 +4,7 @@
     "Name": "Sharpie Test",
     "InternalName": "SharpieTest",
     "AssemblyVersion": "0.1.4.7",
-    "Description": "Unofficial test build based on Shia’s Sharpie. Disable the original first. Automatic sync contacts the original Sharpie service on Supabase even when the window is closed. It sends a saved plugin token, hashed character and nearby pair IDs derived from names and home worlds, sync versions, and cropped ink with target and placement metadata. Linked Sharpie users can see marks. This build keeps local texture paths and skin images on your PC. See Sync info in /sharpie.",
+    "Description": "Older test build. Disable Studio before enabling this version. Automatic sync shares character and nearby pair IDs, a plugin token and placed stamps through the Sharpie service while logged in, even with the window closed. Local skin files and paths stay on your PC. Use Studio for incoming permission controls.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
     "Tags": [
@@ -25,11 +25,11 @@
     "Changelog": "New studio layout, 13 shared marks per body, provider indicators and private local texture paths."
   },
   {
-    "Author": "Shia (original), mendeko (test build)",
+    "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.0.1",
-    "Description": "Unofficial test build based on Shia’s Sharpie. Disable Sharpie and Sharpie Test first. Incoming marks ask first on your client. Studio compression requires compatible receivers. Export only your own skin for personal use. Automatic sync contacts the original Sharpie service on Supabase even when the window is closed. It sends a saved plugin token, hashed character and nearby pair IDs derived from names and home worlds, sync versions, and cropped ink with target and placement metadata. Linked Sharpie users can see marks. This build keeps local texture paths and skin images on your PC. See Access in /sharpie.",
+    "AssemblyVersion": "0.2.1.0",
+    "Description": "Draw or import art, pick a painting target and place your stamp. Choose who can mark you in Access. Nearby Sharpie users paired through Lightless or PlayerSync can see shared marks. Automatic sync sends character and pair identifiers, stamp artwork and placement details even with the window closed. Your skin files and paths stay on your PC. Approvals control your own view. Disable other Sharpie versions before enabling Studio. Use /sharpie to open.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
     "Tags": [
@@ -45,9 +45,9 @@
     "Punchline": "Draw, layer and wear marks. Automatic sync with nearby Sharpie pairs.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.1.zip",
-    "LastUpdate": 1798307460,
-    "Changelog": "Reserves unique filenames for concurrent skin exports and gives each Penumbra copy a matching numbered name. Includes the new editor, local permissions and lossless stamp compression. Disable other Sharpie versions first."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0.zip",
+    "LastUpdate": 1798310499,
+    "Changelog": "New color wheel and saved inks, rotation and optional mouse shortcuts in Draw, request pop-ups with a gentle sound, and a collapsible Marks list with you first. Access controls your view. Check your pair through Lightless or PlayerSync."
   }
 ]
