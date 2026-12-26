@@ -28,7 +28,7 @@
     "Author": "Shia (original), mendeko (test build)",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.0.0",
+    "AssemblyVersion": "0.2.0.1",
     "Description": "Unofficial test build based on Shia’s Sharpie. Disable Sharpie and Sharpie Test first. Incoming marks ask first on your client. Studio compression requires compatible receivers. Export only your own skin for personal use. Automatic sync contacts the original Sharpie service on Supabase even when the window is closed. It sends a saved plugin token, hashed character and nearby pair IDs derived from names and home worlds, sync versions, and cropped ink with target and placement metadata. Linked Sharpie users can see marks. This build keeps local texture paths and skin images on your PC. See Access in /sharpie.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -45,9 +45,9 @@
     "Punchline": "Draw, layer and wear marks. Automatic sync with nearby Sharpie pairs.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.0.zip",
-    "LastUpdate": 1798307229,
-    "Changelog": "New quill interface, layers, image import, design library, skin-tone paper, pair indicators, local approvals and mark removal, personal PMP copies and lossless stamp compression. Disable other Sharpie versions first."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.0.1.zip",
+    "LastUpdate": 1798307460,
+    "Changelog": "Reserves unique filenames for concurrent skin exports and gives each Penumbra copy a matching numbered name. Includes the new editor, local permissions and lossless stamp compression. Disable other Sharpie versions first."
   }
 ]
