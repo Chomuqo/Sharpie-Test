@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
     "LastUpdate": 1798315945,
     "Changelog": "Restores the quill icon after installing or updating Sharpie Studio.",
-    "TestingAssemblyVersion": "0.2.2.2",
+    "TestingAssemblyVersion": "0.2.2.3",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.2-dist.zip",
-    "TestingChangelog": "Rebind placement shortcuts in Draw > Controls. Includes the shorter description and pinned quill icon. Uses your Studio settings and live sync. New shortcuts save separately."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.3-dist.zip",
+    "TestingChangelog": "Testing only. Choose from eight louder request alerts. Edit or reset Access rules for offline players. Both shortcut switches control the same setting. While aiming, Studio tries to prevent conflicting game inputs. The 13 shared drops show your marks in turquoise and others’ in pink."
   }
 ]
