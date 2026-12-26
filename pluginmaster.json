@@ -1,30 +1,5 @@
 [
   {
-    "Author": "Shia (original), mendeko (test build)",
-    "Name": "Sharpie Test",
-    "InternalName": "SharpieTest",
-    "AssemblyVersion": "0.1.4.7",
-    "Description": "Older test build. Disable Studio before enabling this version. Automatic sync shares character and nearby pair IDs, a plugin token and placed stamps through the Sharpie service while logged in, even with the window closed. Local skin files and paths stay on your PC. Use Studio for incoming permission controls.",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
-    "Tags": [
-      "ui",
-      "roleplay",
-      "utility"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "Punchline": "Draw on a character. Automatic sync shares marks with nearby Sharpie pairs.",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.7.zip",
-    "LastUpdate": 1798305426,
-    "Changelog": "New studio layout, 13 shared marks per body, provider indicators and private local texture paths."
-  },
-  {
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
