@@ -15,11 +15,20 @@ Draw a design or import an image, then place it on your character or a nearby fr
 2. In `/xlplugins`, disable any older **Sharpie** or **Sharpie Test** installation. Install or update **Sharpie Studio** by **Mendeko**.
 3. Open `/sharpie`, choose **Painting target**, then draw and press **Stamp**. Click to place. Press **Esc** to finish.
 
-### Sharing
+### Sharing & Privacy
 
-Studio syncs automatically while you're logged in, even with its window closed. Paired players using Lightless or PlayerSync and Sharpie can see stamps. The sync service receives a plugin token, character and pair IDs, update versions, stamp artwork and placement details. Your skin files, local paths and saved designs stay on your PC.
+Sharpie automatically shares your stamps with nearby Sharpie users paired through Lightless or PlayerSync.
 
-**Access** controls what appears on your screen. Other players may see a mark before you approve it. Disable Studio to stop syncing.
+- Your skin files, file paths and saved designs stay on your PC.
+- Manage who can stamp you through the **Access** tab. These settings control what you see locally.
+- Syncing continues while logged in, even when the window is closed. Disable Sharpie to stop syncing.
+
+<details>
+<summary>What information is shared?</summary>
+
+The sync service receives a plugin token, character and pair IDs, update versions, stamp artwork and placement information. Other players may see stamps before you approve them.
+
+</details>
 
 ### Help improve Sharpie
 
