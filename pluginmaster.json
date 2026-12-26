@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "Shia (original), mendeko (test build)",
+    "Name": "Sharpie Test",
+    "InternalName": "SharpieTest",
+    "AssemblyVersion": "0.1.4.3",
+    "Description": "Test build by mendeko based on Shia’s Sharpie. Disable the original before loading. Client-side overlay. Clones a nearby player's bound skin diffuse, stamps it, and swaps only that character when the texture is not shared. Nearby PlayerSync pairs who also run Sharpie can receive the stamp through Sharpie's own server. Clear, redraw, zone change, and unload restore the original. Nothing is written to Penumbra and nothing is sent to the game server.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
+    "Tags": [
+      "ui",
+      "roleplay",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Unofficial hover and alignment test. Disable Sharpie first.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.3.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.3.zip",
+    "LastUpdate": 1798301860
+  }
+]
