@@ -3,7 +3,7 @@
     "Author": "Shia (original), mendeko (test build)",
     "Name": "Sharpie Test",
     "InternalName": "SharpieTest",
-    "AssemblyVersion": "0.1.4.4",
+    "AssemblyVersion": "0.1.4.5",
     "Description": "Test build by mendeko based on Shia’s Sharpie. Disable the original before loading. Client-side overlay. Clones a nearby player's bound skin diffuse, stamps it, and swaps only that character when the texture is not shared. Nearby PlayerSync pairs who also run Sharpie can receive the stamp through Sharpie's own server. Clear, redraw, zone change, and unload restore the original. Nothing is written to Penumbra and nothing is sent to the game server.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -19,9 +19,9 @@
     "LoadPriority": 0,
     "Punchline": "Unofficial hover and alignment test. Disable Sharpie first.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.4.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.4.zip",
-    "LastUpdate": 1798302845,
-    "Changelog": "Use the same projected triangles for hover and baking. Reconstruct the skeleton rest pose. Hold Shift during placement to inspect the mesh."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.5.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieTest-0.1.4.5.zip",
+    "LastUpdate": 1798303338,
+    "Changelog": "Restore combined camera projection. Reduce ink bleed between overlapping surfaces. Use projected depth and character-specific model paths. Hold Shift during placement to inspect the mesh."
   }
 ]
