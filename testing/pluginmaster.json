@@ -3,8 +3,8 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio Testing",
     "InternalName": "SharpieStudioTesting",
-    "AssemblyVersion": "0.2.2.0",
-    "Description": "Testing build with separate settings. Disable other Sharpie versions before installing. Open /sharpie and choose Draw, then Controls to rebind a shortcut. Review Access again in Testing. Approvals control your own view. This build uses the live Sharpie service. Nearby players paired through Lightless or PlayerSync can see shared marks. Automatic sync sends a plugin token, character and pair identifiers, stamp artwork and placement details even with the window closed. Your skin files and paths stay on your PC.",
+    "AssemblyVersion": "0.2.2.1",
+    "Description": "Draw or import a design and stamp it on yourself or a friend. Open with /sharpie.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
     "Tags": [
@@ -17,12 +17,12 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "Punchline": "Try new placement controls. Disable Sharpie Studio first. Live sync is on.",
+    "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/519bb53c77fe72a5985fae47547672853e7ca64d/studio-icon.png",
+    "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudioTesting-0.2.2.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudioTesting-0.2.2.0-dist.zip",
-    "LastUpdate": 1798316352,
-    "Changelog": "Rebind placement shortcuts with a click. Use keys, mouse buttons or the wheel. Adds wheel input from the game, duplicate checks and on-screen feedback. Restores the quill icon after installation."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudioTesting-0.2.2.1-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudioTesting-0.2.2.1-dist.zip",
+    "LastUpdate": 1798318452,
+    "Changelog": "Shorter installer description and a fixed link to the quill icon."
   }
 ]

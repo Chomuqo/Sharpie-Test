@@ -1,6 +1,6 @@
-# Sharpie Studio Testing 0.2.2.0
+# Sharpie Studio Testing 0.2.2.1
 
-Try the new controls and the restored quill icon. The [official release](../README.md) stays separate.
+Draw or import a design and stamp it on yourself or a friend. Open with `/sharpie`. The [official release](../README.md) stays separate.
 
 ## Switch to Testing
 
@@ -14,6 +14,8 @@ Try the new controls and the restored quill icon. The [official release](../READ
 3. In `/xlplugins`, install **Sharpie Studio Testing** by **Mendeko**. Open `/sharpie` and review **Access**. Testing starts with its own permissions, shortcuts, favorites and design library.
 
 **Testing uses the live Sharpie service.** Nearby pairs can see your stamps. To switch back, disable **Sharpie Studio Testing** before re-enabling **Sharpie Studio**.
+
+If the quill still shows as a question mark after updating, fully exit FFXIV and reopen it to refresh Dalamud’s icon cache.
 
 ## Placement controls
 
@@ -32,6 +34,8 @@ Shortcuts adjust your stamp only during placement with the cursor in the game wo
 
 To try the controls, draw a mark, click **Stamp** and move your cursor out of the window. Watch the size and angle near your cursor. You can adjust them before clicking a character. Press **Esc** to finish without placing a stamp.
 
-[Plugin ZIP](SharpieStudioTesting-0.2.2.0-dist.zip) · [Matching source and build instructions](SharpieStudioTesting-0.2.2.0-source.zip) · [Checksums](SHA256SUMS)
+[Plugin ZIP](SharpieStudioTesting-0.2.2.1-dist.zip) · [Matching source and build instructions](SharpieStudioTesting-0.2.2.1-source.zip) · [Checksums](SHA256SUMS)
+
+[Previous testing build and source](https://github.com/mendeko/Sharpie-Test/tree/519bb53c77fe72a5985fae47547672853e7ca64d/testing)
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)
