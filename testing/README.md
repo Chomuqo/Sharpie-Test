@@ -1,49 +1,31 @@
-# Sharpie Studio · Testing 0.2.2.3
+# Sharpie Studio · Testing 0.2.2.6
 
 Draw or import a design and stamp it on yourself or a friend. Open with `/sharpie`.
 
-## What to try in testing
+## Update together
 
-- **Access** lets you edit a saved rule or reset it to your default, even when the player is offline. **Always block** prevents marks from appearing on your screen. **Use default** clears their rule. Older rules may show a short ID until you see the player again in Access.
-- **Request alerts** are louder. Start at a low volume and try one of eight sounds, including Quill sweep, Ink bubbles and Star glint.
-- **Shortcuts** in the header and **Draw → Controls** switch together. While aiming, Studio tries to keep placement shortcuts from triggering game actions. FFXIV or other plugins may still respond.
-- **Marks** shows the selected body’s 13 shared slots. Turquoise drops are yours. Pink drops belong to other players.
+Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.6**. Keep other copies of Sharpie disabled.
 
-## Update through Dalamud
+Sync starts automatically. You and your friends need this build to see each other. The official build, older tests and the separate **Sharpie Studio Testing** plugin use different services.
 
-1. In `/xlplugins`, use **Sharpie Studio** by Mendeko. If the separate **Sharpie Studio Testing** plugin is installed, disable it first. Only one plugin can use `/sharpie`.
-2. Enable plugin testing in Dalamud. Right-click **Sharpie Studio** and check **Receive plugin testing versions**. Close and reopen `/xlplugins` if it was already checked.
-3. Apply the update to **0.2.2.3**. Open `/sharpie` to see the testing version in the window title. The normal repository URL stays the same.
+## Who sees my stamps?
 
-This build uses your Studio access rules, designs and live sync. New shortcuts are saved separately, leaving the original placement file intact. The standalone testing plugin has its own settings. Unchecking testing stops future test updates. It does not immediately downgrade the installed version. To return to the stable channel without reinstalling, wait for a newer official version. Avoid resetting plugin data.
+With **Ask first**, only the artist and recipient see a pending request. The artist gets a reply when you decide.
 
-Use the same [repository URL](../README.md#install-in-dalamud) as the official build.
+- **Accept** shares the stamp with nearby testers paired with both players through PlayerSync or Lightless.
+- **Decline** removes it. Use **Marks** to remove an accepted stamp later.
+- **Access** lets you set a default, edit individual rules and turn off automatic sync. Blocks carry over. Review past approvals before allowing someone again.
 
-## Placement controls
+The 13 slots include pending stamps. Pending requests expire after 15 minutes. Shared stamps last up to two hours and clear sooner if the artist or recipient disconnects or loses pairing. Saving a separate copy requires permission. Start low when trying the eight louder alerts.
 
-In **Draw → Controls**, click the binding beside an action. Press a key, click the middle or a side mouse button, or scroll the wheel. You can hold Alt, Ctrl or Shift while doing this. Press **Esc** to cancel or right-click a binding to clear it.
+## Testing notes
 
-| Action | Default |
-| --- | --- |
-| Shrink or enlarge | `[` or `]` |
-| Rotate | `,` or `.` |
-| Resize with the wheel | Alt + wheel |
-| Rotate with the wheel | Ctrl + wheel |
-| Rotate by 1° | Ctrl + Shift + wheel |
-| Inspect the mesh | Hold Shift |
+Test with trusted friends. The first installation to connect claims the character for this test. Keep your settings on the original PC. Resetting plugin data or switching PCs can interrupt access. This test cannot verify ownership of a game account.
 
-The **Shortcuts** switch at the top and the smaller one in **Draw → Controls** share one saved setting. It starts on. Switch it off to use the size and rotation sliders while keeping your bindings. Left-click still stamps and right-click or Esc still finishes.
+Studio sends a connection key, character and nearby pair IDs, cropped art, placement and approval details while enabled. Closing the window leaves sync running. Skin files, paths and the design library stay on your PC.
 
-While you aim in the game world, Studio tries to reserve your placement clicks and exact shortcuts. Unassigned inputs, including ordinary scrolling with the default bindings, pass through. Text entry, UI interaction and focus loss pause the override. FFXIV and plugins that read inputs independently may still react. Studio leaves other plugins’ settings alone.
+[Testing ZIP](SharpieStudio-0.2.2.6-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.6-source.zip) · [Checksums](SHA256SUMS)
 
-[Testing ZIP](SharpieStudio-0.2.2.3-dist.zip) · [Matching source and build instructions](SharpieStudio-0.2.2.3-source.zip) · [Checksums](SHA256SUMS)
-
-Previous test 0.2.2.2 · [ZIP](SharpieStudio-0.2.2.2-dist.zip) · [Source](SharpieStudio-0.2.2.2-source.zip)
-
-### Standalone testing 0.2.2.1
-
-The [separate feed](pluginmaster.json) still works for existing installations of **Sharpie Studio Testing**. It has its own settings and uses live sync. The checkbox on **Sharpie Studio** uses the regular repository above. Keep only one plugin enabled.
-
-[Standalone ZIP](SharpieStudioTesting-0.2.2.1-dist.zip) · [Standalone source](SharpieStudioTesting-0.2.2.1-source.zip) · [Previous builds](https://github.com/mendeko/Sharpie-Test/tree/f2c776a83d6c3f5b2991b0ad3db5c64d35b82e74/testing)
+[Previous test 0.2.2.3](SharpieStudio-0.2.2.3-dist.zip) · [Previous source](SharpieStudio-0.2.2.3-source.zip)
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)
