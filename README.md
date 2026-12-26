@@ -29,6 +29,7 @@ Sharpie automatically shares your stamps with nearby Sharpie users paired throug
 The sync service receives a plugin token, character and pair IDs, update versions, stamp artwork and placement information. Other players may see stamps before you approve them.
 
 </details>
+
 ### Help improve Sharpie
 
 Want to add something to Sharpie Studio? [Suggest an improvement](https://github.com/mendeko/Sharpie-Test/issues/new?title=Idea+for+Sharpie+Studio+%E2%80%94+&body=%23%23%23+What+would+you+like+to+add+or+improve%3F%0A%0A%0A%23%23%23+How+would+this+help+someone+using+Sharpie%3F%0A%0A%0A%23%23%23+Would+you+like+to+work+on+it+yourself%3F+%28optional%29%0A%0A) before you start a new feature so we can talk it through together.
