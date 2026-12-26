@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
     "LastUpdate": 1798315945,
     "Changelog": "Restores the quill icon after installing or updating Sharpie Studio.",
-    "TestingAssemblyVersion": "0.2.2.3",
+    "TestingAssemblyVersion": "0.2.2.6",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.3-dist.zip",
-    "TestingChangelog": "Testing only. Choose from eight louder request alerts. Edit or reset Access rules for offline players. Both shortcut switches control the same setting. While aiming, Studio tries to prevent conflicting game inputs. The 13 shared drops show your marks in turquoise and others’ in pink."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.6-dist.zip",
+    "TestingChangelog": "Automatic sync on the new test server. Update together. Only you and the artist see a pending stamp. Approve to share it with nearby mutual pairs, or decline to remove it. The artist gets a reply. Blocks carry over. Review previous permissions in Access. Louder alerts and faster syncing."
   }
 ]
