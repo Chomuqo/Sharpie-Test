@@ -40,9 +40,9 @@ Found a bug? [Report it here](https://github.com/mendeko/Sharpie-Test/issues/new
 
 Independent builds and forks are welcome and remain unofficial. A change becomes official when Mendeko reviews it, accepts it and publishes it through the [Sharpie Studio feed](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/pluginmaster.json).
 
-**Studio 0.2.1.0**
+**Studio 0.2.1.1**
 
-[Plugin ZIP](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-dist.zip) · [Matching source and build instructions](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-source.zip) · [SHA-256 checksums](SHA256SUMS)
+[Plugin ZIP](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip) · [Matching source and build instructions](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-source.zip) · [SHA-256 checksums](SHA256SUMS)
 
 ---
 

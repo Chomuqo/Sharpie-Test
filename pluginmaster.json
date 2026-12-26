@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.1.0",
+    "AssemblyVersion": "0.2.1.1",
     "Description": "Draw or import art, pick a painting target and place your stamp. Choose who can mark you in Access. Nearby Sharpie users paired through Lightless or PlayerSync can see shared marks. Automatic sync sends character and pair identifiers, stamp artwork and placement details even with the window closed. Your skin files and paths stay on your PC. Approvals control your own view. Disable other Sharpie versions before enabling Studio. Use /sharpie to open.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Draw, layer and wear marks. Automatic sync with nearby Sharpie pairs.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-dist.zip",
-    "LastUpdate": 1798310499,
-    "Changelog": "New color wheel and saved inks, rotation and optional mouse shortcuts in Draw, request pop-ups with a gentle sound, and a collapsible Marks list with you first. Access controls your view. Check your pair through Lightless or PlayerSync."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
+    "LastUpdate": 1798315945,
+    "Changelog": "Restores the quill icon after installing or updating Sharpie Studio."
   }
 ]
