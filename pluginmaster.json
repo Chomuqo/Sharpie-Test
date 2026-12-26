@@ -45,8 +45,8 @@
     "Punchline": "Draw, layer and wear marks. Automatic sync with nearby Sharpie pairs.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.0-dist.zip",
     "LastUpdate": 1798310499,
     "Changelog": "New color wheel and saved inks, rotation and optional mouse shortcuts in Draw, request pop-ups with a gentle sound, and a collapsible Marks list with you first. Access controls your view. Check your pair through Lightless or PlayerSync."
   }
