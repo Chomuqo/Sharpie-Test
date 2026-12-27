@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
     "LastUpdate": 1798315945,
     "Changelog": "Restores the quill icon after installing or updating Sharpie Studio.",
-    "TestingAssemblyVersion": "0.2.2.13",
+    "TestingAssemblyVersion": "0.2.2.14",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.13-dist.zip",
-    "TestingChangelog": "Aim at exposed skin and look for Face or Body beside the cursor. Smaller stamps fit cheeks and foreheads. Hair and ordinary clothes block placement. Body under fabric targets the skin beneath supported sheer outfits. Update both players for face stamps."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.14-dist.zip",
+    "TestingChangelog": "Restores body stamping from 0.2.2.12. Face stamping is off. Update normally and keep your settings."
   }
 ]
