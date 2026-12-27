@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.2.0-dist.zip",
     "LastUpdate": 1798337115,
     "Changelog": "Create stamps with Advanced colors and a live brush preview. Manage individual permissions, choose from eight alerts and clear your marks in one place. Sharing now uses Cloudflare. Update both players and review Access after upgrading.",
-    "TestingAssemblyVersion": "0.2.3.0",
+    "TestingAssemblyVersion": "0.2.3.1",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.3.0-dist.zip",
-    "TestingChangelog": "Open /sharpie and choose offline or test sync for each character. Both players need this testing update for sharing. Ask before aiming or sampling skin tone. Choose who can see approved marks in Access. Old approvals need review."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.3.1-dist.zip",
+    "TestingChangelog": "Clearer privacy wording in the welcome screen and Access. See how Sharpie matches you with friends, what sync shares and how to work offline. Your settings and permissions stay the same."
   }
 ]

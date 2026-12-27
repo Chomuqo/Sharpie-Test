@@ -20,20 +20,30 @@ Draw a design or import an image, then place it on your character or a nearby fr
 - Preview your brush size and open **Advanced colors** from the right edge of the canvas.
 - Choose an alert sound in **Access**, manage saved permissions and review requests. After upgrading from 0.2.1.1, check any rules you used to allow automatically. They may now ask you first.
 - Use **Marks → Clear all** to remove marks on yourself. Locked marks stay unless you include them.
-- **Official 0.2.2.0** and **testing 0.2.2.14** use the same body stamping tools and Cloudflare service. Players on 0.2.1.1 must update to share with this version. Save your drawing in **Library** before updating and keep your plugin data.
+- Save your drawing in **Library** before updating and keep your plugin data. Players on 0.2.1.1 must update to share with this version.
 
 ### Sharing & Privacy
 
-Sharpie connects automatically when you log in. **Access → Automatic sync** lets you work locally. Closing the window leaves sync running.
+Sharpie uses your character’s name and home world to create a matching code on your PC. This helps Sharpie recognize you and remember your permissions.
 
-- Requests stay between the artist and recipient until approved. Your rules can approve them automatically. After approval, other nearby Sharpie users paired with both people can see the mark. Each character has 13 spots, including pending requests.
-- Your full skin files, paths and saved designs stay on your PC. Sharing sends a connection key, character and nearby pair IDs, cropped artwork, placement and approval details.
-- Your first connection links the character to this installation. Sharpie relies on player-reported identities and pairings and cannot verify FFXIV account ownership. Use it with people you trust. Resetting plugin data or changing PCs can interrupt access.
+When you connect, Sharpie sends that code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Sharpie processes skin textures and sampled skin tones on your PC. Pictures you import become part of the artwork when you stamp them.
+
+Pending artwork expires after 15 minutes. Approved shared marks last up to two hours and clear sooner if the artist or wearer disconnects or their pairing ends. Removing a mark leaves any separately saved copies intact.
+
+**Official 0.2.2.0** connects automatically when you log in. Turn off **Access → Automatic sync** to work offline. The artist and wearer see pending artwork. After approval, nearby players paired with both can see the mark. Your rules can approve requests automatically. Each character has 13 spots, including pending requests.
+
+**[Testing 0.2.3.1](testing/README.md#privacy--data-handling)** starts offline for each new character. You choose who can paint you and who can see your marks. Turn on **Access → Privacy mode** to disconnect. Testing 0.2.3.0 and 0.2.3.1 share a separate service.
+
+In both versions, closing the window leaves enabled sync running.
 
 <details>
-<summary>How long are shared marks kept?</summary>
+<summary>Technical details</summary>
 
-The service keeps a key fingerprint and character ID for reconnection. Pending requests expire after 15 minutes. Approved marks expire after two hours or sooner when the connection or pairing ends. A player may save a personal skin copy only if the artist allows it. Withdrawing a mark cannot erase a copy already saved.
+- **Matching.** Sharpie uses SHA-256 to turn a character’s name and home world into a repeatable code. Someone who knows both can recognize the code and may be able to tell when you’re online. The service relies on player-reported characters and pairings. It cannot verify game account ownership.
+- **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key so it can recognize returning players. Changing PCs or resetting plugin data can interrupt access.
+- **Artwork.** Sharpie uses an encrypted WebSocket to send cropped stamp artwork, placement and texture dimensions, approval decisions and permission to keep a mark. The service processes that data to deliver stamps. For 24 hours after placement, it keeps the stamp code and the artist’s matching code to prevent duplicate submissions.
+- **Nearby pairs.** Official sends matching codes for nearby players paired through PlayerSync or Lightless. Testing compares temporary codes locally and sends matches with their permissions for that session. See the [testing privacy guide](testing/README.md#privacy--data-handling) for the approval and visibility settings.
+- **Local processing.** Sharpie reads local skin textures to display stamps. The skin tone sample helps you preview colors on the drawing board. Skin texture pixels, the sample and file paths stay out of the stamp. Sharpie’s PMP exporter lets you keep another artist’s work on your own eligible skin with their permission.
 
 </details>
 
