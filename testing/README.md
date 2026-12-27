@@ -1,58 +1,36 @@
-# Sharpie Studio · Testing 0.2.2.15
+# Sharpie Studio · Testing 0.2.3.0
 
-Draw or import a design and stamp it on yourself or a friend. Open with `/sharpie`.
-
-## Open Studio when you want it
-
-Studio starts closed and stays off the title screen. Once your character is in the world, type `/sharpie` to show it. The window keeps its last layout, collapsed or expanded. Type the command again or click **X** to close it. Logging out closes Studio until you use the command again.
-
-Area loading screens temporarily hide Studio. Automatic sync and the stamp alerts you chose in **Access** still work in game while the editor is closed. Save any current drawing to **Library** before updating.
+Open `/sharpie` in game. Choose **Stay offline** to draw and stamp yourself, or **Enable test sync** to share with friends. Each character starts offline. Change your choice under **Access → Privacy mode**. Closing Studio leaves enabled sync running.
 
 ## Get the update
 
-Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.15**. Keep other copies of Sharpie disabled.
+Save your current design in **Library**. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update. Keep other copies disabled.
 
-Testing 0.2.2.15 and Official 0.2.2.0 share the same Cloudflare service and body stamping tools. Face stamping remains off.
+**Both players need 0.2.3.0 and test sync enabled.** Testing now has a separate service. Official and older versions cannot join this test. Earlier approvals need review. Existing blocks carry over.
 
-## Choosing colors
+## Try it with a friend
 
-In **Draw**, the **Basic colors** swatches stay below the canvas. Click **Advanced colors** halfway down the right edge to open the full palette. The wheel, hex and RGB fields, saturation, brightness, opacity, Favorites and Recent all slide out together. Click the same tab to hide the panel and keep your ink.
+1. Pair through PlayerSync or Lightless and choose a nearby linked tester. A mint dot means you’re connected.
+2. With **Ask first**, click **Ask to paint**. This sends a request without any art. The other player can decline, allow one placement or choose a longer permission.
+3. Paint access includes aiming and local skin tone sampling. One placement expires within two minutes. After placement the wearer reviews the stamp. Session and permanent approvals also accept new artwork automatically.
+4. Under **Access**, choose who else can see marks on your body. By default, only you and each mark’s artist see it. Self stamps stay local in this mode. Additional viewers must be linked to both people. **Selected players** lets you choose individual viewers. Seeing someone’s marks never grants permission to paint them.
+5. Try **Revoke access**, **Block**, removing an accepted mark, and switching to **Privacy mode**. Check both screens. Close Studio before changing zones and verify no old approval follows you to a new player.
 
-## Live brush preview
+## What is shared
 
-Hover over **Brush size** or drag the slider. A turquoise ring shows the brush edge and the color inside shows how the ink fades. The eraser has a pink ring. Move back over the canvas to see the outline at your pointer. The preview leaves the drawing and undo history untouched.
+Sharpie reads local textures to render authorized marks. The Skin tone paper option samples a permitted target locally. The stamp contains the placed artwork and layout. Sharpie excludes underlying texture pixels, the sampled paper color and local file paths. Imported pictures become artwork if you stamp them. Only share pictures you have permission to use.
 
-## Also in testing
+Sync sends an installation key, character ID derived from name and home world, matched pair permissions, decisions and artwork. Other connected testers with a known character name and world may recognize online presence. This service cannot verify game account ownership. Use trusted pairs. Your first connection links a character to a key on your PC. Keep your settings safe.
 
-- The arrow next to **X** collapses Studio to a title bar. Click it again to restore the window. You can keep placing stamps while collapsed. Press **Esc** while aiming in the game world to stop.
-- **Marks → Clear all** removes marks from your body. Review the count and confirm. Check **Include locked marks** if you also want those removed. Pending requests and marks on other players stay put.
-- **Stamp placement** replaces Fit. Drag the alignment slider to switch to Manual, or choose **Auto** to reset body alignment.
-- Newly placed pictures have smoother edges and less visible skin seams. Remove and place an old picture again to see the change.
-- Large images with empty areas use less memory. If a stamp disappears, check **Access** on the recipient's side for a cache warning or session block. You can retry the same picture without editing it.
+Each body holds up to 13 marks. Pending artwork expires after 15 minutes. Accepted shared stamps expire after two hours or sooner when a participant disconnects or loses pairing. Removing a stamp cannot erase separately saved copies. The built-in PMP exporter works only on your own eligible skin and requires permission to keep another artist’s stamp. Other plugins have their own data practices.
 
-## Frame rate test
+## Reporting a problem
 
-This build checks nearby characters together and skips repeated skin lookups while stamps stay in place.
+Include the plugin version, the steps you took, the expected result and what each person saw. For performance issues, compare FPS from the same camera angle before, during and after stamping. Hide player names, skin previews and file paths. Never share your settings folder or device key.
 
-Compare FPS from the same camera angle before stamping, with a stamp visible, and after removing it. End placement with **Esc** and close Studio before each reading. If the slowdown persists, include the number of marked characters and whether changing gear affected it.
+[Testing ZIP](SharpieStudio-0.2.3.0-dist.zip) · [Client source and build instructions](SharpieStudio-0.2.3.0-source.zip) · [Checksums](SHA256SUMS)
 
-## Who sees my stamps?
-
-With **Ask first**, only the artist and recipient see a pending request. The artist gets a reply when you decide.
-
-- **Accept** shares the stamp with nearby players paired with both players through PlayerSync or Lightless.
-- **Decline** removes it. Use **Marks** to remove an accepted stamp later.
-- **Access** lets you set a default, edit individual rules and turn off automatic sync. Blocks carry over. Review past approvals before allowing someone again.
-
-The 13 slots include pending stamps. Pending requests expire after 15 minutes. Shared stamps last up to two hours and clear sooner if the artist or recipient disconnects or loses pairing. Saving a separate copy requires permission. Start low when trying the eight louder alerts.
-
-## Testing notes
-
-Test with trusted friends. The first installation to connect claims the character for this test. Keep your settings on the original PC. Resetting plugin data or switching PCs can interrupt access. This test cannot verify ownership of a game account.
-
-Studio sends a connection key, character and nearby pair IDs, cropped art, placement and approval details while enabled. Closing the window leaves sync running. Skin files, paths and the design library stay on your PC.
-
-[Testing ZIP](SharpieStudio-0.2.2.15-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.15-source.zip) · [Checksums](SHA256SUMS)
+[Previous test 0.2.2.15](SharpieStudio-0.2.2.15-dist.zip) · [Previous source](SharpieStudio-0.2.2.15-source.zip)
 
 [Previous test 0.2.2.14](SharpieStudio-0.2.2.14-dist.zip) · [Previous source](SharpieStudio-0.2.2.14-source.zip)
 
