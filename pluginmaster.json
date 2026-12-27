@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.1.1-dist.zip",
     "LastUpdate": 1798315945,
     "Changelog": "Restores the quill icon after installing or updating Sharpie Studio.",
-    "TestingAssemblyVersion": "0.2.2.7",
+    "TestingAssemblyVersion": "0.2.2.10",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.7-dist.zip",
-    "TestingChangelog": "Reduces repeated skin checks while stamps are visible. Checks nearby characters together and handles gear changes. Sync and permissions stay the same as 0.2.2.6."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.2.10-dist.zip",
+    "TestingChangelog": "Collapse Studio with the arrow beside X. Clear all marks on your body from Marks, with optional removal of locked marks. More colors slides out the color wheel. Stamp placement adds Auto and manual alignment. Smoother picture seams and fewer cache-related rejections."
   }
 ]
