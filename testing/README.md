@@ -1,12 +1,25 @@
-# Sharpie Studio · Testing 0.2.2.12
+# Sharpie Studio · Testing 0.2.2.13
 
 Draw or import a design and stamp it on yourself or a friend. Open with `/sharpie`.
 
 ## Get the update
 
-Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.12**. Keep other copies of Sharpie disabled.
+Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.13**. Keep other copies of Sharpie disabled.
 
-Sync starts automatically. Testing versions 0.2.2.6, 0.2.2.7, 0.2.2.10, 0.2.2.11 and 0.2.2.12 use the same server. The official build and earlier tests use separate services.
+Sync starts automatically. Testing versions 0.2.2.6, 0.2.2.7, 0.2.2.10, 0.2.2.11, 0.2.2.12 and 0.2.2.13 use the same server. The official build and earlier tests use separate services.
+
+## Test a cheek stamp
+
+1. Open `/sharpie`, select yourself and draw a small asymmetric mark. Choose **Stamp** and zoom in.
+2. Aim at an exposed cheek or forehead. Look for **Face** beside the cursor before clicking. Try the smaller end of **Stamp size** for fine details.
+3. Aim at hair, eyelashes and ordinary clothing. Those surfaces should block painting. Try a **Body** stamp on an exposed shoulder, cover it and uncover it again. The stamp should stay on skin.
+4. To test sharing, update both players. A third player on the new version should see the face mark only after approval and mutual pairing. Older builds can still share body stamps.
+
+Face and body marks use the same permissions and share 13 spots. If Sharpie cannot verify the skin or another character shares its texture, it may skip the mark. Transparent edges can block placement. Custom face layouts can mirror or shift cheek marks.
+
+## Test a sheer outfit
+
+Look for **Body under fabric** on outfits that use the stockings shader and provide skin coordinates (UV3). Place a small mark and change outfits to check the underlying skin. The fabric keeps its original texture and can hide the mark. Sharpie skips unsupported mappings. A mod with mismatched coordinates can display a mark in the wrong place.
 
 ## Choosing colors
 
@@ -46,9 +59,11 @@ Test with trusted friends. The first installation to connect claims the characte
 
 Studio sends a connection key, character and nearby pair IDs, cropped art, placement and approval details while enabled. Closing the window leaves sync running. Skin files, paths and the design library stay on your PC.
 
-[Testing ZIP](SharpieStudio-0.2.2.12-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.12-source.zip) · [Checksums](SHA256SUMS)
+[Testing ZIP](SharpieStudio-0.2.2.13-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.13-source.zip) · [Checksums](SHA256SUMS)
 
-[Previous test 0.2.2.11](SharpieStudio-0.2.2.11-dist.zip) · [Previous source](SharpieStudio-0.2.2.11-source.zip)
+[Previous test 0.2.2.12](SharpieStudio-0.2.2.12-dist.zip) · [Previous source](SharpieStudio-0.2.2.12-source.zip)
+
+[Earlier test 0.2.2.11](SharpieStudio-0.2.2.11-dist.zip) · [Earlier source](SharpieStudio-0.2.2.11-source.zip)
 
 [Earlier test 0.2.2.10](SharpieStudio-0.2.2.10-dist.zip) · [Earlier source](SharpieStudio-0.2.2.10-source.zip)
 
