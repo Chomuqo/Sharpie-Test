@@ -1,16 +1,18 @@
-# Sharpie Studio · Testing 0.2.2.14
+# Sharpie Studio · Testing 0.2.2.15
 
 Draw or import a design and stamp it on yourself or a friend. Open with `/sharpie`.
 
-## Body stamping restored
+## Open Studio when you want it
 
-This update restores the 0.2.2.12 plugin code. It replaces 0.2.2.13, which could block placement on bare skin. Face stamping is off. Save your drawing before updating and keep your existing plugin data.
+Studio starts closed and stays off the title screen. Once your character is in the world, type `/sharpie` to show it. The window keeps its last layout, collapsed or expanded. Type the command again or click **X** to close it. Logging out closes Studio until you use the command again.
+
+Area loading screens temporarily hide Studio. Automatic sync and the stamp alerts you chose in **Access** still work in game while the editor is closed. Save any current drawing to **Library** before updating.
 
 ## Get the update
 
-Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.14**. Keep other copies of Sharpie disabled.
+Use the [usual repository](../README.md#install-in-dalamud). In Dalamud, enable plugin testing, then right-click **Sharpie Studio** in `/xlplugins` and check **Receive plugin testing versions**. Reopen the installer and update to **0.2.2.15**. Keep other copies of Sharpie disabled.
 
-Sync starts automatically. Testing versions 0.2.2.6, 0.2.2.7, 0.2.2.10, 0.2.2.11, 0.2.2.12 and 0.2.2.14 use the same server. The official build and earlier tests use separate services.
+Testing 0.2.2.15 and Official 0.2.2.0 share the same Cloudflare service and body stamping tools. Face stamping remains off.
 
 ## Choosing colors
 
@@ -38,7 +40,7 @@ Compare FPS from the same camera angle before stamping, with a stamp visible, an
 
 With **Ask first**, only the artist and recipient see a pending request. The artist gets a reply when you decide.
 
-- **Accept** shares the stamp with nearby testers paired with both players through PlayerSync or Lightless.
+- **Accept** shares the stamp with nearby players paired with both players through PlayerSync or Lightless.
 - **Decline** removes it. Use **Marks** to remove an accepted stamp later.
 - **Access** lets you set a default, edit individual rules and turn off automatic sync. Blocks carry over. Review past approvals before allowing someone again.
 
@@ -50,9 +52,11 @@ Test with trusted friends. The first installation to connect claims the characte
 
 Studio sends a connection key, character and nearby pair IDs, cropped art, placement and approval details while enabled. Closing the window leaves sync running. Skin files, paths and the design library stay on your PC.
 
-[Testing ZIP](SharpieStudio-0.2.2.14-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.14-source.zip) · [Checksums](SHA256SUMS)
+[Testing ZIP](SharpieStudio-0.2.2.15-dist.zip) · [Source and build instructions](SharpieStudio-0.2.2.15-source.zip) · [Checksums](SHA256SUMS)
 
-[Previous working test 0.2.2.12](SharpieStudio-0.2.2.12-dist.zip) · [Previous source](SharpieStudio-0.2.2.12-source.zip)
+[Previous test 0.2.2.14](SharpieStudio-0.2.2.14-dist.zip) · [Previous source](SharpieStudio-0.2.2.14-source.zip)
+
+[Earlier test 0.2.2.12](SharpieStudio-0.2.2.12-dist.zip) · [Previous source](SharpieStudio-0.2.2.12-source.zip)
 
 [Earlier test 0.2.2.11](SharpieStudio-0.2.2.11-dist.zip) · [Earlier source](SharpieStudio-0.2.2.11-source.zip)
 
