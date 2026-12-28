@@ -1,8 +1,14 @@
-# Sharpie Studio · Testing 0.2.5.2
+# Sharpie Studio · Testing 0.2.5.3
 
 ## What's new in testing
 
-**Update everyone first.** Testing 0.2.5.2 uses its own sync service. Friends on official 0.2.4.0 or earlier testing builds stay on the original service. All participants, including viewers, need 0.2.5.2 to try this together.
+**Update everyone first.** All testers need 0.2.5.3 and a fresh privacy choice in `/sharpie`. This version replaces the previous testing connection. Updating ends the old test session, so temporary marks from 0.2.5.2 clear. Official 0.2.4.0 still uses its own service.
+
+**Come back to your stamp.** Once you and the wearer link again, Sharpie automatically restores your approved stamp with its original time remaining. You can remove it under **Marks**. Coming back 40 minutes after approval leaves 1 hour and 20 minutes. Seeing your old stamp gives you no new painting or sampling permission.
+
+**New viewers while I’m away** starts off. Artists can turn it on under **Access → Sharing** before stamping. This lets the wearer’s eligible pairs see that stamp after the artist leaves, even without a link to the artist. **Private**, **Selected players**, blocks and the viewer’s display preferences still apply. Artists can end that extra access by switching the option off while connected. Turning it on applies only to future stamps.
+
+**How resync works.** Sharpie keeps the original shared artwork in memory on the wearer’s PC. When a returning artist or eligible viewer needs it, the wearer’s plugin resends it through the testing service. The service checks the original artwork fingerprint, permissions and deadline before forwarding. It saves verification records without saving stamp images. New viewers can increase the wearer’s upload traffic. Closing Studio keeps sync running.
 
 **Drive-by stamps.** An approved stamp can stay on you for up to two hours from approval, even when the artist leaves, teleports or logs out. A friend with **Always allow** can leave a stamp while you’re AFK. **Ask first** still requires you to review their work while you’re linked. The artist should wait for acceptance before leaving.
 
@@ -30,7 +36,7 @@ The testing service delivers eligible projected artwork. Sharpie applies import 
 
 ## Get the update
 
-Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.2**. Keep other copies disabled.
+Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.3**. Keep other copies disabled.
 
 ## First time in Studio
 
@@ -50,11 +56,13 @@ Online, you may see explicit, offensive, hateful or disturbing images. Sharpie S
 
 In **Access**, the wearer chooses the audience for approved stamps on their character. The wearer keeps approved stamps while their session lasts, up to the time limit. The artist’s local preview can disappear when they leave.
 
-- **All eligible pairs** lets nearby linked players see self-stamps. To start seeing a friend’s stamp they must be linked to both of you while you’re linked to each other. Blocks and the viewer’s own display preference still apply.
+- **All eligible pairs** lets nearby linked players see self-stamps. While the artist is present, new viewers must be linked to both of you while you’re linked to each other. Blocks and the viewer’s own display preference still apply.
 - **Selected players** opens **Choose viewers** below the buttons. Check the players you want to include. The same pairing rules apply. You can uncheck a saved player while they’re away.
 - **Private** limits a shared stamp to you and its artist. Your own self-stamps stay on this PC. This differs from **Privacy Mode**, which disconnects sync entirely.
 
-When the artist leaves, only viewers already seeing the stamp can keep seeing it. They must stay linked to the wearer, stay connected and remain allowed by the wearer’s settings. Losing access, hiding artwork or disconnecting ends that view. A new delivery needs all three links again.
+When the artist leaves, existing viewers can keep seeing the stamp. They must stay connected, linked to the wearer and allowed by the wearer’s settings. New viewers need the artist’s **New viewers while I’m away** permission. If the artist returns, anyone added through this option needs an ordinary link to the artist to continue viewing.
+
+With the option on, Sharpie sends temporary codes for your blocked players to the testing service. The service uses these codes to exclude blocked viewers while you’re away. The option pauses if you have over 128 blocked players. Eligible viewers receive the artist’s matching code and stamp reference so their plugin can check local blocks before requesting artwork. The service never needs your character name or an image from your personal Library for that check.
 
 Changes can affect existing shared marks immediately. Previously private self-stamps are never replayed. Imports always stay private. Choosing a viewer grants no permission to paint.
 
@@ -89,9 +97,9 @@ Start with a clean canvas. In **Library → Official stamps**, use **Add layer**
 2. With **Ask first**, click **Ask to paint**. This sends a request without any art. The other player can decline, allow one placement or choose a longer permission.
 3. Paint access includes aiming and local skin tone sampling. One placement expires within two minutes. After placement the wearer reviews the stamp. Session and permanent approvals also accept new artwork automatically.
 4. In **Access**, have the wearer try **All eligible pairs**, **Selected players** and **Private**. Check what a third player sees when paired with both of you. Confirm that a viewer still needs permission to paint.
-5. Choose **Always allow** for a trusted artist. Have them stamp you while you stay logged in with Studio closed. Wait for their acceptance message, then have them teleport away. Open **Marks** and check that time keeps counting down. Have a viewer already seeing the stamp stay near you.
-6. Switch to **Private**. The viewer should lose the stamp. A new viewer needs fresh links with both of you. Try **Remove** and **Block artist** while the artist is away.
-7. Repeat with a fresh stamp and have the artist use **Withdraw my stamps on others** after reconnecting. Finally, switch the wearer to **Privacy Mode** and check that received artwork clears.
+5. Choose **Always allow** for a trusted artist. Have them leave after the stamp is accepted. Keep the wearer online and in the same area. When the artist returns, check the same stamp appears once with the original timer. Try removing it as the artist.
+6. Have the artist turn on **Access → Sharing → New viewers while I’m away** before placing a fresh stamp. Let them leave. Have a new viewer approach the wearer. The viewer needs a mutual Sharpie link with the wearer and must be in the wearer’s allowed audience. Compare with the option off on a fresh stamp.
+7. Switch the wearer to **Private**. Check the viewer loses access. Test **Block artist**, **Remove**, **Withdraw my stamps on others** and **Privacy Mode** on separate stamps.
 
 ## Privacy & data handling
 
@@ -109,7 +117,7 @@ When you connect, Sharpie sends your matching code, a connection key, pairing an
 
 **Before approval**, losing the pair link cancels pending access and stamp requests.
 
-**After approval**, the timer keeps running when the artist walks away, teleports, switches to Privacy Mode or logs out. The artist leaving never restarts the timer. Sharpie keeps received artwork in memory and the testing service holds a temporary copy to manage access and withdrawal. Nothing is automatically added to your Library.
+**After approval**, the timer keeps running when the artist walks away, teleports, switches to Privacy Mode or logs out. The artist leaving never restarts the timer. Sharpie keeps received artwork in memory and sends the original approved copy again only when needed for an authorized view. Nothing is automatically added to your Library.
 
 **To clear it early**, use **Remove** or **Block artist** in Marks. Changing paint permissions can also remove stamps. When the wearer’s sync session ends, received stamps clear. This includes going offline, logging out, reloading the plugin, changing zones or losing the connection. PlayerSync and Lightless report nearby pairs, so Sharpie cannot distinguish walking away from unpairing there. Use Sharpie’s own removal or block controls. Previously exported copies stay on disk.
 
@@ -128,7 +136,7 @@ Choose **Access → Review privacy choices** to read the notice again. **Back** 
 
 - **Matching.** Sharpie creates a repeatable code from your character’s name and home world. These codes are pseudonymous. Someone who knows both can recognize a matching code. Pairings come from the clients, and Sharpie cannot verify game account ownership.
 - **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key so it can recognize returning players. Changing PCs or resetting plugin data can interrupt access.
-- **Artwork.** Sharpie uses an encrypted WebSocket to send your viewing preference, cropped stamp artwork, placement and texture dimensions, approval decisions and permission to keep a mark. The testing service temporarily stores each stamp and tracks which viewers already received it so it can enforce changes and expiry. For 24 hours after placement, it keeps the stamp code and the artist’s matching code to prevent duplicate submissions.
+- **Artwork.** Sharpie uses an encrypted WebSocket to send your viewing preference, cropped stamp artwork, placement and texture dimensions, approval decisions and permission to keep a mark. The testing service processes stamp images in transit for review and sharing. It stores a fingerprint of the approved packet, artist and wearer codes, viewer and permission details and the deadline to enforce changes and expiry. It never writes the shared stamp image to its database. For 24 hours after placement, it keeps the stamp code and the artist’s matching code to prevent duplicate submissions.
 - **Nearby pairs.** Sharpie sends temporary codes for up to 64 nearby PlayerSync or Lightless pairs per connection, including pairs who may not use Sharpie. The service keeps these codes with the active connection. Only reciprocal matches exchange permission settings. Blocking someone in Sharpie while online sends a connection-specific code so the service can revoke earlier deliveries.
 - **Paint access.** An initial request under **Ask first** contains no artwork. The request and any one-time grant each expire within two minutes. One placement uses up the grant. The wearer then reviews the artwork. Session and permanent approvals allow aiming, local skin tone sampling and automatic acceptance.
 - **Local rendering.** Sharpie reads locally available skin textures to display permitted marks. The **Skin tone** paper option samples a permitted target’s color for the drawing background. Skin texture pixels, the paper sample and local file paths stay out of the stamp. Other plugins handle their own data.
@@ -146,10 +154,10 @@ Include the plugin version, the steps you took, the expected result and what eac
 
 [Checksums](SHA256SUMS)
 
-- **Current 0.2.5.2** · [Plugin ZIP](SharpieStudio-0.2.5.2-dist.zip) · [Matching source](SharpieStudio-0.2.5.2-source.zip)
-- **Previous 0.2.5.1** · [Plugin ZIP](SharpieStudio-0.2.5.1-dist.zip) · [Matching source](SharpieStudio-0.2.5.1-source.zip)
-- **Earlier 0.2.5.0** · [Plugin ZIP](SharpieStudio-0.2.5.0-dist.zip) · [Matching source](SharpieStudio-0.2.5.0-source.zip)
+- **Current 0.2.5.3** · [Plugin ZIP](SharpieStudio-0.2.5.3-dist.zip) · [Matching source](SharpieStudio-0.2.5.3-source.zip)
+- **Previous 0.2.5.2** · [Plugin ZIP](SharpieStudio-0.2.5.2-dist.zip) · [Matching source](SharpieStudio-0.2.5.2-source.zip)
+- **Earlier 0.2.5.1** · [Plugin ZIP](SharpieStudio-0.2.5.1-dist.zip) · [Matching source](SharpieStudio-0.2.5.1-source.zip)
 
-The two older builds use the original service. Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/a84380737f9e173698f4349552b7636b544a4056/testing). Versions before 0.2.5.0 can share imports and skip INK2 saves. Back up your Designs folder before switching versions.
+Testing 0.2.5.2 can still draw offline. Its old sync protocol has retired. Testing 0.2.5.1 uses the original service. Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/7216d1fe670458981bf84371cb4a8d6c472d0cf8/testing). Versions before 0.2.5.1 can share imports and skip INK2 saves. Back up your Designs folder before switching versions.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)
