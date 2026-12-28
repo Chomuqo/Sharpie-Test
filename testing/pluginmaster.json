@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.7",
+    "AssemblyVersion": "0.2.7.1",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.7-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.7-dist.zip",
-    "LastUpdate": 1798483629,
-    "Changelog": "Save drawings before updating. Open /sharpie to review privacy again on each character. Sync waits for your choice. This build keeps remaining marks during skin reloads and reduces memory use for direct BC7 textures."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.1-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.1-dist.zip",
+    "LastUpdate": 1798496955,
+    "Changelog": "Save your drawing before updating. In Draw, select yourself and choose Face or Both beside Controls. Both can span the jaw and neck in one mark. Face and Both stay local to your character. Body sharing is unchanged. Use Draw → Copy details after a failed stamp."
   }
 ]

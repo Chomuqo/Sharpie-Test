@@ -9,7 +9,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 | Channel | Version | Highlights |
 | --- | --- | --- |
 | **Official** | [0.2.7.0](release/README.md) | Improved skin compatibility, redraw recovery and installer shortcuts |
-| **Testing** | [0.2.6.7](testing/README.md) | These changes are now in Official. No newer test build is available. |
+| **Testing** | [0.2.7.1](testing/README.md) | Face stamping preview. Face and Both stay local. [How to opt in](testing/README.md#get-the-update) |
 
 ## Install in Dalamud
 
