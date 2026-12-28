@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.5.0",
+    "AssemblyVersion": "0.2.5.1",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.0-dist.zip",
-    "LastUpdate": 1798431277,
-    "Changelog": "Find RAWR! Hands Off My Man! in Library → Official stamps. Connect once to download it, then use it offline or stamp with permission. Imported images, mixed designs and older saves stay on your own character. Back up your Designs folder before updating."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.1-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.1-dist.zip",
+    "LastUpdate": 1798435342,
+    "Changelog": "Access now separates stamp visibility from paint permissions. New characters start with All eligible pairs and Ask first. Existing settings stay saved. How sharing works shows the time limits. Official stamps check for visible ink and include Reload for blank previews."
   }
 ]

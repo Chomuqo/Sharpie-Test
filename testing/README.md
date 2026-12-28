@@ -1,8 +1,12 @@
-# Sharpie Studio · Testing 0.2.5.0
+# Sharpie Studio · Testing 0.2.5.1
 
 ## What's new in testing
 
-This package contains the plugin client. The matching source ZIP includes the build script and offline tests. The relay, catalog hosting and game runtime are separate.
+**Access** now separates who sees stamps on you, who can paint you and what you see on other players. New characters start with **All eligible pairs** for visibility and **Ask first** for painting. Existing characters keep their settings, including the old private default. Sync still requires your consent.
+
+**How sharing works** in Access shows the time limits at a glance. Open **What data is shared?** for the connection details. The time limits are unchanged.
+
+**Blank RAWR preview.** Sharpie now reads the verified PNG directly, retries a temporary load failure once and checks for visible ink before enabling **Add layer**. Use **Library → Official stamps → Reload** to rebuild a preview, or **Retry** after an error. Remove any old blank layer and add the stamp again. Reloading the preview leaves your drawing alone.
 
 **Private imports.** Open **Import** and read the local-use notice. Select **I agree** to continue or **Cancel** to return to Draw. You can review the notice in Import. Sharpie remembers this choice on this PC separately from online consent.
 
@@ -10,13 +14,13 @@ Imported PNG, JPEG and supported WebP files stay on your character in this build
 
 **Start sharing again.** Delete each private layer in Draw. Hiding, erasing or clearing a layer keeps its private status because undo could restore the image. Deleting the last remaining private layer leaves a fresh sketch. A flattened private save cannot be separated into its original layers. Save your work before deleting layers.
 
-**Library.** Choose **My artwork**, **Official stamps** or **Favorites**. Use **Recent** for the last eight personal designs saved or opened during this session. Personal drawings can be renamed, favorited, moved into folders and searched. New INK2 files require this build or later. Old INK1 files still open as local only. Back up your Designs folder before switching clients.
+**Library.** Choose **My artwork**, **Official stamps** or **Favorites**. Use **Recent** for the last eight personal designs saved or opened during this session. Personal drawings can be renamed, favorited, moved into folders and searched. INK2 files require 0.2.5.0 or later. Old INK1 files still open as local only. Back up your Designs folder before switching clients.
 
 **Sharpie Originals.** Connect once, open **Library → Official stamps**, then choose **Add layer** beside **RAWR! Hands Off My Man!** by Mendeko in Expressions (SO-0001). The credit appears in the Library. Only the artwork goes on the character. Normal consent applies. Adding any imported image makes the whole design private. Saved copies and edits are personal artwork.
 
 While connected, Sharpie fetches catalog images automatically from a dedicated Cloudflare host. The host sees ordinary network metadata including your IP address. No character identifier or key accompanies the request. Sharpie checks the file size and SHA-256 before opening each image. Verified cached artwork works offline. If the download fails, reconnect and use **Retry** in the Library.
 
-The v4 relay sends eligible projected art using the existing format. Other clients may still share imported images. Local-only restrictions apply to the maintained 0.2.5.0 client. Separate exports, other plugins, modified clients and older releases are outside these controls.
+The v4 relay sends eligible projected art using the existing format. Other clients may still share imported images. Local-only restrictions apply to the maintained 0.2.5.1 client. Separate exports, other plugins, modified clients and older releases are outside these controls.
 
 ## First time in Studio
 
@@ -24,21 +28,29 @@ Open `/sharpie` to choose **Stay offline** or **Enable sync**. You can draw, imp
 
 The first time you go online, **Enable sync** unlocks after 30 seconds. Click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
 
-Already chose on this character in 0.2.4.5? Your choice carries over. Open **Access → Review privacy choices** to see the new layout.
+Already chose on this character in 0.2.5.0? Your choice carries over. Open **Access → Review privacy choices** to see the new layout.
 
 ### Player-created artwork
 
 Online, you may see explicit, offensive, hateful or disturbing images. Sharpie Studio does not review artwork before it appears. Please respect other players. You can block a player in **Access**.
 
-**Access → Show artwork on other players** starts on. Turn it off to hide other players’ shared artwork, including their self-stamps. Sharpie clears these marks from your view and asks the service to stop sending them. Turn it back on to see eligible marks that are still active.
+**Access → What I see → Show artwork on other players** starts on. Turn it off to hide other players’ shared artwork, including their self-stamps. Sharpie clears these marks from your view and asks the service to stop sending them. Turn it back on to see eligible marks that are still active.
 
-Your own work, marks on your character and paint requests follow your existing permissions. **Who can paint me?** still defaults to **Ask first**. **Who else sees my marks?** still defaults to **No other viewers**.
+### Who can see stamps on me?
+
+In **Access**, the wearer chooses the audience for approved stamps on their character. The artist and wearer can always see their shared stamp.
+
+- **All eligible pairs** lets nearby linked players see self-stamps. For a friend’s stamp they must also be linked to the artist. Blocks and the viewer’s own display preference still apply.
+- **Selected players** opens **Choose viewers** below the buttons. Check the players you want to include. The same pairing rules apply. You can uncheck a saved player while they’re away.
+- **Private** limits a shared stamp to you and its artist. Your own self-stamps stay on this PC. This differs from **Privacy Mode**, which disconnects sync entirely.
+
+Changes can affect existing shared marks immediately. Previously private self-stamps are never replayed. Imports always stay private. Choosing a viewer grants no permission to paint.
 
 ## Get the update
 
-Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.0**. Keep other copies disabled.
+Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.1**. Keep other copies disabled.
 
-Testing 0.2.5.0 can sync with official 0.2.4.0 and testing 0.2.4.1 through 0.2.4.5. Your connection key and sharing settings carry over.
+Testing 0.2.5.1 can sync with official 0.2.4.0 and testing 0.2.4.1 through 0.2.5.0. Your connection key and sharing settings carry over.
 
 If you still have the old standalone **Sharpie Studio Testing** plugin, save your work, disable that copy and install **Sharpie Studio**. Use one repository entry. The original testing-only URL now offers the current testing package under its shared plugin name.
 
@@ -68,7 +80,7 @@ Start with a clean canvas. In **Library → Official stamps**, use **Add layer**
 1. Pair through PlayerSync or Lightless and choose a nearby linked player. A mint dot means you’re connected.
 2. With **Ask first**, click **Ask to paint**. This sends a request without any art. The other player can decline, allow one placement or choose a longer permission.
 3. Paint access includes aiming and local skin tone sampling. One placement expires within two minutes. After placement the wearer reviews the stamp. Session and permanent approvals also accept new artwork automatically.
-4. Under **Access**, choose who else can see marks on your body. By default, only you and each mark’s artist see it. Self stamps stay local in this mode. Additional viewers must be linked to both people. **Selected players** lets you choose individual viewers. Seeing someone’s marks never grants permission to paint them.
+4. In **Access**, have the wearer try **All eligible pairs**, **Selected players** and **Private**. Check what a third player sees when paired with both of you. Confirm that a viewer still needs permission to paint.
 5. Try **Revoke access**, **Block**, removing an accepted mark, and switching to **Privacy Mode**. Check both screens. Close Studio before changing zones and verify no old approval follows you to a new player.
 
 ## Privacy & data handling
@@ -77,9 +89,15 @@ Sharpie uses your character’s name and home world to create a matching code on
 
 When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Imported and mixed drawings stay on your PC in this testing build.
 
-Pending artwork expires after 15 minutes. Approved shared marks last up to two hours and clear sooner if the artist or wearer disconnects or their pairing ends. Removing a mark leaves any separately saved copies intact.
+| Action | Time available |
+| --- | --- |
+| Place one stamp after one-time permission | Up to 2 minutes |
+| Review a pending stamp | 15 minutes from placement |
+| Share an approved stamp | Up to 2 hours from approval |
 
-With **Ask first**, you approve aiming and local skin tone sampling before anyone can paint you. You then review the finished stamp. Only you and the artist see each mark by default. Choose additional viewers separately under **Access → Who else sees my marks?**
+Sharing ends sooner if the artist or wearer disconnects or they unpair. Removing a mark leaves any separately saved copies intact.
+
+With **Ask first**, you approve aiming and local skin tone sampling before anyone can paint you. You then review the finished stamp. Choose who can see approved stamps separately under **Access → Who can see stamps on me?** New characters start with **All eligible pairs**.
 
 **You're in control**
 
@@ -110,10 +128,10 @@ Include the plugin version, the steps you took, the expected result and what eac
 
 [Checksums](SHA256SUMS)
 
-- **Current 0.2.5.0** · [Plugin ZIP](SharpieStudio-0.2.5.0-dist.zip) · [Matching source](SharpieStudio-0.2.5.0-source.zip)
-- **Previous 0.2.4.5** · [Plugin ZIP](SharpieStudio-0.2.4.5-dist.zip) · [Matching source](SharpieStudio-0.2.4.5-source.zip)
-- **Earlier 0.2.4.4** · [Plugin ZIP](SharpieStudio-0.2.4.4-dist.zip) · [Matching source](SharpieStudio-0.2.4.4-source.zip)
+- **Current 0.2.5.1** · [Plugin ZIP](SharpieStudio-0.2.5.1-dist.zip) · [Matching source](SharpieStudio-0.2.5.1-source.zip)
+- **Previous 0.2.5.0** · [Plugin ZIP](SharpieStudio-0.2.5.0-dist.zip) · [Matching source](SharpieStudio-0.2.5.0-source.zip)
+- **Earlier 0.2.4.5** · [Plugin ZIP](SharpieStudio-0.2.4.5-dist.zip) · [Matching source](SharpieStudio-0.2.4.5-source.zip)
 
-Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/906ecd59ba53a165bc4a6a79427126219d13c6ed/testing). **Older versions can share imports.** Keep your new INK2 files backed up if you switch versions.
+Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/98095b68e0082f704d9b73b3b2fd70f14b1a4267/testing). Versions before 0.2.5.0 can share imports and skip INK2 saves. Back up your Designs folder before switching versions.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)

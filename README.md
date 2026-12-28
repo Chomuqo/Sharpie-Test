@@ -21,7 +21,7 @@ Open `/sharpie` after updating. Each character starts offline until you select *
 
 Sharpie saves your choice on this PC for each character and privacy revision. Regular updates and switching between these two builds keep that choice. A new privacy revision pauses sync until you choose again.
 
-Both players must update. Official 0.2.4.0 and [testing 0.2.5.0](testing/README.md) share the same sync service. In 0.2.5.0, imported images and mixed drawings stay on your character. The sharing details below describe the official version. Older releases still work offline. Your existing connection key and permission settings carry over. Opening `/sharpie` asks you to review sharing once per character.
+Both players must update. Official 0.2.4.0 and [testing 0.2.5.1](testing/README.md) share the same sync service. In testing, imports and mixed drawings stay on your character. New testing profiles share eligible stamps with all eligible pairs after you enable sync. The sharing details below describe the official version. Older releases still work offline. Your existing connection key and permission settings carry over. Opening `/sharpie` asks you to review sharing once per character.
 
 ### Sharing & Privacy
 
