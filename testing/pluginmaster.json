@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.5.4",
+    "AssemblyVersion": "0.2.6.1",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.4-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.4-dist.zip",
-    "LastUpdate": 1798440818,
-    "Changelog": "Fixes stamps disappearing when a character redraws. Sharpie restores the artwork on the correct body part using the time left on the original stamp. Update the PC viewing the character. Compatible with testing 0.2.5.3. Your privacy choice carries over."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.1-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.1-dist.zip",
+    "LastUpdate": 1798445591,
+    "Changelog": "Improves skin detection for vanilla and modded bodies, including Lalafell. Stamp preparation now runs in the background to reduce pauses on large skins. Also addresses camera movement during placement. Compatible with 0.2.6.0. Save your work before updating."
   }
 ]

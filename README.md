@@ -6,7 +6,7 @@
 
 Draw a stamp, place it on yourself or a friend, and choose who can see it. Use **Library → Official stamps** for ready-made artwork. Images you import stay on your own character.
 
-[Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) · [Testing archive](testing/README.md)
+[Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) · [Testing 0.2.6.1](testing/README.md)
 
 ## Install in Dalamud
 
@@ -20,6 +20,8 @@ Draw a stamp, place it on yourself or a friend, and choose who can see it. Use *
 3. Type `/sharpie`. Choose **Enable sync** to share with friends or **Stay offline** to draw on your own. Once you’ve picked a painting target, click **Stamp**. Press **Esc** to finish.
 
 **Coming from 0.2.4.0?** Update your group together. The previous release uses a different sync service. Open `/sharpie` to review privacy once per character. If you used testing 0.2.5.3 or 0.2.5.4, your choice carries over. To stay on official releases, turn off **Receive plugin testing versions**.
+
+**Testing 0.2.6.1** improves skin detection and prepares stamps in the background. [Join testing and check the update](testing/README.md) using the same repository.
 
 ## What’s new
 
