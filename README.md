@@ -19,17 +19,19 @@ Draw a design or import an image, then place it on your character or a nearby fr
 
 Open `/sharpie` after updating. Each character starts offline until you select **Enable sync**. You can also choose **Stay offline** to draw, import pictures and stamp yourself. Closing the notice without choosing leaves sync off and brings it back next time you open Studio.
 
-Sharpie saves your choice on this PC for each character and privacy revision. Regular updates and switching between these two builds keep that choice. A new privacy revision pauses sync until you choose again.
+Sharpie saves your choice on this PC for each character and privacy revision. Switching to a different privacy revision can bring the notice back.
 
-Both players must update. Official 0.2.4.0 and [testing 0.2.5.1](testing/README.md) share the same sync service. In testing, imports and mixed drawings stay on your character. New testing profiles share eligible stamps with all eligible pairs after you enable sync. The sharing details below describe the official version. Older releases still work offline. Your existing connection key and permission settings carry over. Opening `/sharpie` asks you to review sharing once per character.
+**Testing with friends?** [Testing 0.2.5.2](testing/README.md) uses a separate sync service. Everyone in a test group needs this build. Open `/sharpie` and review the updated notice once per character. In testing, approved stamps can stay on the wearer for up to two hours after approval, even when the artist leaves. Imports stay on your own character.
 
 ### Sharing & Privacy
 
+The following details apply to **official 0.2.4.0**. See [testing privacy and stamp lifetimes](testing/README.md#privacy--data-handling) for the new behavior.
+
 Sharpie uses your character’s name and home world to create a matching code on your PC. This helps Sharpie recognize you and remember your permissions.
 
-When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Images you import become artwork when you stamp them.
+When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Images you import become artwork when you stamp them. Cloudflare sees your public IP address during sync. Sharpie uses it to limit connection attempts and does not share it with other players.
 
-Pending artwork expires after 15 minutes. Approved shared marks last up to two hours and clear sooner if the artist or wearer disconnects or their pairing ends. Removing a mark leaves any separately saved copies intact.
+On the official service, pending artwork expires after 15 minutes. Approved shared marks last up to two hours and clear sooner if the artist or wearer disconnects or their pairing ends. Removing a mark leaves any separately saved copies intact.
 
 With **Ask first**, you approve aiming and local skin tone sampling before anyone can paint you. You then review the finished stamp. Only you and the artist see each mark by default. Choose additional viewers separately under **Access → Who else sees my marks?**
 

@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.4.0-dist.zip",
     "LastUpdate": 1798403947,
     "Changelog": "Both players need this update. Open /sharpie to review sync once. Mutual matching replaces the online directory. Tighter stamp checks protect shared artwork. Keep your settings.",
-    "TestingAssemblyVersion": "0.2.5.1",
+    "TestingAssemblyVersion": "0.2.5.2",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.1-dist.zip",
-    "TestingChangelog": "Access now separates stamp visibility from paint permissions. New characters start with All eligible pairs and Ask first. Existing settings stay saved. How sharing works shows the time limits. Official stamps check for visible ink and include Reload for blank previews."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.2-dist.zip",
+    "TestingChangelog": "All testers need 0.2.5.2 for the separate testing service. Open /sharpie to review privacy once per character. Approved stamps can stay up to 2 hours from approval when the artist leaves. Marks shows time left, Block artist and remote withdrawal. Privacy Mode is at the top of Access."
   }
 ]
