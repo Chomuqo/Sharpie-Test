@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
     "LastUpdate": 1798441576,
     "Changelog": "Open /sharpie after updating from 0.2.4.0 and review privacy to sync with friends. Update your group together. Try Official stamps in Library. Imports stay on your character. Approved stamps can last up to two hours while the wearer stays connected. Returning artists can see and remove their work. Sharpie restores stamps after a skin redraw.",
-    "TestingAssemblyVersion": "0.2.6.5",
+    "TestingAssemblyVersion": "0.2.6.6",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.5-dist.zip",
-    "TestingChangelog": "Open Sharpie Studio from /xlplugins. Open brings your current tab forward. Settings goes straight to Access for Privacy Mode, permissions and alerts. Both buttons expand a collapsed window. Save your drawing before updating."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.6-dist.zip",
+    "TestingChangelog": "In /xlplugins, Open now takes you to Draw even after you close Settings. Settings still opens Access, and /sharpie remembers your last tab. Save your drawing before updating."
   }
 ]
