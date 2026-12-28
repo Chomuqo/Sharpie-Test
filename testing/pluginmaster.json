@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.3",
+    "AssemblyVersion": "0.2.6.4",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.3-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.3-dist.zip",
-    "LastUpdate": 1798476172,
-    "Changelog": "Targets patchy chest stamps and invisible leg stamps on male hrBody 3. Improves placement on vanilla Lalafell and male Roegadyn. Try a fresh stamp after updating. Draw → Copy details includes local texture diagnostics. Save your work before updating."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.4-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.4-dist.zip",
+    "LastUpdate": 1798479506,
+    "Changelog": "Targets black skin after stamping on female Hrothgar with Rue+ or Bibo+. Improves Skin Copy preview and export. Save your drawing before updating, then try a fresh stamp. Draw → Copy details now shows how Sharpie read the skin texture."
   }
 ]
