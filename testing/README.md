@@ -1,42 +1,46 @@
-# Sharpie Studio · Testing 0.2.7.1
+# Sharpie Studio · Testing 0.2.7.2
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
-## Face stamping preview
+## Separate cheeks preview
 
-Try a stamp on your cheek or draw a single line across your jaw and neck. The preview uses the face your character currently wears. We’re testing alignment and performance across all eight races, including vanilla and modded faces.
+If a single stamp shows up on both cheeks, the face may use the same texture pixels on each side. Sharpie can flag likely mirroring as you aim. The new **Check and separate cheeks** option lets you try a temporary layout with independent sides. Please help test it on vanilla and modded faces.
 
 ### Get the update
 
 1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
 2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.1**. Your privacy choice from Official 0.2.7.0 or Testing 0.2.6.7 carries over on the same character and PC.
+3. Open `/sharpie` and check the title for **Testing 0.2.7.2**. Your existing privacy choice carries over on the same character and PC.
 
-### Choose a surface
+### Choose a stamp area
 
-In **Draw**, select **My character**. Use the menu between **Controls** and **Stamp**. Switching surfaces stops placement. Press **Stamp** to start again.
+In **Draw**, select **My character** and use **Stamp area** beside **Controls**. Switching areas stops placement. Press **Stamp** to start again.
 
-| Mode | Where the ink lands | Sharing in Sharpie |
+| Area | Where the ink lands | Sharing in Sharpie |
 | --- | --- | --- |
-| **Body** | Usual body surfaces | Existing sharing and import rules apply |
-| **Face** | Primary face skin only | Only you see it |
-| **Both** | Face and body in one overlay | The entire placement stays local, even if ink lands only on the body |
+| **Both** (default for yourself) | Face and body in one placement | The entire mark stays local, even if ink lands only on the body |
+| **Face** | Primary face skin, including lips when they use that material | Only you see it |
+| **Body** (default for other players) | Body surfaces | Existing sharing and import rules apply |
 
-**Both** can paint across two texture sheets as one mark. **Undo last stamp** removes both parts. **Face** skips the body mesh and is a good starting point on slower PCs. Changing targets returns you to **Body**.
+Choose **Body** to share an eligible self-stamp. In **Both**, you can still stamp an available body surface when the face is unavailable.
 
-### What to check
+### Test one cheek
 
-- Stamp a small L on one cheek. Turn your head and try an expression. Check for mirroring, gaps or changes in skin color. With shortcuts on, hold **Shift** by default to inspect the mesh.
-- In **Both**, cross the jaw and neck with one line. Check the join, the single entry under **Marks** and the two sheets under **Export → UV Artwork** if both received ink. Try undo.
-- Switch faces with Glamourer and back. Check that ink stays off incompatible faces and comes back on the original. Compare a first placement with a repeat and note any camera jump or freeze.
+**Before starting**, use a dedicated Penumbra collection assigned only to yourself. Other sync plugins may share temporary files. Check their settings first. Regular placement continues to use your original face until you enable this preview.
 
-Eyes, hair and accessories are separate from the primary skin. They can cover a mark. Shared textures or custom material names can prevent placement. Reused UVs can mirror ink. Exported skin mods can be shared by other plugins if you install them.
+1. Remove existing face marks. On your own character, open **Draw → Controls → Check and separate cheeks**. If Sharpie detects no substantial overlap, leave the original face in place.
+2. Wait for **Cheeks separated**. Sharpie requests a redraw and checks the model, material, base, normal and mask. It keeps the unpainted copies in a temporary local folder and applies your ink in memory. Your original files and collection assignments stay unchanged.
+3. Choose **Face**. Place a red L on one cheek and a blue dot on the other. Turn your head, smile and blink. Check both marks, the center of the face, makeup, face paint and shading. Compare the first stamp with the next for any camera jump or freeze.
+4. In **Both**, cross the jaw and neck with one line. Check the join, the single entry under **Marks** and whether **Undo last stamp** removes both parts.
+5. Remove the last face mark to restore the original face. Before stamping, you can also choose **Stop face preview**. An unused preview expires after three minutes. A Glamourer change or redraw can end it. Remove hidden face marks before preparing another copy.
 
-[Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) with the selected mode, race, clan, face number if known, and whether you used vanilla or modded skin. After a failed click, include **Draw → Copy details**. The report stays on your clipboard until you share it. Leave out player names, private artwork, file paths and full logs.
+**Limits.** This preview needs a readable face model, a standard primary skin material and three supported textures up to 4096 × 4096 each. Shared resources, custom materials and unusual UV layouts may prevent conversion. Separate eyes, hair and accessories can cover a mark. Use **Export → UV Artwork** to save eligible ink. Skin Copy cannot install a temporary face layout. A crash may leave unpainted copies in Sharpie’s FacePreview folder.
+
+[Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) with your stamp area, race, clan, face number if known, vanilla or modded layout and the status shown in **Controls**. After a failed click, include **Draw → Copy details**. The report stays on your clipboard until you share it. Leave out player names, private artwork, file paths and full logs.
 
 ## Downloads
 
-**Testing 0.2.7.1** · [Plugin ZIP](SharpieStudio-0.2.7.1-dist.zip) · [Matching source](SharpieStudio-0.2.7.1-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.7.2** · [Plugin ZIP](SharpieStudio-0.2.7.2-dist.zip) · [Matching source](SharpieStudio-0.2.7.2-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 
