@@ -6,7 +6,7 @@
 
 Draw a stamp, place it on yourself or a friend, and choose who can see it. Use **Library → Official stamps** for ready-made artwork. Images you import stay on your own character.
 
-[Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) · [Testing 0.2.6.4](testing/README.md)
+[Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) · [Testing 0.2.6.5](testing/README.md)
 
 ## Install in Dalamud
 
@@ -21,7 +21,7 @@ Draw a stamp, place it on yourself or a friend, and choose who can see it. Use *
 
 **Coming from 0.2.4.0?** Update your group together. The previous release uses a different sync service. Open `/sharpie` to review privacy once per character. If you used testing 0.2.5.3 or 0.2.5.4, your choice carries over. To stay on official releases, turn off **Receive plugin testing versions**.
 
-**Testing 0.2.6.4** targets skin turning black after stamping on female Hrothgar with Rue+ or Bibo+. It also improves Skin Copy preview and export. [Join testing and check the update](testing/README.md) using the same repository.
+**Testing 0.2.6.5** adds **Open** and **Settings** to Sharpie Studio in `/xlplugins`. **Settings** takes you straight to **Access**. [Join testing and check the update](testing/README.md) using the same repository.
 
 ## What’s new
 
