@@ -3,8 +3,8 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.4.0",
-    "Description": "Draw or import a design and stamp it on yourself or a friend.",
+    "AssemblyVersion": "0.2.6.0",
+    "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
     "Tags": [
@@ -20,13 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.4.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/SharpieStudio-0.2.4.0-dist.zip",
-    "LastUpdate": 1798403947,
-    "Changelog": "Both players need this update. Open /sharpie to review sync once. Mutual matching replaces the online directory. Tighter stamp checks protect shared artwork. Keep your settings.",
-    "TestingAssemblyVersion": "0.2.5.4",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.4-dist.zip",
-    "TestingChangelog": "Fixes stamps disappearing when a character redraws. Sharpie restores the artwork on the correct body part using the time left on the original stamp. Update the PC viewing the character. Compatible with testing 0.2.5.3. Your privacy choice carries over."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
+    "LastUpdate": 1798441576,
+    "Changelog": "Open /sharpie after updating from 0.2.4.0 and review privacy to sync with friends. Update your group together. Try Official stamps in Library. Imports stay on your character. Approved stamps can last up to two hours while the wearer stays connected. Returning artists can see and remove their work. Sharpie restores stamps after a skin redraw."
   }
 ]
