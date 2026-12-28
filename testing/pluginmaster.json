@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.2",
+    "AssemblyVersion": "0.2.6.3",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.2-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.2-dist.zip",
-    "LastUpdate": 1798472667,
-    "Changelog": "Improves placement on some Bibo+ skins and reduces temporary memory use on large textures. After a body change, affected marks can hide until you switch back. Use Draw → Copy details to report a placement issue. Save your work before updating."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.3-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.3-dist.zip",
+    "LastUpdate": 1798476172,
+    "Changelog": "Targets patchy chest stamps and invisible leg stamps on male hrBody 3. Improves placement on vanilla Lalafell and male Roegadyn. Try a fresh stamp after updating. Draw → Copy details includes local texture diagnostics. Save your work before updating."
   }
 ]
