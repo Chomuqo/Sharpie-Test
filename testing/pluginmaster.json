@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.1",
+    "AssemblyVersion": "0.2.6.2",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.1-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.1-dist.zip",
-    "LastUpdate": 1798445591,
-    "Changelog": "Improves skin detection for vanilla and modded bodies, including Lalafell. Stamp preparation now runs in the background to reduce pauses on large skins. Also addresses camera movement during placement. Compatible with 0.2.6.0. Save your work before updating."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.2-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.2-dist.zip",
+    "LastUpdate": 1798472667,
+    "Changelog": "Improves placement on some Bibo+ skins and reduces temporary memory use on large textures. After a body change, affected marks can hide until you switch back. Use Draw → Copy details to report a placement issue. Save your work before updating."
   }
 ]

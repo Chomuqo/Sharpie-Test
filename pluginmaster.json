@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
     "LastUpdate": 1798441576,
     "Changelog": "Open /sharpie after updating from 0.2.4.0 and review privacy to sync with friends. Update your group together. Try Official stamps in Library. Imports stay on your character. Approved stamps can last up to two hours while the wearer stays connected. Returning artists can see and remove their work. Sharpie restores stamps after a skin redraw.",
-    "TestingAssemblyVersion": "0.2.6.1",
+    "TestingAssemblyVersion": "0.2.6.2",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.1-dist.zip",
-    "TestingChangelog": "Improves skin detection for vanilla and modded bodies, including Lalafell. Stamp preparation now runs in the background to reduce pauses on large skins. Also addresses camera movement during placement. Compatible with 0.2.6.0. Save your work before updating."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.2-dist.zip",
+    "TestingChangelog": "Improves placement on some Bibo+ skins and reduces temporary memory use on large textures. After a body change, affected marks can hide until you switch back. Use Draw → Copy details to report a placement issue. Save your work before updating."
   }
 ]
