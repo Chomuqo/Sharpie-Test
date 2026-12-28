@@ -1,4 +1,22 @@
-# Sharpie Studio · Testing 0.2.4.5
+# Sharpie Studio · Testing 0.2.5.0
+
+## What's new in testing
+
+This package contains the plugin client. The matching source ZIP includes the build script and offline tests. The relay, catalog hosting and game runtime are separate.
+
+**Private imports.** Open **Import** and read the local-use notice. Select **I agree** to continue or **Cancel** to return to Draw. You can review the notice in Import. Sharpie remembers this choice on this PC separately from online consent.
+
+Imported PNG, JPEG and supported WebP files stay on your character in this build. You can edit, save and export eligible artwork. You cannot stamp an import on another player or share it through Sharpie, even with permission. The same applies to tiny images, hidden layers, mixed drawings, flattened copies and older saves whose origin is unknown. Look for **Local only**. If a friend is selected, press **Select my character**.
+
+**Start sharing again.** Delete each private layer in Draw. Hiding, erasing or clearing a layer keeps its private status because undo could restore the image. Deleting the last remaining private layer leaves a fresh sketch. A flattened private save cannot be separated into its original layers. Save your work before deleting layers.
+
+**Library.** Choose **My artwork**, **Official stamps** or **Favorites**. Use **Recent** for the last eight personal designs saved or opened during this session. Personal drawings can be renamed, favorited, moved into folders and searched. New INK2 files require this build or later. Old INK1 files still open as local only. Back up your Designs folder before switching clients.
+
+**Sharpie Originals.** Connect once, open **Library → Official stamps**, then choose **Add layer** beside **RAWR! Hands Off My Man!** by Mendeko in Expressions (SO-0001). The credit appears in the Library. Only the artwork goes on the character. Normal consent applies. Adding any imported image makes the whole design private. Saved copies and edits are personal artwork.
+
+While connected, Sharpie fetches catalog images automatically from a dedicated Cloudflare host. The host sees ordinary network metadata including your IP address. No character identifier or key accompanies the request. Sharpie checks the file size and SHA-256 before opening each image. Verified cached artwork works offline. If the download fails, reconnect and use **Retry** in the Library.
+
+The v4 relay sends eligible projected art using the existing format. Other clients may still share imported images. Local-only restrictions apply to the maintained 0.2.5.0 client. Separate exports, other plugins, modified clients and older releases are outside these controls.
 
 ## First time in Studio
 
@@ -6,7 +24,7 @@ Open `/sharpie` to choose **Stay offline** or **Enable sync**. You can draw, imp
 
 The first time you go online, **Enable sync** unlocks after 30 seconds. Click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
 
-Already chose on this character in 0.2.4.4? Your choice carries over. Open **Access → Review privacy choices** to see the new layout.
+Already chose on this character in 0.2.4.5? Your choice carries over. Open **Access → Review privacy choices** to see the new layout.
 
 ### Player-created artwork
 
@@ -18,9 +36,9 @@ Your own work, marks on your character and paint requests follow your existing p
 
 ## Get the update
 
-Save your current design in **Library**. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.4.5**. Keep other copies disabled.
+Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.0**. Keep other copies disabled.
 
-Testing 0.2.4.5 can sync with official 0.2.4.0 and testing 0.2.4.1 through 0.2.4.4. Your connection key and sharing settings carry over.
+Testing 0.2.5.0 can sync with official 0.2.4.0 and testing 0.2.4.1 through 0.2.4.5. Your connection key and sharing settings carry over.
 
 If you still have the old standalone **Sharpie Studio Testing** plugin, save your work, disable that copy and install **Sharpie Studio**. Use one repository entry. The original testing-only URL now offers the current testing package under its shared plugin name.
 
@@ -37,13 +55,15 @@ PNG export works offline. It uses your current self-stamps and never adds the pa
 ## Photo and shading tools
 
 - **Import** shows the file limits, original dimensions and file size. The file picker has a wider scrollbar and larger rows. Choose a PNG, JPEG or supported WebP up to 24 MiB, 25 megapixels and 8192 pixels per side.
-- **Draw** shows an estimated maximum stamp size when you aim at skin. Until Studio knows the texture dimensions, it uses a labeled 4K estimate. The final result depends on detail, zoom, seams and placement. **Fit to share** changes the size of the next stamp. It leaves the canvas alone.
-- A stamp that exceeds the sharing limit triggers a warning under **Stamp** and a chat notice unless muted. Self stamps stay local. On another player, Sharpie removes the preview. Try the suggested size and place a new stamp. Ask again if the last placement used a one-time permission.
-- **Allow softer copy** starts off. Turn it on to keep a large placement if you accept less detail on the receiving screen. Sharpie tries lossless compression first and only fits the shared copy when needed. The local stamp and drawing keep their resolution. Very large placements can still exceed the safety limits.
+- For shareable drawings only, **Draw** shows an estimated maximum stamp size when you aim at skin. Until Studio knows the texture dimensions, it uses a labeled 4K estimate. The final result depends on detail, zoom, seams and placement. **Fit to share** changes the size of the next stamp. It leaves the canvas alone.
+- An eligible stamp that exceeds the sharing limit triggers a warning under **Stamp** and a chat notice unless muted. Self stamps stay local. On another player, Sharpie removes the preview. Try the suggested size and place a new stamp. Ask again if the last placement used a one-time permission.
+- **Allow softer copy** starts off and is available only for shareable artwork. Turn it on to keep a large placement if you accept less detail on the receiving screen. Sharpie tries lossless compression first and only fits the shared copy when needed. The local stamp and drawing keep their resolution. Very large placements can still exceed the safety limits.
 - **Shade boost** starts at zero. Raise it to strengthen midtone contrast in the preview and new stamps. The Library saves your original ink. Layers now blend with more precision before rounding. Lighting and materials still affect color in game.
 - **Marks** gives each stamp its own border. Hover over one of your new marks for the full design. Received marks show the projected ink. The extra preview stays local.
 
 ## Try it with a friend
+
+Start with a clean canvas. In **Library → Official stamps**, use **Add layer** beside **RAWR! Hands Off My Man!** Check the transparent edges on yourself first.
 
 1. Pair through PlayerSync or Lightless and choose a nearby linked player. A mint dot means you’re connected.
 2. With **Ask first**, click **Ask to paint**. This sends a request without any art. The other player can decline, allow one placement or choose a longer permission.
@@ -55,7 +75,7 @@ PNG export works offline. It uses your current self-stamps and never adds the pa
 
 Sharpie uses your character’s name and home world to create a matching code on your PC. This helps Sharpie recognize you and remember your permissions.
 
-When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Images you import become artwork when you stamp them.
+When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Imported and mixed drawings stay on your PC in this testing build.
 
 Pending artwork expires after 15 minutes. Approved shared marks last up to two hours and clear sooner if the artist or wearer disconnects or their pairing ends. Removing a mark leaves any separately saved copies intact.
 
@@ -90,11 +110,10 @@ Include the plugin version, the steps you took, the expected result and what eac
 
 [Checksums](SHA256SUMS)
 
+- **Current 0.2.5.0** · [Plugin ZIP](SharpieStudio-0.2.5.0-dist.zip) · [Matching source](SharpieStudio-0.2.5.0-source.zip)
+- **Previous 0.2.4.5** · [Plugin ZIP](SharpieStudio-0.2.4.5-dist.zip) · [Matching source](SharpieStudio-0.2.4.5-source.zip)
+- **Earlier 0.2.4.4** · [Plugin ZIP](SharpieStudio-0.2.4.4-dist.zip) · [Matching source](SharpieStudio-0.2.4.4-source.zip)
 
-- **Current 0.2.4.5** · [Plugin ZIP](SharpieStudio-0.2.4.5-dist.zip) · [Matching source](SharpieStudio-0.2.4.5-source.zip)
-- **Previous 0.2.4.4** · [Plugin ZIP](SharpieStudio-0.2.4.4-dist.zip) · [Matching source](SharpieStudio-0.2.4.4-source.zip)
-- **Earlier 0.2.4.3** · [Plugin ZIP](SharpieStudio-0.2.4.3-dist.zip) · [Matching source](SharpieStudio-0.2.4.3-source.zip)
-
-Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/fa0fc13f1b85828f3fef0551b6ea7902eae9d2fc/testing).
+Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/906ecd59ba53a165bc4a6a79427126219d13c6ed/testing). **Older versions can share imports.** Keep your new INK2 files backed up if you switch versions.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)
