@@ -1,50 +1,60 @@
-<img src="studio-icon.png" width="64" align="right" alt="">
+<img src="studio-icon.png" align="right" width="76" alt="Sharpie Studio quill">
 
 # Sharpie Studio
 
-**Official release 0.2.6.0** · Dalamud API 15 · by Mendeko
+Draw a stamp in FFXIV, place it on your character or share it with a friend. Imported images stay on your character. You can draw offline.
 
-Draw a stamp, place it on yourself or a friend, and choose who can see it. Use **Library → Official stamps** for ready-made artwork. Images you import stay on your own character.
+**By Mendeko** · Dalamud API 15 · [Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new)
 
-[Studio guide](release/README.md) · [Sharing & privacy](#sharing--privacy) · [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) · [Testing 0.2.6.6](testing/README.md)
+| Channel | Version | Highlights |
+| --- | --- | --- |
+| **Official** | [0.2.6.0](release/README.md) | Official stamps, viewer controls and timed sharing |
+| **Testing** | [0.2.6.7](testing/README.md) | Fresh privacy review, more reliable redraws and lower memory use on some skins |
 
 ## Install in Dalamud
 
-1. Open `/xlsettings` → **Experimental → Custom Plugin Repositories**. Add this address and save. If you already have it, skip to step 2.
+1. Open `/xlsettings` → **Experimental → Custom Plugin Repositories**. Add the address below once and save.
 
    ```text
    https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/pluginmaster.json
    ```
 
-2. Save your drawing in **Library** before updating. Open `/xlplugins` and install or update **Sharpie Studio** by **Mendeko**. Keep only one copy enabled.
-3. Type `/sharpie`. Choose **Enable sync** to share with friends or **Stay offline** to draw on your own. Once you’ve picked a painting target, click **Stamp**. Press **Esc** to finish.
+2. Save any drawing before updating. Open `/xlplugins` and install **Sharpie Studio** by **Mendeko**. Keep only one copy enabled. Leave **Receive plugin testing versions** off for Official.
+3. In game, type `/sharpie`. Choose **Stay offline** to draw right away or review privacy and click **Enable sync**. Choose your character, draw, then click **Stamp**. Press **Esc** to finish placing it.
 
-**Coming from 0.2.4.0?** Update your group together. The previous release uses a different sync service. Open `/sharpie` to review privacy once per character. If you used testing 0.2.5.3 or 0.2.5.4, your choice carries over. To stay on official releases, turn off **Receive plugin testing versions**.
+Coming from 0.2.4.0? Update your group together. Official 0.2.6.0 and Testing 0.2.6.7 can share stamps. Testing asks you to review privacy again on each character. [Join testing and see what changed](testing/README.md).
 
-**Testing 0.2.6.6** makes **Open** in `/xlplugins` go straight to **Draw**. **Settings** opens **Access**, and `/sharpie` remembers your last tab. [Join testing and check the update](testing/README.md) using the same repository.
+## In the studio
 
-## What’s new
-
-| In Studio | What you can do |
+| Tab | What you can do |
 | --- | --- |
-| **Library** | Add **RAWR! Hands Off My Man!** to a drawing or favorite it for later. |
-| **Marks** | Keep approved stamps for up to two hours while connected, even if the artist leaves. Artists can see and remove their work when they return. |
-| **Access** | Manage painting requests and viewers separately. Turn on **Privacy Mode** to disconnect. |
-| **Export** | Save eligible self-stamps as transparent artwork or make a personal skin copy. |
+| **Draw** | Aim, rotate and resize a stamp on visible skin. |
+| **Import** | Add a private image to a drawing for your own character. |
+| **Library** | Save your designs or add **RAWR! Hands Off My Man!** from **Official stamps**. |
+| **Marks** | Remove a stamp on you or withdraw your stamps on others. |
+| **Access** | Set painting permissions, choose viewers or go offline with **Privacy Mode**. |
+| **Export** | Save your own marks as transparent artwork or make an eligible personal skin copy. |
 
-When a character redraws, Sharpie restores the stamp on the newly loaded skin. You don’t need to add another stamp. The original timer keeps running.
+## Sharing & Privacy
 
-### Sharing & Privacy
+**You choose who paints and who sees it.** New characters start with **Ask first** for painting and **All eligible pairs** for visibility. Choose **Private** to limit a shared stamp to wearer and artist. Viewers normally need a link to both. Existing viewers can stay while linked to the wearer and allowed by their settings. Artists can allow new viewers after leaving by enabling **New viewers while I’m away** before placing the stamp.
 
-New characters start with **Ask first** for painting and **All eligible pairs** for visibility. Choose **Private** to limit a shared stamp to the wearer and artist. Viewers normally need links with both. Existing viewers can keep seeing a stamp while linked to the wearer. Artists can allow new viewers after leaving by enabling **Access → Sharing → New viewers while I’m away** before stamping. This starts off.
+**Approved stamps last up to two hours.** The wearer’s PC keeps the approved artwork in memory and can resend it through the service to eligible viewers. Ending the wearer’s sync session clears received stamps. Leaving as the artist can leave your work visible. Use **Marks** to withdraw it. Saved copies remain.
 
-The wearer’s PC holds the approved artwork in memory and resends it when needed. The service forwards the artwork and stores verification records, including a fingerprint and the expiration time. It does not save the stamp image in its database. The wearer’s session ends on disconnect, logout, zone change or plugin reload, clearing received marks.
+**Closing Studio leaves sync running.** Privacy Mode stops sync and official stamp downloads. Online artwork is unscreened and may be explicit or offensive. Use **Access** to hide artwork or block players.
 
-Sync sends matching codes, a connection key, pair and permission details and shared artwork over an encrypted connection. Cloudflare sees your public IP when you connect or download official stamps. Skin textures and sampled colors stay on your PC.
+<details>
+<summary>What leaves my PC?</summary>
 
-Closing Studio leaves sync running. **Privacy Mode** stops sync and official stamp downloads. Online artwork comes from other players and may be explicit or offensive. Use **Access** to hide artwork or block a player.
+Sync sends a character matching code, a connection key, pairing codes, permissions and shared artwork over an encrypted connection. Temporary codes can include nearby PlayerSync or Lightless pairs who do not use Sharpie. Skin textures, sampled tones and imported images stay local to Sharpie.
 
-[Read the full privacy details and time limits](release/README.md#privacy--data-handling) · [Choose who can see your stamps](release/README.md#who-can-see-stamps-on-me)
+The service forwards artwork without saving the stamp image in its database. It tracks permissions, viewers, artwork fingerprints and expiry. It keeps artist and stamp codes for 24 hours to prevent repeats. Your character code and device key fingerprint have no scheduled expiry.
+
+Cloudflare sees your public IP during sync and official stamp downloads. The download request omits your character code and key. Check your other plugins before enabling an exported skin mod.
+
+[Full privacy details and time limits](release/README.md#privacy--data-handling) · [Viewer settings](release/README.md#who-can-see-stamps-on-me)
+
+</details>
 
 ## Official releases
 
@@ -52,9 +62,9 @@ Closing Studio leaves sync running. **Privacy Mode** stops sync and official sta
 
 ### Help improve Sharpie
 
-[Suggest an improvement](https://github.com/mendeko/Sharpie-Test/issues/new) before starting a new feature. For bug reports, include your version, steps to reproduce and what each person saw. Hide player names and private artwork. Never post your settings folder or connection key.
+[Report a problem or suggest an improvement](https://github.com/mendeko/Sharpie-Test/issues/new). Include your version, steps and what each person saw. Remove player names and private artwork. Never post your settings folder or connection key.
 
-Independent builds and forks are welcome and remain unofficial. A change becomes official when Mendeko approves it and publishes it through the [Sharpie Studio feed](https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/pluginmaster.json).
+Independent builds and forks are welcome and remain unofficial. A change becomes official when Mendeko approves it and publishes it through the Sharpie Studio feed.
 
 ---
 

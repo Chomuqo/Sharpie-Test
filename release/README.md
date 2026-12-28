@@ -4,7 +4,7 @@
 
 ## What’s new in 0.2.6.0
 
-**Updating from 0.2.4.0** · Save your current drawing first. Open `/sharpie` after updating to review privacy for your character. Update your group to share stamps. The previous official release connects to a separate service. Testing 0.2.5.3 and 0.2.5.4 use the current service and keep their existing privacy choice.
+**Updating from 0.2.4.0** · Save your current drawing first. Open `/sharpie` after updating to review privacy for your character. Update your group to share stamps. The previous official release connects to a separate service. Official 0.2.6.0 and [Testing 0.2.6.7](../testing/README.md) use the same sync service. Each uses a different privacy revision.
 
 **Personal imports** · Images you import stay on your character. You can use the included tools to save or export your own eligible artwork. Choose **Library → Official stamps** or draw something new to share it with a friend.
 
@@ -61,7 +61,7 @@ Open `/sharpie` to choose **Stay offline** or **Enable sync**. You can draw, imp
 
 The first time you go online, **Enable sync** unlocks after 30 seconds. Click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
 
-If you have already reviewed privacy in testing 0.2.5.3 or 0.2.5.4, you can continue with that choice. Otherwise, sync stays off until you enable it. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
+If you return from Testing 0.2.6.7, you may need to review privacy again. When prompted, sync stays off until you enable it. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
 
 ### Player-created artwork
 
@@ -83,7 +83,7 @@ With the option on, Sharpie sends temporary codes for your blocked players to th
 
 Changes can affect existing shared marks immediately. Previously private self-stamps are never replayed. Imports always stay private. Choosing a viewer grants no permission to paint.
 
-Sharpie Studio 0.2.6.0 syncs with testing 0.2.5.3 and 0.2.5.4. Earlier official releases use the previous service. If a friend is missing, compare version numbers and check that both players enabled sync.
+Sharpie Studio 0.2.6.0 shares a service with Testing 0.2.6.7. The privacy review in Testing 0.2.6.7 requires a new choice. Switching back can prompt you again. Earlier official releases use the previous service. If a friend is missing, compare version numbers and check that both players enabled sync.
 
 ## UV Artwork Export
 
@@ -189,9 +189,9 @@ Choose **Access → Review privacy choices** to read the notice again. **Back** 
 <summary>Technical details</summary>
 
 - **Matching.** Sharpie creates a repeatable code from your character’s name and home world. These codes are pseudonymous. Someone who knows both can recognize a matching code. Pairings come from the clients, and Sharpie cannot verify game account ownership.
-- **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key so it can recognize returning players. Changing PCs or resetting plugin data can interrupt access.
+- **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key so it can recognize returning players. Neither has a scheduled expiry. Changing PCs or resetting plugin data can interrupt access.
 - **Artwork.** Sharpie uses an encrypted WebSocket to send your viewing preference, cropped stamp artwork, placement and texture dimensions, approval decisions and permission to keep a mark. The sync service processes stamp images in transit for review and sharing. It stores a fingerprint of the approved packet, artist and wearer codes, viewer and permission details and the deadline to enforce changes and expiry. It never writes the shared stamp image to its database. For 24 hours after placement, it keeps the stamp code and the artist’s matching code to prevent duplicate submissions.
-- **Nearby pairs.** Sharpie sends temporary codes for up to 64 nearby PlayerSync or Lightless pairs per connection, including pairs who may not use Sharpie. The service keeps these codes with the active connection. Only reciprocal matches exchange permission settings. Blocking someone in Sharpie while online sends a connection-specific code so the service can revoke earlier deliveries.
+- **Nearby pairs.** Sharpie sends temporary codes for up to 64 nearby PlayerSync or Lightless pairs per update, including pairs who may not use Sharpie. The service keeps these codes with the active connection. Only reciprocal matches exchange permission settings. Blocking someone in Sharpie while online sends a connection-specific code so the service can revoke earlier deliveries.
 - **Paint access.** An initial request under **Ask first** contains no artwork. The request and any one-time grant each expire within two minutes. One placement uses up the grant. The wearer then reviews the artwork. Session and permanent approvals allow aiming, local skin tone sampling and automatic acceptance.
 - **Local rendering.** Sharpie reads locally available skin textures to display permitted marks. The **Skin tone** paper option samples a permitted target’s color for the drawing background. Skin texture pixels, the paper sample and local file paths stay out of the stamp. Other plugins handle their own data.
 - **Saved copies.** Sharpie’s PMP exporter works on your own eligible skin. Keeping another artist’s stamp requires their permission. Only share pictures you have permission to use.

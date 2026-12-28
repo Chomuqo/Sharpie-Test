@@ -1,37 +1,40 @@
-# Sharpie Studio · Testing 0.2.6.6
+# Sharpie Studio · Testing 0.2.6.7
 
-[Official release 0.2.6.0](../README.md#install-in-dalamud) · [Studio guide](../release/README.md) · [Checksums](SHA256SUMS)
+[Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
-**New in the Dalamud installer.** Once you’re in game, expand **Sharpie Studio** in `/xlplugins`. **Open** now takes you to **Draw**, even if you closed Studio on a different tab. **Settings** opens **Access** with Privacy Mode, permissions and alerts. Both buttons expand a collapsed window. Use `/sharpie` to return to the last tab you used. Opening Settings stops active placement and keeps your drawing. If you still need to review privacy, that prompt comes first.
+**This update asks you to review privacy again.** Sync starts off for each character, including previously connected characters. You can stay offline immediately. The review keeps your saved designs, rules and connection key.
 
-You can still sync with the official 0.2.6.0 build. Some vanilla bodies use the same texture area on both sides, so a stamp can appear mirrored. This update leaves that mapping unchanged.
+## What changed
 
-**Changing bodies?** If the new body appears to use a different skin layout, Sharpie hides affected ink and labels it in **Marks**. You can remove hidden marks. Switch back to see marks that are still active. The original timer keeps running. Each player’s skin setup can affect what they see.
+- **Redraws.** Removing someone else’s mark while a skin reloads could also clear yours. Remaining marks can now return when that skin is ready. Removing several artists during disconnect takes one cleanup pass per character.
+- **Textures.** Recent skins stay in the cache ahead of unused ones. Direct BC7 reads need one fewer full-size copy. A 2048 × 2048 skin saves about 16 MiB of temporary allocations on this path.
+- **Privacy.** The overview and details explain the service, saved identifiers, official stamp downloads and how to withdraw shared work. **Draw → Copy details** still only copies to your clipboard.
 
 ## How to update
 
-1. Save your drawing and back up your settings and Designs folder. Reloading Sharpie ends your current sync session and clears temporary marks.
-2. Use the [regular Sharpie repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud, open `/xlplugins`, right-click **Sharpie Studio** and enable **Receive plugin testing versions**.
-3. Reopen the installer, update and check that `/sharpie` shows **Sharpie Studio Testing 0.2.6.6**. If you already use the [separate testing feed](pluginmaster.json), update there. Keep only one copy installed.
+1. Save your drawing and back up your settings and Designs folder. Reloading the plugin ends your sync session and clears temporary marks.
+2. Use the [regular repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio** and enable **Receive plugin testing versions**. If you already use the [separate testing feed](pluginmaster.json), update there. Keep only one copy installed.
+3. Reopen the installer and update. In game, type `/sharpie` and check for **Sharpie Studio Testing 0.2.6.7**. Official 0.2.6.0 shares the same sync service.
 
 ## What to check
 
-- **Open.** Click **Settings**, close Studio with **X**, then click **Open**. Check that **Draw** appears. Try **Open** again while viewing **Library** and check that your drawing is intact.
-- **Settings.** Collapse Studio and click **Settings**. Check that Studio expands on **Access** with Privacy Mode visible.
-- **Command.** Close Studio on **Access** and type `/sharpie`. Check that it reopens on **Access**.
+- **Privacy.** Close the notice once without choosing. Reopen it and try **Stay offline**. When ready, open **Access → Review privacy choices**. The first online choice requires 30 seconds of visible review and a click on **Enable sync**. Reopening after a choice should remember it on that character.
+- **Installer.** **Settings** opens **Access**. Close Studio and click **Open** to go to **Draw**. Try `/sharpie` to return to the last tab. Check that a drawing survives switching tabs.
+- **Marks.** Keep a self-stamp while a friend withdraws theirs during a redraw. Check the remaining mark on the skin and in **Marks**. The withdrawn mark should stay gone. Try disconnecting and reconnecting as the artist, then as the wearer.
+- **Skin and export.** Try a small asymmetric stamp. Compare the skin outside it with the original, preview an eligible skin copy and remove the mark. Report a freeze, camera jump, color shift or missing section.
+
+**Changing bodies** can hide ink when Sharpie detects a different layout. You can remove hidden marks under **Marks**. Returning to the original appearance can restore eligible marks with their original timer. Some vanilla bodies, including Lalafell, share texture coordinates across both sides. A stamp can mirror there. This update leaves that mapping unchanged.
 
 ### Reporting an issue
 
-For installer issues, include your version, which button you clicked and what happened. For stamp issues, after a placement attempt use **Draw → Copy details** at the bottom of the window. This copies the result, timings, texture lookup method, pixel source and count of skipped hair sections to your clipboard. You choose whether to share it. [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) with that line, the body type, whether you used Glamourer and what you saw. Leave out player names, full logs, file paths and private artwork.
+[Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) with your version, steps and what you saw. For a stamp issue, include the body type, whether you used Glamourer and the line from **Draw → Copy details** after the attempt. Leave out player names, full logs, file paths and private artwork.
 
-## Testing builds
+## Downloads
 
-| Version | Notes | Files |
-| --- | --- | --- |
-| **0.2.6.6** | Open goes straight to Draw | [Plugin](SharpieStudio-0.2.6.6-dist.zip) · [Source](SharpieStudio-0.2.6.6-source.zip) |
-| 0.2.6.5 | Open and Settings in the Dalamud installer | [Plugin](SharpieStudio-0.2.6.5-dist.zip) · [Source](SharpieStudio-0.2.6.5-source.zip) |
-| 0.2.6.4 | Female Hrothgar skin color and Skin Copy | [Plugin](SharpieStudio-0.2.6.4-dist.zip) · [Source](SharpieStudio-0.2.6.4-source.zip) |
+**Testing 0.2.6.7** · [Plugin ZIP](SharpieStudio-0.2.6.7-dist.zip) · [Matching source](SharpieStudio-0.2.6.7-source.zip) · [Checksums](SHA256SUMS)
 
-To return to official releases, use the regular repository and turn off **Receive plugin testing versions**. Check the installed version. Dalamud may require a reinstall to switch to a lower version.
+The source ZIP includes the guide, tests and build instructions.
+
+To return to Official, use the regular repository and turn off **Receive plugin testing versions**. Check the installed version. Dalamud may require a reinstall to switch to a lower version. Switching privacy revisions can prompt you again.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)

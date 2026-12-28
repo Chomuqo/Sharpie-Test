@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.6",
+    "AssemblyVersion": "0.2.6.7",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.6-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.6-dist.zip",
-    "LastUpdate": 1798480669,
-    "Changelog": "In /xlplugins, Open now takes you to Draw even after you close Settings. Settings still opens Access, and /sharpie remembers your last tab. Save your drawing before updating."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.7-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.7-dist.zip",
+    "LastUpdate": 1798483629,
+    "Changelog": "Save drawings before updating. Open /sharpie to review privacy again on each character. Sync waits for your choice. This build keeps remaining marks during skin reloads and reduces memory use for direct BC7 textures."
   }
 ]
