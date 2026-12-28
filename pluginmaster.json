@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.6.0",
+    "AssemblyVersion": "0.2.7.0",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,13 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.6.0-dist.zip",
-    "LastUpdate": 1798441576,
-    "Changelog": "Open /sharpie after updating from 0.2.4.0 and review privacy to sync with friends. Update your group together. Try Official stamps in Library. Imports stay on your character. Approved stamps can last up to two hours while the wearer stays connected. Returning artists can see and remove their work. Sharpie restores stamps after a skin redraw.",
-    "TestingAssemblyVersion": "0.2.6.7",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.6.7-dist.zip",
-    "TestingChangelog": "Save drawings before updating. Open /sharpie to review privacy again on each character. Sync waits for your choice. This build keeps remaining marks during skin reloads and reduces memory use for direct BC7 textures."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
+    "LastUpdate": 1798492964,
+    "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access."
   }
 ]

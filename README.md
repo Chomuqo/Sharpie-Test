@@ -8,8 +8,8 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 
 | Channel | Version | Highlights |
 | --- | --- | --- |
-| **Official** | [0.2.6.0](release/README.md) | Official stamps, viewer controls and timed sharing |
-| **Testing** | [0.2.6.7](testing/README.md) | Fresh privacy review, more reliable redraws and lower memory use on some skins |
+| **Official** | [0.2.7.0](release/README.md) | Improved skin compatibility, redraw recovery and installer shortcuts |
+| **Testing** | [0.2.6.7](testing/README.md) | These changes are now in Official. No newer test build is available. |
 
 ## Install in Dalamud
 
@@ -22,7 +22,14 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 2. Save any drawing before updating. Open `/xlplugins` and install **Sharpie Studio** by **Mendeko**. Keep only one copy enabled. Leave **Receive plugin testing versions** off for Official.
 3. In game, type `/sharpie`. Choose **Stay offline** to draw right away or review privacy and click **Enable sync**. Choose your character, draw, then click **Stamp**. Press **Esc** to finish placing it.
 
-Coming from 0.2.4.0? Update your group together. Official 0.2.6.0 and Testing 0.2.6.7 can share stamps. Testing asks you to review privacy again on each character. [Join testing and see what changed](testing/README.md).
+**Updating from Official 0.2.6.0?** Open `/sharpie` to review privacy once per character. If you already chose on Testing 0.2.6.7, Sharpie remembers that choice on the same PC and profile. Both builds use the same sync service.
+
+## What’s new in 0.2.7.0
+
+- **Skin compatibility.** Better support for vanilla and modded bodies, including Hrothgar, Roegadyn and Lalafell. Some vanilla layouts still mirror ink on both sides.
+- **Redraws.** Removing a friend’s mark during a skin reload keeps your remaining marks. If a body change hides ink, check **Marks**.
+- **Performance.** Sharpie prepares stamps in the background and uses less temporary memory for some large textures.
+- **Installer.** In `/xlplugins`, **Open** goes to **Draw** and **Settings** opens **Access**. Use `/sharpie` to return to your last tab.
 
 ## In the studio
 
@@ -58,7 +65,7 @@ Cloudflare sees your public IP during sync and official stamp downloads. The dow
 
 ## Official releases
 
-**0.2.6.0** · [Plugin ZIP](release/SharpieStudio-0.2.6.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.6.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
+**0.2.7.0** · [Plugin ZIP](release/SharpieStudio-0.2.7.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.7.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
 
 ### Help improve Sharpie
 

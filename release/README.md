@@ -1,16 +1,36 @@
-# Sharpie Studio 0.2.6.0
+# Sharpie Studio 0.2.7.0
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE) · [Release notice](../NOTICE.md)
 
-## What’s new in 0.2.6.0
+## What’s new in 0.2.7.0
 
-**Updating from 0.2.4.0** · Save your current drawing first. Open `/sharpie` after updating to review privacy for your character. Update your group to share stamps. The previous official release connects to a separate service. Official 0.2.6.0 and [Testing 0.2.6.7](../testing/README.md) use the same sync service. Each uses a different privacy revision.
+**Updating from Official 0.2.6.0?** Save your drawing before updating. Type `/sharpie` to review privacy once per character. You can stay offline immediately. If you already chose on Testing 0.2.6.7, that choice carries over on the same PC and profile. Saved rules, designs and the device key remain in place.
 
-**Personal imports** · Images you import stay on your character. You can use the included tools to save or export your own eligible artwork. Choose **Library → Official stamps** or draw something new to share it with a friend.
+**Skin compatibility.** Sharpie reads more vanilla and modded skin textures and handles repeating texture coordinates. It separates hair from skin when placing stamps and preserves skin color on female Hrothgar. Stamp preparation runs in the background. When a body change makes a mark incompatible, look in **Marks** for its status.
 
-**New in the Library** · Try **RAWR! Hands Off My Man!** under **Official stamps**. Press **Add layer** and adjust size and rotation before placing it. The credit stays in the Library.
+**Removing marks during a redraw.** If a friend’s mark is removed while your character reloads, your remaining marks can reappear once the correct skin is ready. Sharpie groups cleanup for several departing artists on the same character. It also reuses recently read textures more effectively and needs less temporary memory for direct BC7 reads.
 
-**After a redraw** · Sharpie restores approved artwork when a character’s skin finishes loading. The original time limit and permissions stay in effect. Recovery uses the artwork already on your PC.
+**Open and Settings in Dalamud.** Expand **Sharpie Studio** in `/xlplugins` while in game. **Open** always takes you to **Draw**, even if you closed Studio on another tab. **Settings** takes you to the top of **Access** for Privacy Mode, permissions, sharing and alerts. Both buttons expand a collapsed window. Settings stops active stamp placement and keeps your drawing. If you still need to review privacy, that prompt appears first.
+
+## Skin and stamp behavior
+
+**Female Hrothgar skin.** To prevent the area around stamps from turning black on Rue+ and similar setups, Sharpie keeps color in pixels whose alpha channel is used for material data. It reads BC7 skins directly, including when the original texture has to come from the game’s graphics memory.
+
+**Skin Copy.** Preview follows the active character’s texture redirects and checks installed mod files before reading them. Display-only textures stay out of the export. A missing or unverified file can still prevent a preview.
+
+**Changing bodies.** Your header follows the drawn character when that information is available. If Sharpie detects a change in the body or skin mapping, affected marks stay listed in **Marks** as **Hidden on this body** or **Partly hidden**. Return to the original appearance to see eligible ink again. You can remove hidden marks and any timer keeps running. A redraw does not send another stamp.
+
+**Limits.** These checks use the drawn model, declared skin texture, material variant and sampler settings. A compatible replacement can sometimes hide a mark. Two different layouts can also look identical to these checks. A received mark is associated with the first body on which this client successfully displays it. Different Penumbra collections can still show different results. Sharpie does not convert stamps between body layouts. Some vanilla bodies, including Lalafell, use the same texture coordinates on both sides. A stamp can appear mirrored there. The body model and its mapping stay unchanged.
+
+**Large textures.** Sharpie prepares the stamp in the background and limits temporary ink storage to the affected area where possible. It still needs to read and upload the skin. Wait for confirmation between clicks.
+
+**Troubleshooting.** After a placement attempt, use **Draw → Copy details** at the bottom of the window. The one-line report includes the version, placement stage, texture dimensions, coordinate ranges, how the sampler was identified, the pixel source, skipped hair sections, sample counts, input mode and timings. Copying puts it on your clipboard. Sharpie does not send it. No character names, file paths, keys or artwork are included.
+
+**Who should update?** Each PC renders its own view of a stamp. Update the artist, wearer and viewers for the same fixes. Reloading the plugin ends the current session and clears temporary stamps.
+
+**Checking the update.** On a female Hrothgar, start with no marks. Place a small L on the chest or forearm and compare the skin outside the mark to its original appearance. Add a second mark, check **Export → Preview my copy**, then remove both marks. If the skin changes color or the preview fails, copy the details after the next stamp. `pixels=file-bc7` means Sharpie read a local BC7 file. `pixels=direct-bc7` means it used a direct copy of the active texture for display.
+
+**Try it with a friend.** Place a stamp with permission, wait for acceptance and have the artist leave the area. Keep the wearer connected in the same zone. When the artist comes back, let the character finish loading. Check that the stamp stays visible, appears once under **Marks** and has its original time left. Remove it and check that it stays gone after another redraw.
 
 **Come back to your stamp.** Once you and the wearer link again, Sharpie automatically restores your approved stamp with its original time remaining. You can remove it under **Marks**. Coming back 40 minutes after approval leaves 1 hour and 20 minutes. Seeing your old stamp gives you no new painting or sampling permission.
 
@@ -26,11 +46,11 @@
 
 ## Artwork and stamps
 
-**Blank RAWR preview.** Sharpie now reads the verified PNG directly, retries a temporary load failure once and checks for visible ink before enabling **Add layer**. Use **Library → Official stamps → Reload** to rebuild a preview, or **Retry** after an error. Remove any old blank layer and add the stamp again. Reloading the preview leaves your drawing alone.
+**Official stamp previews.** Sharpie reads the verified PNG directly, retries a temporary load failure once and checks for visible ink before enabling **Add layer**. Use **Library → Official stamps → Reload** to rebuild a preview, or **Retry** after an error. Remove any old blank layer and add the stamp again. Reloading the preview leaves your drawing alone.
 
 **Private imports.** Open **Import** and read the local-use notice. Select **I agree** to continue or **Cancel** to return to Draw. You can review the notice in Import. Sharpie remembers this choice on this PC separately from online consent.
 
-Imported PNG, JPEG and supported WebP files stay on your character in this version. You can edit, save and export eligible artwork. You cannot stamp an import on another player or share it through Sharpie, even with permission. The same applies to tiny images, hidden layers, mixed drawings, flattened copies and older saves whose origin is unknown. Look for **Local only**. If a friend is selected, press **Select my character**.
+Imported PNG, JPEG and supported WebP files stay on your character in this build. You can edit, save and export eligible artwork. You cannot stamp an import on another player or share it through Sharpie, even with permission. The same applies to tiny images, hidden layers, mixed drawings, flattened copies and older saves whose origin is unknown. Look for **Local only**. If a friend is selected, press **Select my character**.
 
 **Start sharing again.** Delete each private layer in Draw. Hiding, erasing or clearing a layer keeps its private status because undo could restore the image. Deleting the last remaining private layer leaves a fresh sketch. A flattened private save cannot be separated into its original layers. Save your work before deleting layers.
 
@@ -44,24 +64,24 @@ The sync service delivers eligible projected artwork. Sharpie applies import res
 
 ## Install or update
 
-1. Save your drawing in **Library**. Back up your Designs folder before changing versions. In `/xlsettings`, open **Experimental → Custom Plugin Repositories**. Add the following address if it is not already listed and save.
+1. Save your drawing in **Library** and back up your Designs folder. In `/xlsettings`, go to **Experimental → Custom Plugin Repositories**. Add the following address if it is not already listed and save.
 
    ```text
    https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/pluginmaster.json
    ```
 
-2. In `/xlplugins`, install or update **Sharpie Studio** by **Mendeko**. Disable any standalone or development copy. To stay on official releases, turn off **Receive plugin testing versions**. Open `/sharpie` and check that the title shows **0.2.6.0**.
-3. Use the arrow next to **X** to collapse the window to its title bar. You can keep placing a stamp while collapsed. Press **Esc** in the game world to finish.
+2. In `/xlplugins`, install or update **Sharpie Studio** by **Mendeko**. To stay on Official, turn off **Receive plugin testing versions**. If you previously used the separate testing feed, switch to the regular address above. Keep one copy enabled.
+3. Once your character is in the world, type `/sharpie` and check the title for **0.2.7.0**. Use the arrow beside **X** to collapse the window. You can continue placing a stamp while collapsed. Press **Esc** while aiming in the game world to stop.
 
-Studio starts closed. Type `/sharpie` to show Studio with your last layout, collapsed or expanded. Type it again or click **X** to close. Studio hides during area changes. Logging out or reloading the plugin closes it until the next command.
+Studio starts closed. Type `/sharpie` to return to your last tab with your last layout, collapsed or expanded. Type it again or click **X** to close. Studio hides during area changes. Logging out or reloading the plugin closes it until you open it again.
 
 ## First time in Studio
 
 Open `/sharpie` to choose **Stay offline** or **Enable sync**. You can draw, import images and stamp yourself offline immediately. **Privacy & sharing details** explains how pairing works and what sync sends.
 
-The first time you go online, **Enable sync** unlocks after 30 seconds. Click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
+The first time you go online with this notice, **Enable sync** unlocks after 30 seconds of visible review. You must click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
 
-If you return from Testing 0.2.6.7, you may need to review privacy again. When prompted, sync stays off until you enable it. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
+Official 0.2.7.0 and Testing 0.2.6.7 share the same notice. A choice from Official 0.2.6.0 needs a new review. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
 
 ### Player-created artwork
 
@@ -83,7 +103,7 @@ With the option on, Sharpie sends temporary codes for your blocked players to th
 
 Changes can affect existing shared marks immediately. Previously private self-stamps are never replayed. Imports always stay private. Choosing a viewer grants no permission to paint.
 
-Sharpie Studio 0.2.6.0 shares a service with Testing 0.2.6.7. The privacy review in Testing 0.2.6.7 requires a new choice. Switching back can prompt you again. Earlier official releases use the previous service. If a friend is missing, compare version numbers and check that both players enabled sync.
+Official 0.2.7.0, Official 0.2.6.0 and Testing 0.2.6.7 share the same sync service. Official 0.2.4.0 used a separate service. If a friend is missing, compare version numbers and check that both players enabled sync.
 
 ## UV Artwork Export
 
@@ -159,7 +179,7 @@ Each PMP contains a full personal diffuse texture. Use art and skins you have pe
 
 Sharpie uses your character’s name and home world to create a matching code on your PC. Your permissions are saved on this PC.
 
-When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Imported and mixed drawings remain local in this version.
+When you connect, Sharpie sends your matching code, a connection key, pairing and permission details, and stamp artwork over an encrypted connection. Pairing uses temporary codes for nearby PlayerSync or Lightless pairs, including those who may not use Sharpie. Only mutual matches see each other online through Sharpie. Skin textures and sampled tones stay on your PC. Imported and mixed drawings remain local in this release.
 
 **Your connection.** Cloudflare sees the public IP address of your connection when you sync or download official stamps. Sharpie uses this address to limit repeated attempts to connect. It does not share your IP address with other players. Official stamp downloads omit your character code and connection key.
 
@@ -189,11 +209,11 @@ Choose **Access → Review privacy choices** to read the notice again. **Back** 
 <summary>Technical details</summary>
 
 - **Matching.** Sharpie creates a repeatable code from your character’s name and home world. These codes are pseudonymous. Someone who knows both can recognize a matching code. Pairings come from the clients, and Sharpie cannot verify game account ownership.
-- **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key so it can recognize returning players. Neither has a scheduled expiry. Changing PCs or resetting plugin data can interrupt access.
+- **Reconnecting.** Sharpie generates a random connection key for each character on your PC. Windows protects the saved key. The service keeps the matching code and a fingerprint of the key to recognize returning players. Neither has a scheduled expiry. Changing PCs or resetting plugin data can interrupt access.
 - **Artwork.** Sharpie uses an encrypted WebSocket to send your viewing preference, cropped stamp artwork, placement and texture dimensions, approval decisions and permission to keep a mark. The sync service processes stamp images in transit for review and sharing. It stores a fingerprint of the approved packet, artist and wearer codes, viewer and permission details and the deadline to enforce changes and expiry. It never writes the shared stamp image to its database. For 24 hours after placement, it keeps the stamp code and the artist’s matching code to prevent duplicate submissions.
 - **Nearby pairs.** Sharpie sends temporary codes for up to 64 nearby PlayerSync or Lightless pairs per update, including pairs who may not use Sharpie. The service keeps these codes with the active connection. Only reciprocal matches exchange permission settings. Blocking someone in Sharpie while online sends a connection-specific code so the service can revoke earlier deliveries.
 - **Paint access.** An initial request under **Ask first** contains no artwork. The request and any one-time grant each expire within two minutes. One placement uses up the grant. The wearer then reviews the artwork. Session and permanent approvals allow aiming, local skin tone sampling and automatic acceptance.
-- **Local rendering.** Sharpie reads locally available skin textures to display permitted marks. The **Skin tone** paper option samples a permitted target’s color for the drawing background. Skin texture pixels, the paper sample and local file paths stay out of the stamp. Other plugins handle their own data.
+- **Local rendering.** Sharpie reads locally available skin textures to display permitted marks. It can reuse decoded originals in memory on your computer for up to 20 seconds. The cache holds up to eight entries within 128 MiB and clears on a session reset. The **Skin tone** paper option samples a permitted target’s color for the drawing background. Skin texture pixels, the paper sample and local file paths stay out of the stamp. Other plugins handle their own data.
 - **Saved copies.** Sharpie’s PMP exporter works on your own eligible skin. Keeping another artist’s stamp requires their permission. Only share pictures you have permission to use.
 
 </details>
@@ -204,6 +224,6 @@ Each body holds up to 13 marks, including pending artwork. The sync service supp
 
 Use Bash with .NET SDK 10, NuGet package access or a populated cache, curl, sha256sum, zip and unzip. Set DALAMUD_HOME to an absolute directory containing matching Dalamud API 15 files, or the script will download and verify the pinned distribution. Run `bash build.sh` from the extracted folder. The out folder receives the compiled plugin, its manifest, license notices, a distribution ZIP and checksums. The packaged plugin uses a fixed revision of the quill icon. The installed plugin shows the /sharpie command in Dalamud’s command list.
 
-The offline checks use generated test data and simulated events. No live sync calls are made. They check startup, command handling, loading screens, logout, placement, scaling, rotation, controls, texture sharing, redraw detection, body slot selection after a skin change, UV seams, resampling, image transforms, saved ink, permissions, request behavior, mark management, message encoding and TEX/PMP output. Live testing still needs FFXIV, Windows audio, actual pairing, the service and Penumbra. Try a rotated asymmetric mark on yourself first. Then test an incoming request with the main window closed, review a deferred request and try a new skin copy.
+The offline checks use generated test data and simulated events. No live sync calls are made. They check startup, installer buttons, command handling, loading screens, logout, placement, scaling, rotation, controls, texture sharing, redraw detection, body slot selection after a skin change, UV seams, resampling, image transforms, saved ink, permissions, request behavior, mark management, message encoding and TEX/PMP output. Live testing still needs FFXIV, Windows audio, actual pairing, the service and Penumbra. Try a rotated asymmetric mark on yourself first. Then test an incoming request with the main window closed, review a deferred request and try a new skin copy.
 
-Back up any new INK2 files before returning to an older release. Older versions may skip those files or allow imported artwork to be shared. See [LICENSE](../LICENSE) and [the release notice](../NOTICE.md) for redistribution information.
+Back up your INK2 files before using versions older than 0.2.5.0. Those versions skip INK2 files and may have different import restrictions. See [LICENSE](../LICENSE) and [the release notice](../NOTICE.md) for redistribution information.

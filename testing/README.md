@@ -2,7 +2,7 @@
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
-**This update asks you to review privacy again.** Sync starts off for each character, including previously connected characters. You can stay offline immediately. The review keeps your saved designs, rules and connection key.
+**Testing 0.2.6.7 has graduated to [Official 0.2.7.0](../release/README.md).** Both versions have the same features, sync service and privacy notice. If you already made a privacy choice on this character and PC, it carries over. There is no newer test build at the moment.
 
 ## What changed
 
@@ -10,11 +10,12 @@
 - **Textures.** Recent skins stay in the cache ahead of unused ones. Direct BC7 reads need one fewer full-size copy. A 2048 × 2048 skin saves about 16 MiB of temporary allocations on this path.
 - **Privacy.** The overview and details explain the service, saved identifiers, official stamp downloads and how to withdraw shared work. **Draw → Copy details** still only copies to your clipboard.
 
-## How to update
+## Choosing a channel
 
-1. Save your drawing and back up your settings and Designs folder. Reloading the plugin ends your sync session and clears temporary marks.
-2. Use the [regular repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio** and enable **Receive plugin testing versions**. If you already use the [separate testing feed](pluginmaster.json), update there. Keep only one copy installed.
-3. Reopen the installer and update. In game, type `/sharpie` and check for **Sharpie Studio Testing 0.2.6.7**. Official 0.2.6.0 shares the same sync service.
+- **For the current release**, save your drawing, use the [regular repository](../README.md#install-in-dalamud) and update to **0.2.7.0** in `/xlplugins`. Turn off **Receive plugin testing versions** to stay on Official.
+- **For future tests**, watch this page. The regular feed will offer the testing option again when a newer preview is ready. The [separate testing feed](pluginmaster.json) still serves **0.2.6.7**.
+
+Keep only one copy installed. Reloading the plugin ends your current sync session and clears temporary marks.
 
 ## What to check
 
@@ -34,7 +35,5 @@
 **Testing 0.2.6.7** · [Plugin ZIP](SharpieStudio-0.2.6.7-dist.zip) · [Matching source](SharpieStudio-0.2.6.7-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions.
-
-To return to Official, use the regular repository and turn off **Receive plugin testing versions**. Check the installed version. Dalamud may require a reinstall to switch to a lower version. Switching privacy revisions can prompt you again.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)
