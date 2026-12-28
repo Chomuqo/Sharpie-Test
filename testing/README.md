@@ -1,8 +1,12 @@
-# Sharpie Studio · Testing 0.2.5.3
+# Sharpie Studio · Testing 0.2.5.4
 
 ## What's new in testing
 
-**Update everyone first.** All testers need 0.2.5.3 and a fresh privacy choice in `/sharpie`. This version replaces the previous testing connection. Updating ends the old test session, so temporary marks from 0.2.5.2 clear. Official 0.2.4.0 still uses its own service.
+**Stamps after a redraw.** If you come back to a character and their skin changes as it loads, Sharpie rebuilds the affected part of the stamp from the artwork you already received. You can leave **Marks** closed. You don’t need to place another stamp. Recovery keeps the original time left and permissions and sends no extra artwork requests.
+
+**Who should update?** The fix runs on the PC displaying the character. Update each artist and viewer who wants the fix. Testing 0.2.5.3 and 0.2.5.4 can sync with each other. Your privacy choice from 0.2.5.3 carries over. Reloading the plugin ends your current sync session, so update before anyone stamps you. Official 0.2.4.0 still uses its own service.
+
+**Try it with a friend.** Place a stamp with permission, wait for acceptance and have the artist leave the area. Keep the wearer connected in the same zone. When the artist comes back, let the character finish loading. Check that the stamp stays visible, appears once under **Marks** and has its original time left. Remove it and check that it stays gone after another redraw.
 
 **Come back to your stamp.** Once you and the wearer link again, Sharpie automatically restores your approved stamp with its original time remaining. You can remove it under **Marks**. Coming back 40 minutes after approval leaves 1 hour and 20 minutes. Seeing your old stamp gives you no new painting or sampling permission.
 
@@ -14,7 +18,7 @@
 
 **Marks** shows the artist and time left for received stamps. Use **Remove** or **Block artist** to clear a stamp while the artist is away. As the artist, you can use **Withdraw my stamps on others** while connected, even after returning from a different area. This clears all your pending and approved stamps on other players in the testing service. It leaves self-stamps and exported copies alone.
 
-**Privacy Mode** is the large shield switch at the top right of **Access**. Open `/sharpie` to review the new privacy notice once for each character. Your existing rules, designs and connection key carry over. Check your settings before enabling sync. New characters start with **All eligible pairs** for visibility and **Ask first** for painting.
+**Privacy Mode** is the large shield switch at the top right of **Access**. Open `/sharpie` to review privacy the first time you use this version of the notice on a character. Your existing rules, designs and connection key carry over. Check your settings before enabling sync. New characters start with **All eligible pairs** for visibility and **Ask first** for painting.
 
 ## Artwork and stamps
 
@@ -36,7 +40,7 @@ The testing service delivers eligible projected artwork. Sharpie applies import 
 
 ## Get the update
 
-Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.3**. Keep other copies disabled.
+Save your current design in **Library** and back up your Designs folder. Use the [usual repository](../README.md#install-in-dalamud). Enable plugin testing in Dalamud. Right-click **Sharpie Studio** in `/xlplugins`, check **Receive plugin testing versions**, reopen the installer and update to **0.2.5.4**. Keep other copies disabled.
 
 ## First time in Studio
 
@@ -44,7 +48,7 @@ Open `/sharpie` to choose **Stay offline** or **Enable sync**. You can draw, imp
 
 The first time you go online, **Enable sync** unlocks after 30 seconds. Click it to connect. If you start offline, turning off **Access → Privacy Mode** brings up the same countdown.
 
-This update pauses sync for a one-time review, including on existing characters. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
+If you have already reviewed privacy in 0.2.5.3, you can continue with that choice. Otherwise, sync stays off until you enable it. Closing the notice without choosing keeps you offline and brings it back next time you open Studio. After you choose, Sharpie remembers your decision for this character and privacy revision on this PC. Use **Access → Review privacy choices** to see it again. Switching to a version with another privacy revision can prompt you again.
 
 ### Player-created artwork
 
@@ -97,7 +101,7 @@ Start with a clean canvas. In **Library → Official stamps**, use **Add layer**
 2. With **Ask first**, click **Ask to paint**. This sends a request without any art. The other player can decline, allow one placement or choose a longer permission.
 3. Paint access includes aiming and local skin tone sampling. One placement expires within two minutes. After placement the wearer reviews the stamp. Session and permanent approvals also accept new artwork automatically.
 4. In **Access**, have the wearer try **All eligible pairs**, **Selected players** and **Private**. Check what a third player sees when paired with both of you. Confirm that a viewer still needs permission to paint.
-5. Choose **Always allow** for a trusted artist. Have them leave after the stamp is accepted. Keep the wearer online and in the same area. When the artist returns, check the same stamp appears once with the original timer. Try removing it as the artist.
+5. Choose **Always allow** for a trusted artist. Have them leave after the stamp is accepted. Keep the wearer online and in the same area. When the artist returns, wait for the skin to finish loading. Check that the same stamp stays visible without placing a second one. Verify that Marks shows a single copy with the original time left. Try removing it as the artist.
 6. Have the artist turn on **Access → Sharing → New viewers while I’m away** before placing a fresh stamp. Let them leave. Have a new viewer approach the wearer. The viewer needs a mutual Sharpie link with the wearer and must be in the wearer’s allowed audience. Compare with the option off on a fresh stamp.
 7. Switch the wearer to **Private**. Check the viewer loses access. Test **Block artist**, **Remove**, **Withdraw my stamps on others** and **Privacy Mode** on separate stamps.
 
@@ -154,10 +158,10 @@ Include the plugin version, the steps you took, the expected result and what eac
 
 [Checksums](SHA256SUMS)
 
-- **Current 0.2.5.3** · [Plugin ZIP](SharpieStudio-0.2.5.3-dist.zip) · [Matching source](SharpieStudio-0.2.5.3-source.zip)
-- **Previous 0.2.5.2** · [Plugin ZIP](SharpieStudio-0.2.5.2-dist.zip) · [Matching source](SharpieStudio-0.2.5.2-source.zip)
-- **Earlier 0.2.5.1** · [Plugin ZIP](SharpieStudio-0.2.5.1-dist.zip) · [Matching source](SharpieStudio-0.2.5.1-source.zip)
+- **Current 0.2.5.4** · [Plugin ZIP](SharpieStudio-0.2.5.4-dist.zip) · [Matching source](SharpieStudio-0.2.5.4-source.zip)
+- **Previous 0.2.5.3** · [Plugin ZIP](SharpieStudio-0.2.5.3-dist.zip) · [Matching source](SharpieStudio-0.2.5.3-source.zip)
+- **Earlier 0.2.5.2** · [Plugin ZIP](SharpieStudio-0.2.5.2-dist.zip) · [Matching source](SharpieStudio-0.2.5.2-source.zip)
 
-Testing 0.2.5.2 can still draw offline. Its old sync protocol has retired. Testing 0.2.5.1 uses the original service. Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/7216d1fe670458981bf84371cb4a8d6c472d0cf8/testing). Versions before 0.2.5.1 can share imports and skip INK2 saves. Back up your Designs folder before switching versions.
+Testing 0.2.5.2 can still draw offline. Its sync protocol has retired. Older releases remain in [Git history](https://github.com/mendeko/Sharpie-Test/tree/1abeb71ef6e4712184cdd8cfb9f928ac23467de1/testing). Versions before 0.2.5.1 can share imports and skip INK2 saves. Back up your Designs folder before switching versions.
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE)

@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.5.3",
+    "AssemblyVersion": "0.2.5.4",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.3-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.3-dist.zip",
-    "LastUpdate": 1798439050,
-    "Changelog": "Update everyone to testing 0.2.5.3 and open /sharpie to review privacy. Returning artists can see and remove their stamps with the original timer. Access → Sharing → New viewers while I’m away is optional and starts off. The wearer resends approved artwork from memory. The testing service keeps verification records without saving stamp images."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.4-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.5.4-dist.zip",
+    "LastUpdate": 1798440818,
+    "Changelog": "Fixes stamps disappearing when a character redraws. Sharpie restores the artwork on the correct body part using the time left on the original stamp. Update the PC viewing the character. Compatible with testing 0.2.5.3. Your privacy choice carries over."
   }
 ]

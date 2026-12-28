@@ -21,7 +21,7 @@ Open `/sharpie` after updating. Each character starts offline until you select *
 
 Sharpie saves your choice on this PC for each character and privacy revision. Switching to a different privacy revision can bring the notice back.
 
-**Testing with friends?** Everyone needs [testing 0.2.5.3](testing/README.md) for the separate testing service. Open `/sharpie` to review the updated notice. Approved stamps can stay for up to two hours from approval while the wearer stays connected. The wearer’s PC resends the artwork when the artist returns or an eligible viewer arrives. Artists can opt in to new viewers while away. Imports stay on your own character.
+**Testing with friends?** [Testing 0.2.5.4](testing/README.md) fixes disappearing stamps after a character redraws. Update the PC displaying the character. Testing 0.2.5.3 and 0.2.5.4 use the same separate service. Approved stamps can stay for up to two hours while the wearer stays connected. Artists can opt in to new viewers while away. Imports stay on your own character.
 
 ### Sharing & Privacy
 
