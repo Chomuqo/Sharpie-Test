@@ -1,7 +1,7 @@
 <p align="center">
   <img src="../studio-icon.png" width="64" height="64" alt="Sharpie Studio quill">
 </p>
-<h1 align="center">Sharpie Studio · Testing 0.2.7.14</h1>
+<h1 align="center">Sharpie Studio · Testing 0.2.8.1</h1>
 <p align="center">
   <a href="../README.md#install-in-dalamud">Install</a> ·
   <a href="../release/README.md">Official guide</a> ·
@@ -10,24 +10,28 @@
   <a href="#downloads">Downloads</a>
 </p>
 
-> [!NOTE]
-> **Official 0.2.8.0 includes this preview.** There is no newer test build on the regular feed.
-
 ## Get the update
 
-- **Moving to Official** · Save your drawing. Use the [regular repository](../README.md#install-in-dalamud), turn off **Receive plugin testing versions** in `/xlplugins` and update to **0.2.8.0**.
-- **Continuing to test** · The [separate testing feed](pluginmaster.json) still serves **0.2.7.14**. The regular repository can offer previews again once a test build is newer than Official.
+**Save your drawing first.** Reloading Sharpie clears temporary stamps. In `/xlplugins`, enable **Receive plugin testing versions** for Sharpie Studio on the [regular repository](../README.md#install-in-dalamud) and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled. Check that `/sharpie` shows **Testing 0.2.8.1**. Official stays on **0.2.8.0**.
 
-Keep one copy enabled. Settings carry over on the same character and PC. Reloading ends the current sync session and clears temporary marks.
+## Try the new exports
 
-[Face Sync](#face-sync) · [Changing areas](#taking-stamps-into-a-venue) · [Converter](#face-and-body-converter) · [Diagnostics](#diagnostics)
+| In Convert & Export | Choose this when you want to… |
+| --- | --- |
+| **Save stamps as PNG** | Keep your own stamps on a transparent background. Pick **As placed** for one PNG per skin texture, or select one stamp and choose **Original drawing** for the 384 × 384 artwork. |
+| **Export stamped skin** | Preview your skin with selected marks and save a new Penumbra mod. A friend’s stamp needs their permission to keep it. The file name becomes the mod name. |
+| **Face & body conversion** | Fix stamps appearing on both sides. Scan your usual setup and save a separate mod for the supported face or body. It contains no stamps. Your originals stay untouched. |
 
-## What changed in 0.2.7.14
+### Choose where to save
 
-- **Custom face textures.** Sharpie can now paint and convert supported faces with extra identifiers in texture names. If you saw `FACE-BIND-003` or `FACE-BIND-008`, keep the original sculpt enabled, disable any previous Sharpie face conversion and wait for the redraw. Try a small cheek stamp and a fresh scan. Check [Diagnostics](#diagnostics) for **base verified**.
-- **[Face and body converter](#face-and-body-converter).** New PMPs use subfolders so Penumbra’s advanced editor can find the models, materials and textures. You can keep using existing conversions.
+1. Browse with the shortcuts, drives, **Back** and **Up**, or paste a full folder path into **Save in**. Choose **Go** to see its subfolders.
+2. To make a folder, select **New folder**, enter its name and choose **Create & open**. This creates the folder immediately. Cancelling the export leaves that folder in place.
+3. Enter a file name. Sharpie adds the extension. If you export more than one PNG, name the new folder for the set. If a name is taken, choose another. **Cancel** closes the dialog without exporting.
+4. Click **Save**, then **Open saved folder**. The last location is kept in memory for the current session. Choose a private location for personal mods. Your folder path stays out of the package and Diagnostics.
 
-**Previously saw “invalid mip” during a face or body scan?** Try the [converter](#face-and-body-converter) again with your usual mods enabled. Recovery is automatic. For one-sided stamps on a mirrored model, you still need to save the PMP, enable it in Penumbra and redraw. If your existing conversion works, you can keep it.
+Renaming a conversion PMP leaves layout detection intact. **Saving a PMP does not install it.** Import it into your personal Penumbra collection, keep the usual mods enabled, give the copy higher priority, enable it and redraw. To go back, disable the copy and redraw.
+
+[Face Sync](#face-sync) · [Changing areas](#taking-stamps-into-a-venue) · [Conversion](#face-and-body-converter) · [Diagnostics](#diagnostics)
 
 ## Face Sync
 
@@ -48,7 +52,7 @@ If access changes while you aim, start placement again. Turning Face Sync on doe
 
 Your audience settings determine who may see stamps on you. Sharpie sends the projected ink and a short layout code. Models, skin, makeup and conversion packages stay on your PC in Sharpie. A viewer can see a converted face stamp when their loaded layout matches, even if local file names differ.
 
-If one person sees the original face and another sees a conversion, Sharpie hides the affected stamp, including any connected body piece, until the layout matches. A different layout on the wearer can cancel a pending placement. Unrelated body stamps can still show. For a mirrored face, use **Convert & Export → Converter** to make a reusable layout for one-sided stamps. Import and enable the PMP in Penumbra and redraw once. Stamping and viewing artwork do not trigger a Penumbra redraw.
+If one person sees the original face and another sees a conversion, Sharpie hides the affected stamp, including any connected body piece, until the layout matches. A different layout on the wearer can cancel a pending placement. Unrelated body stamps can still show. For a mirrored face, use **Convert & Export → Face & body conversion** to make a reusable layout for one-sided stamps. Import and enable the PMP in Penumbra and redraw once. Stamping and viewing artwork do not trigger a Penumbra redraw.
 
 ## Taking stamps into a venue
 
@@ -66,7 +70,7 @@ Select your own character in **Draw** and aim at a cheek, shoulder, hand, leg or
 | --- | --- |
 | **This face may mirror stamps** | Choose **Convert face** to open the face converter. |
 | **Torso**, **Hands**, **Legs** or **Feet** may mirror stamps | Choose **Convert body** to open the body converter with that piece selected. |
-| **Sharpie layout active** in green | Stamp normally. To keep selected marks, use **Convert & Export → Skin copy** and keep the conversion enabled underneath it. |
+| **Sharpie layout active** in green | Stamp normally. To keep selected marks, use **Convert & Export → Export stamped skin** and keep the conversion enabled underneath it. |
 | **Naturally asymmetric** | The check found no shared samples between sides. Try a small letter on one side. |
 | **One-sided stamps** | Open **Face converter** or **Body converter** to check manually. The general body shortcut selects **All equipped skin**. |
 
@@ -80,30 +84,22 @@ New **Face** and **Body** converter PMPs keep `meta.json` at the top and place t
 
 Existing conversions still work. To browse an older conversion in the editor, disable it, let the original mods redraw, then scan and import a fresh PMP. Keep only one conversion active for the same area. Moving files by hand can break the redirects.
 
-Sharpie recognizes face textures with identifiers after the map role, such as `_fac_base_12ab34.tex`, `_fac_norm_97cd.tex` and `_fac_mask_v2.tex`. Leave the original files and names in place. Sharpie verifies the primary skin material and matches the declared color map to the live texture. Conflicting sampler assignments still stop the operation. The converter needs one base, one normal and one mask.
-
-Testing 0.2.7.14 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
+If a previous scan stopped at **bone range exceeds the bone map** or **empty mesh still declares submeshes**, scan the same face or outfit again with your usual mods enabled. Sharpie can preserve unused bone data on verified empty parts. Leave the sculpt as it is. Sharpie handles the UV and texture work and saves a separate mod for you to enable in Penumbra.
 
 | In Convert & Export | What it saves |
 | --- | --- |
-| **UV Artwork** | Your own ink on a transparent PNG |
-| **Skin copy** | Your skin with selected, permitted stamps baked into a PMP |
-| **Converter** | A private PMP with a remapped model, material and textures, without any Sharpie marks |
+| **Save stamps as PNG** | Your own ink on a transparent PNG |
+| **Export stamped skin** | Your skin with selected, permitted stamps baked into a PMP |
+| **Face & body conversion** | A private PMP with a remapped model, material and textures, without any Sharpie marks |
 
-1. **Scan.** Choose **My character**. Keep your usual mods enabled. Choose **Convert & Export → Converter → Face** or **Body**. For a body, wear the pieces you want to convert. Choose all equipped skin or one piece such as the torso. Click **Scan my face** or **Scan my body**.
-2. **Save.** Check which parts are ready and which have no significant mirrored overlap. Save the new `.pmp` within three minutes. A changed outfit, redraw or collection change may require a fresh scan. Closing the window or leaving the converter cancels pending work.
-3. **Enable.** Click **Open layouts folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
+1. **Scan.** Choose **My character**. Keep your usual mods enabled. Choose **Convert & Export → Face & body conversion → Face** or **Body**. For a body, wear the pieces you want to convert. Choose all equipped skin or one piece such as the torso. Click **Scan my face** or **Scan my body**.
+2. **Save.** Check which parts are ready. Choose a location and save within three minutes. Renaming the PMP file does not change layout detection. A changed outfit, redraw or collection change may require a fresh scan. Closing the window or leaving the converter cancels pending work.
+3. **Enable.** Click **Open saved folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
 4. **Stamp.** Use **Draw** normally. Try different colors on opposite cheeks or shoulders. The new layout remains enabled when you remove your stamps. To go back, disable the conversion and redraw.
-
-A face or body mod can leave an empty mesh with named parts after removing geometry. Sharpie keeps those records in place. It skips a mesh only if it has no vertices, indices or matching expression references and its buffer offsets are valid. Each listed part must belong only to that mesh, have zero indices and pass the offset checks. If an empty part points past the bone map, Sharpie leaves the reference untouched. Each converted detail level still needs a usable skin mesh.
-
-In **Diagnostics**, `emptySkipped` counts the empty meshes left intact and `emptySubmeshes` counts their verified parts. `unusedBoneRanges` counts references beyond the bone map on those empty parts. If the scan says **Ready**, you can save the PMP. If a part still lists geometry, the report gives its mesh and part number, the record in the model’s submesh table and the index count. A stopped scan leaves the original files untouched.
-
-**Recovered at full resolution** means the face or body copy kept the full-size image. Some smaller versions of the base color, normal or mask texture were missing, incomplete or had invalid offsets. Sharpie keeps the consecutive usable levels before the first problem on each map. It copies only whole pixels and compression blocks. If the scan says **Ready**, you can save the PMP. Check the shading when you zoom out. An unreadable full-size image, invalid header or ambiguous material still stops preparation. Original files stay untouched.
 
 To convert both areas, make one PMP per area. Each body package is specific to the equipment models included in the scan. Changing outfits can bring back a mirrored layout. Disable an earlier conversion before regenerating it for a different sculpt, skin or model. If a piece is unsupported, select another piece and retry. Open **Diagnostics** at the bottom of the window to review both scan reports.
 
-**Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves it locally under `%LOCALAPPDATA%\Sharpie Studio\Exports\Layouts`. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
+**Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves the copy in the folder you select. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
 
 ## Diagnostics
 
@@ -134,6 +130,8 @@ For a slow first stamp, compare `pending` (time before placement starts), `rebui
 
 ## What to report
 
+Try a custom path, **New folder**, **Cancel**, then save with a new name. Try that name again and check the first file stays intact. Check **Open saved folder** after each type of export. If you send a screenshot, hide the folder path and personal information.
+
 If you retry a failed scan, check whether it reaches **Ready** and whether the shading changes as you zoom out. Include the last face or body scan from **Diagnostics** if you report a problem.
 
 Try a body mark, a letter on one cheek and a line across the jaw and neck. Check that one undo removes the whole line. With a friend, note the remaining time on an approved mark, enter a venue and check **Marks** again after the redraw. Look for duplicates, missing ink or a restarted timer. Try withdrawing a separate mark while the wearer loads.
@@ -144,7 +142,7 @@ If something disappears, compare the counts retained on return with the current 
 
 ## Downloads
 
-**Testing 0.2.7.14** · [Plugin ZIP](SharpieStudio-0.2.7.14-dist.zip) · [Matching source](SharpieStudio-0.2.7.14-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.8.1** · [Plugin ZIP](SharpieStudio-0.2.8.1-dist.zip) · [Matching source](SharpieStudio-0.2.8.1-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 

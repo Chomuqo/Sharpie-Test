@@ -14,7 +14,7 @@
 | Channel | Build | Which one should I use? |
 | --- | --- | --- |
 | **Official** | [0.2.8.0](release/README.md) | Current Sharpie release for Dalamud API 15. Includes face painting, one-sided layouts and travel fixes. |
-| **Testing** | [0.2.7.14](testing/README.md) | Previous preview. Its features are in Official. The separate feed remains available for testers. |
+| **Testing** | [0.2.8.1](testing/README.md) | Try the new Convert & Export screens and choose a folder and name for each PNG or Penumbra mod. |
 
 Sharpie uses a custom Dalamud repository. **Official** is Sharpie’s regular release channel.
 
