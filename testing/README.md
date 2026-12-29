@@ -1,19 +1,28 @@
-# Sharpie Studio · Testing 0.2.7.14
+<p align="center">
+  <img src="../studio-icon.png" width="64" height="64" alt="Sharpie Studio quill">
+</p>
+<h1 align="center">Sharpie Studio · Testing 0.2.7.14</h1>
+<p align="center">
+  <a href="../README.md#install-in-dalamud">Install</a> ·
+  <a href="../release/README.md">Official guide</a> ·
+  <a href="../README.md#sharing--privacy">Privacy</a> ·
+  <a href="#what-to-report">Test checklist</a> ·
+  <a href="#downloads">Downloads</a>
+</p>
 
-[Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
-
-[Get the update](#get-the-update) · [Face Sync](#face-sync) · [Changing areas](#taking-stamps-into-a-venue) · [Converter](#face-and-body-converter) · [Diagnostics](#diagnostics)
+> [!NOTE]
+> **Official 0.2.8.0 includes this preview.** There is no newer test build on the regular feed. [Read the account risk notice](../README.md) before installing any version.
 
 ## Get the update
 
-**Testing 0.2.7.14 is now in [Official 0.2.8.0](../release/README.md).** Both versions share the same features, sync service and privacy notice. Your settings carry over on the same character and PC.
+- **Moving to Official** · Save your drawing. Use the [regular repository](../README.md#install-in-dalamud), turn off **Receive plugin testing versions** in `/xlplugins` and update to **0.2.8.0**.
+- **Continuing to test** · The [separate testing feed](pluginmaster.json) still serves **0.2.7.14**. The regular repository can offer previews again once a test build is newer than Official.
 
-- **For Official**, save your drawing and use the [regular repository](../README.md#install-in-dalamud). In `/xlplugins`, turn off **Receive plugin testing versions** and update to **0.2.8.0**.
-- **For future tests**, the regular repository will offer the testing option again when a newer preview is available. The [separate testing feed](pluginmaster.json) still serves **0.2.7.14**.
+Keep one copy enabled. Settings carry over on the same character and PC. Reloading ends the current sync session and clears temporary marks.
 
-Keep one copy enabled. Reloading Sharpie ends the current sync session and clears temporary marks.
+[Face Sync](#face-sync) · [Changing areas](#taking-stamps-into-a-venue) · [Converter](#face-and-body-converter) · [Diagnostics](#diagnostics)
 
-**What’s new in 0.2.7.14**
+## What changed in 0.2.7.14
 
 - **Custom face textures.** Sharpie can now paint and convert supported faces with extra identifiers in texture names. If you saw `FACE-BIND-003` or `FACE-BIND-008`, keep the original sculpt enabled, disable any previous Sharpie face conversion and wait for the redraw. Try a small cheek stamp and a fresh scan. Check [Diagnostics](#diagnostics) for **base verified**.
 - **[Face and body converter](#face-and-body-converter).** New PMPs use subfolders so Penumbra’s advanced editor can find the models, materials and textures. You can keep using existing conversions.
