@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
     "LastUpdate": 1798492964,
     "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.8",
+    "TestingAssemblyVersion": "0.2.7.9",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.8-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. Face Sync starts on. Change it in Access for this character. Your existing painting and viewing permissions still apply. Aim at face or body automatically on yourself and compatible friends. Approved marks keep their original timers through area changes while you stay connected. Imports stay local. Open Diagnostics to check targeting and mark counts after travel."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.9-dist.zip",
+    "TestingChangelog": "Save your drawing before updating. Face and body conversion now keeps the full-resolution image when smaller base texture levels are unreadable. If a scan failed with “invalid mip”, try it again in Convert & Export → Converter. For one-sided stamps, save the PMP, enable it above your original mods in Penumbra and redraw. Check shading when zoomed out."
   }
 ]

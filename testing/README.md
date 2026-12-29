@@ -1,4 +1,4 @@
-# Sharpie Studio · Testing 0.2.7.8
+# Sharpie Studio · Testing 0.2.7.9
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
@@ -8,7 +8,9 @@
 
 1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
 2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.8**. Your existing privacy choice carries over on the same character and PC.
+3. Open `/sharpie` and check the title for **Testing 0.2.7.9**. Your existing privacy choice carries over on the same character and PC.
+
+**Previously saw “invalid mip” during a face or body scan?** Try the [converter](#face-and-body-converter) again with your usual mods enabled. Recovery is automatic. For one-sided stamps on a mirrored model, you still need to save the PMP, enable it in Penumbra and redraw. If your existing conversion works, you can keep it.
 
 ## Face Sync
 
@@ -56,7 +58,7 @@ The quick check estimates overlap on the visible model. Some custom materials or
 
 ## Face and body converter
 
-Testing 0.2.7.8 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
+Testing 0.2.7.9 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
 
 | In Convert & Export | What it saves |
 | --- | --- |
@@ -69,6 +71,8 @@ Testing 0.2.7.8 can make a reusable asymmetric face or body mod from supported m
 3. **Enable.** Click **Open layouts folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
 4. **Stamp.** Use **Draw** normally. Try different colors on opposite cheeks or shoulders. The new layout remains enabled when you remove your stamps. To go back, disable the conversion and redraw.
 
+**Recovered at full resolution** means the face or body copy kept the full-size image. Some smaller versions of the base color, normal or mask texture were missing, incomplete or had invalid offsets. Sharpie keeps the consecutive usable levels before the first problem on each map. It copies only whole pixels and compression blocks. If the scan says **Ready**, you can save the PMP. Check the shading when you zoom out. An unreadable full-size image, invalid header or ambiguous material still stops preparation. Original files stay untouched.
+
 To convert both areas, make one PMP per area. Each body package is specific to the equipment models included in the scan. Changing outfits can bring back a mirrored layout. Disable an earlier conversion before regenerating it for a different sculpt, skin or model. If a piece is unsupported, select another piece and retry. Open **Diagnostics** at the bottom of the window to review both scan reports.
 
 **Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves it locally under `%LOCALAPPDATA%\Sharpie Studio\Exports\Layouts`. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
@@ -79,7 +83,11 @@ Open **Diagnostics** at the bottom of **Draw** or **Convert & Export**. Review t
 
 With automatic targeting, `faceUV` and `bodyUV` show separate dimensions and coordinate ranges. They can include nearby triangles hidden behind the selected area. `face=1` means ink reached a face sheet. For a miss, `faceStage` is the last check reached. In converter reports, `border=U`, `V` or `UV` identifies the padded axes. A result of `normalMips=1/11 invalidMip=1` means the full-size normal was retained and its first smaller level was invalid.
 
+In a converter report, `baseMips`, `normalMips` and `maskMips` count the levels kept out of the number declared by the source texture. The index in `invalidMip` starts at zero for the full-size image. For example, `baseMips=7/10 invalidMip=8` can appear on a 256×512 BC7 map. The first seven levels fit both halves of the new layout. Level 7 is already too narrow to copy as whole compression blocks, and level 8 (1×2) failed validation. Each texture is checked independently.
+
 ## What to report
+
+If you retry a failed scan, check whether it reaches **Ready** and whether the shading changes as you zoom out. Include the last face or body scan from **Diagnostics** if you report a problem.
 
 Try a body mark, a letter on one cheek and a line across the jaw and neck. Check that one undo removes the whole line. With a friend, note the remaining time on an approved mark, enter a venue and check **Marks** again after the redraw. Look for duplicates, missing ink or a restarted timer. Try withdrawing a separate mark while the wearer loads.
 
@@ -89,7 +97,7 @@ If something disappears, compare the counts retained on return with the current 
 
 ## Downloads
 
-**Testing 0.2.7.8** · [Plugin ZIP](SharpieStudio-0.2.7.8-dist.zip) · [Matching source](SharpieStudio-0.2.7.8-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.7.9** · [Plugin ZIP](SharpieStudio-0.2.7.9-dist.zip) · [Matching source](SharpieStudio-0.2.7.9-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 

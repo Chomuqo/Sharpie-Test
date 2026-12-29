@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.8",
+    "AssemblyVersion": "0.2.7.9",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.8-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.8-dist.zip",
-    "LastUpdate": 1798513732,
-    "Changelog": "Save your drawing before updating. Face Sync starts on. Change it in Access for this character. Your existing painting and viewing permissions still apply. Aim at face or body automatically on yourself and compatible friends. Approved marks keep their original timers through area changes while you stay connected. Imports stay local. Open Diagnostics to check targeting and mark counts after travel."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.9-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.9-dist.zip",
+    "LastUpdate": 1798515410,
+    "Changelog": "Save your drawing before updating. Face and body conversion now keeps the full-resolution image when smaller base texture levels are unreadable. If a scan failed with “invalid mip”, try it again in Convert & Export → Converter. For one-sided stamps, save the PMP, enable it above your original mods in Penumbra and redraw. Check shading when zoomed out."
   }
 ]
