@@ -1,22 +1,28 @@
 <p align="center">
   <img src="../studio-icon.png" width="64" height="64" alt="Sharpie Studio quill">
 </p>
-<h1 align="center">Sharpie Studio · Testing 0.2.8.1</h1>
+<h1 align="center">Sharpie Studio · Testing 0.2.9.1</h1>
 <p align="center">
-  <a href="../README.md#install-in-dalamud">Install</a> ·
+  <a href="#get-the-update">Install</a> ·
   <a href="../release/README.md">Official guide</a> ·
   <a href="../README.md#sharing--privacy">Privacy</a> ·
   <a href="#what-to-report">Test checklist</a> ·
   <a href="#downloads">Downloads</a>
 </p>
 
-## Choose your channel
+## Get the update
 
-**Official 0.2.9.0 includes these export features.** The [separate Testing feed](pluginmaster.json) stays on **0.2.8.1**. The regular feed offers Official only.
+**Save your drawing first.** Reloading Sharpie clears temporary stamps. In `/xlplugins`, enable **Receive plugin testing versions** for Sharpie Studio on the [regular repository](../README.md#install-in-dalamud) and update. If you already use the [separate Testing feed](pluginmaster.json), update there. Keep one copy enabled. Check that `/sharpie` shows **Testing 0.2.9.1**. Official stays on **0.2.9.0**.
 
-To move to Official, save your drawing first. Use the [regular repository](../README.md#install-in-dalamud), turn off **Receive plugin testing versions** and update in `/xlplugins`. Keep one copy enabled. Reloading Sharpie clears temporary stamps.
+## What’s new in Testing
 
-## Try the new exports
+If you could stamp a face but the conversion stopped at a texture edge, try **Convert & Export → Face & body conversion → Face → Scan my face**. Sharpie now checks how each texture handles its edges. A small crossing can work even if the three maps use different settings. When Sharpie cannot verify a required setting, it stops the conversion and leaves your originals alone.
+
+If your Sharpie layout is already active, a green message tells you where you can draw. You can keep using your existing conversion.
+
+If a friend disappears from **Painting target**, open **Diagnostics** and select **Refresh** while the issue is happening. The **Pairing** section shows the counts at each step from the provider response to the target list.
+
+## Export options
 
 | In Convert & Export | Choose this when you want to… |
 | --- | --- |
@@ -103,6 +109,24 @@ To convert both areas, make one PMP per area. Each body package is specific to t
 
 **Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves the copy in the folder you select. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
 
+### Face converter limits
+
+Sharpie recognizes face textures with identifiers after the map role, such as `_fac_base_12ab34.tex`, `_fac_norm_97cd.tex` and `_fac_mask_v2.tex`. Leave the original files and names in place. Sharpie verifies the primary skin material and matches the declared color map to the live texture. Conflicting sampler assignments still stop the operation. The converter needs one base, one normal and one mask.
+
+Sharpie checks the loaded face at every detail level. It needs a readable face model, one verified primary skin material, three standard maps up to 4096×4096 and access to the active resources. Secondary face-paint coordinates stay intact. Separate eyes, hair, teeth and accessories are excluded.
+
+A face or body mod can leave an empty mesh with named parts after removing geometry. Sharpie keeps those records in place. It skips a mesh only if it has no vertices, indices or matching expression references and its buffer offsets are valid. Each listed part must belong only to that mesh, have zero indices and pass the offset checks. If an empty part points past the bone map, Sharpie leaves the reference untouched. Each converted detail level still needs a usable skin mesh.
+
+In **Diagnostics**, `emptySkipped` counts the empty meshes left intact and `emptySubmeshes` counts their verified parts. `unusedBoneRanges` counts references beyond the bone map on those empty parts. If the scan says **Ready**, you can save the PMP. If a part still lists geometry, the report gives its mesh and part number, the record in the model’s submesh table and the index count. A stopped scan leaves the original files untouched.
+
+- UVs can have rounding errors up to 1/1024. On distant face models only, the converter can snap overshoot of up to 0.28% to the original edge when repeat sampling is unconfirmed. Check for a visible change when zooming out if the report includes `lodEdge=snapped`. Moving a whole texture tile still requires verified repeat sampling on all three maps. Body conversion keeps the same repeat requirement for crossings.
+- On a face, a crossing of up to 5% past the original tile can use a separate border for each map. Repeat copies the opposite edge. Mirror reflects nearby pixels. Clamp extends the last pixel. Sharpie needs a verified mode on both axes of each map. Different modes across the two axes, unknown settings and conflicting bindings cannot authorize the new border. All detail levels, including expression vertices, share one layout.
+- For a compressed map needing a reflected or clamped border, Sharpie decodes the retained levels into BGRA8 pixels in the new PMP. The package can be larger. Maps with repeat borders keep their original compression. Sharpie leaves the source files alone.
+- Borders take extra space. Each affected axis grows by 12.5% on top of the usual two copies. Preparation stops if the output would exceed 8192 pixels on either axis, split a pixel or compressed block at full resolution, or exceed the memory budget. For example, a 4096-pixel-wide map has no room for a horizontal border.
+- **Recovered at full resolution** means the face or body copy kept the full-size image. Some smaller versions of the base color, normal or mask texture were missing, incomplete or had invalid offsets. Sharpie keeps the consecutive usable levels before the first problem on each map. It copies only whole pixels and compression blocks. If the scan says **Ready**, you can save the PMP. Check the shading when you zoom out. An unreadable full-size image, invalid header or ambiguous material still stops preparation. Original files stay untouched.
+
+**Try it in game.** With placement shortcuts enabled, hold **Shift** by default to check the mesh. Place a small asymmetric mark on one cheek, then turn your head. Try a line across the jaw and neck. Check **Marks**, **Convert & Export → Save stamps as PNG** and **Undo last stamp**. Change your face in Glamourer and back. A mark on an incompatible face should stay hidden. Wait for redraw before stamping again.
+
 ## Diagnostics
 
 Open **Diagnostics** at the bottom of **Draw** or **Convert & Export**. The window stays centered while you scroll through the report. **Refresh** takes a new snapshot. **Copy full report** puts the whole snapshot on the clipboard, including lines outside the visible area.
@@ -114,6 +138,8 @@ The report includes the target type, any placement restrictions, the last aimed 
 - **Compatibility summary** shows whether Sharpie found one usable face material and any body skin on your current character. A verified material still needs a usable mesh. A converter scan checks the model and all three maps.
 - **Current face materials** lists each loaded section, the shader category, texture count, binding and any rejection. The usual primary material ends in `_fac_a.mtrl`. Custom names need additional evidence from the active skin, base texture and model. Eye, teeth and accessory labels are hints.
 - **Tagged face maps** indicates that Sharpie recognized an identifier after a face map’s role. Check the primary section for **base verified**. A missing resource or binding (`FACE-BIND-003`) can recover after loading. Conflicting assignments (`FACE-BIND-004`) and unrecognized declarations (`FACE-BIND-008`) need a closer look at the material. Use **Copy full report** to share the result without file names.
+- **Map edges** lists each face texture’s edge mode and the source of the check. **UV edge** shows the affected detail level, mesh, coordinate limits and counts for vertices and expression references. Look for `edgeHandling=per-map` when a new border is prepared.
+- **Pairing** shows which providers responded, how many entries matched players, how many pairs Sharpie linked, how many it found in range and how many other targets appeared. Paint permission is a separate count. If you use only one provider, the other can show **no response**. These counts stay local unless you share the report.
 - **Recent failures** keeps the latest six unsuccessful actions in memory, newest first. A later successful stamp leaves these codes available. Compare the code under **Last face scan** with the current materials after a redraw.
 - **Target at click** shows the selected surface, whether the cursor crossed any projected face triangles, how many face samples got ink and whether a face texture was applied. Sharpie can detect some texture replacements and reattachments while a mark is active. It cannot confirm the pixels you see in game.
 - **Draw changes** are sampled twice a second while Studio is open and checked during conversion. Model, material or texture changes can occur together. Face scans and saves retry missing model or texture data up to five times over about two seconds. A changed scan still requires a rescan. Competing face materials and conflicting samplers block conversion.
@@ -124,7 +150,7 @@ The report includes the target type, any placement restrictions, the last aimed 
 - **Scan details** include the source category, material section, first 16 matching mesh indices, geometry, expression and stream counts, UV overlap samples and skipped empty sections. **Mesh materials** maps the first 24 mesh indices to material slots. **Mesh coverage** counts empty meshes, declared UV channels and bone tables across the model. A stopped scan shows the failing check and the stages reached. Texture sizes, formats and usable levels appear only for maps the converter read. Pieces sharing maps refer to the first converted copy.
 - **Timing** shows the longest measured stamp or conversion stage. The stamp calculation separates texture reads and projection from the remaining worker time. A large frame gap can include unrelated game activity.
 
-With automatic targeting, `faceUV` and `bodyUV` show separate dimensions and coordinate ranges. They can include nearby triangles hidden behind the selected area. `face=1` means ink reached a face sheet. In converter reports, `border=U`, `V` or `UV` identifies the padded axes. A result of `normalMips=1/11 invalidMip=1` means the full-size normal was retained and its first smaller level was invalid.
+With automatic targeting, `faceUV` and `bodyUV` show separate dimensions and coordinate ranges. They can include nearby triangles hidden behind the selected area. `face=1` means ink reached a face sheet. For a miss, `faceStage` is the last check reached. In converter reports, `border=U`, `V` or `UV` identifies the padded axes. A result of `normalMips=1/11 invalidMip=1` means the full-size normal was retained and its first smaller level was invalid.
 
 In a converter report, `baseMips`, `normalMips` and `maskMips` count the levels kept out of the number declared by the source texture. The index in `invalidMip` starts at zero for the full-size image. For example, `baseMips=7/10 invalidMip=8` can appear on a 256×512 BC7 map. The first seven levels fit both halves of the new layout. Level 7 is already too narrow to copy as whole compression blocks, and level 8 (1×2) failed validation. Each texture is checked independently.
 
@@ -132,9 +158,9 @@ For a slow first stamp, compare `pending` (time before placement starts), `rebui
 
 ## What to report
 
-Try a custom path, **New folder**, **Cancel**, then save with a new name. Try that name again and check the first file stays intact. Check **Open saved folder** after each type of export. If you send a screenshot, hide the folder path and personal information.
-
-If you retry a failed scan, check whether it reaches **Ready** and whether the shading changes as you zoom out. Include the last face or body scan from **Diagnostics** if you report a problem.
+1. On a face that previously stopped at **MODEL-UV**, check whether the scan reaches **Ready**. Try a small arrow on one cheek after enabling the new PMP. Blink, smile and zoom out. Check both cheeks for duplicated ink or changes in shading.
+2. Try a previously working face or sculpt and a body stamp. If anything looks different, include **Last face scan** or **Last body scan** and your version.
+3. If a target disappears, compare **Pairing** while the list is empty and after it recovers. Mention whether one or both people saw the problem.
 
 Try a body mark, a letter on one cheek and a line across the jaw and neck. Check that one undo removes the whole line. With a friend, note the remaining time on an approved mark, enter a venue and check **Marks** again after the redraw. Look for duplicates, missing ink or a restarted timer. Try withdrawing a separate mark while the wearer loads.
 
@@ -144,7 +170,7 @@ If something disappears, compare the counts retained on return with the current 
 
 ## Downloads
 
-**Testing 0.2.8.1** · [Plugin ZIP](SharpieStudio-0.2.8.1-dist.zip) · [Matching source](SharpieStudio-0.2.8.1-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.9.1** · [Plugin ZIP](SharpieStudio-0.2.9.1-dist.zip) · [Matching source](SharpieStudio-0.2.9.1-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 
