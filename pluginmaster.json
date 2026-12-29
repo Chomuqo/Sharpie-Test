@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
     "LastUpdate": 1798492964,
     "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.13",
+    "TestingAssemblyVersion": "0.2.7.14",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.13-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. If a sculpt won’t take a stamp or save a conversion, open Diagnostics after the attempt. The report now shows which face materials Sharpie found, why it rejected them and what changed after a redraw. The converter briefly retries missing face data. Rescan if your appearance changed."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.14-dist.zip",
+    "TestingChangelog": "Save your drawing before updating. Sharpie now recognizes supported face textures with extra identifiers in their names. Retry painting or scanning the original sculpt without renaming files. New face and body converter PMPs use subfolders for Penumbra’s editor. Existing conversions can stay installed."
   }
 ]

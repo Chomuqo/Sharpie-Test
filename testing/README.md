@@ -1,4 +1,4 @@
-# Sharpie Studio · Testing 0.2.7.13
+# Sharpie Studio · Testing 0.2.7.14
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
@@ -8,12 +8,12 @@
 
 1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
 2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.13**. Your existing privacy choice carries over on the same character and PC.
+3. Open `/sharpie` and check the title for **Testing 0.2.7.14**. Your existing privacy choice carries over on the same character and PC.
 
-**What’s new in 0.2.7.13**
+**What’s new in 0.2.7.14**
 
-- **[Diagnostics](#diagnostics)** shows the current face materials, why a section was rejected, and what happened when you clicked. It keeps the six most recent failures in memory.
-- **[Face converter](#face-and-body-converter)** briefly retries missing face data during a scan or save. If your appearance changed, wait for the redraw and scan again. If the same sculpt still fails, use **Copy full report** before you rescan.
+- **Custom face textures.** Sharpie can now paint and convert supported faces with extra identifiers in texture names. If you saw `FACE-BIND-003` or `FACE-BIND-008`, keep the original sculpt enabled, disable any previous Sharpie face conversion and wait for the redraw. Try a small cheek stamp and a fresh scan. Check [Diagnostics](#diagnostics) for **base verified**.
+- **[Face and body converter](#face-and-body-converter).** New PMPs use subfolders so Penumbra’s advanced editor can find the models, materials and textures. You can keep using existing conversions.
 
 **Previously saw “invalid mip” during a face or body scan?** Try the [converter](#face-and-body-converter) again with your usual mods enabled. Recovery is automatic. For one-sided stamps on a mirrored model, you still need to save the PMP, enable it in Penumbra and redraw. If your existing conversion works, you can keep it.
 
@@ -64,7 +64,13 @@ The quick check estimates overlap on the visible model. Some custom materials or
 
 ## Face and body converter
 
-Testing 0.2.7.13 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
+New **Face** and **Body** converter PMPs keep `meta.json` at the top and place the model, material and texture files in `chara/` subfolders. This lets Penumbra’s advanced editor index them. The model and material follow their active game paths. The converted textures use private names under the skin’s texture folder. Pieces sharing a converted skin can share one set of maps.
+
+Existing conversions still work. To browse an older conversion in the editor, disable it, let the original mods redraw, then scan and import a fresh PMP. Keep only one conversion active for the same area. Moving files by hand can break the redirects.
+
+Sharpie recognizes face textures with identifiers after the map role, such as `_fac_base_12ab34.tex`, `_fac_norm_97cd.tex` and `_fac_mask_v2.tex`. Leave the original files and names in place. Sharpie verifies the primary skin material and matches the declared color map to the live texture. Conflicting sampler assignments still stop the operation. The converter needs one base, one normal and one mask.
+
+Testing 0.2.7.14 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
 
 | In Convert & Export | What it saves |
 | --- | --- |
@@ -97,6 +103,7 @@ The report includes the target type, any placement restrictions, the last aimed 
 
 - **Compatibility summary** shows whether Sharpie found one usable face material and any body skin on your current character. A verified material still needs a usable mesh. A converter scan checks the model and all three maps.
 - **Current face materials** lists each loaded section, the shader category, texture count, binding and any rejection. The usual primary material ends in `_fac_a.mtrl`. Custom names need additional evidence from the active skin, base texture and model. Eye, teeth and accessory labels are hints.
+- **Tagged face maps** indicates that Sharpie recognized an identifier after a face map’s role. Check the primary section for **base verified**. A missing resource or binding (`FACE-BIND-003`) can recover after loading. Conflicting assignments (`FACE-BIND-004`) and unrecognized declarations (`FACE-BIND-008`) need a closer look at the material. Use **Copy full report** to share the result without file names.
 - **Recent failures** keeps the latest six unsuccessful actions in memory, newest first. A later successful stamp leaves these codes available. Compare the code under **Last face scan** with the current materials after a redraw.
 - **Target at click** shows the selected surface, whether the cursor crossed any projected face triangles, how many face samples got ink and whether a face texture was applied. Sharpie can detect some texture replacements and reattachments while a mark is active. It cannot confirm the pixels you see in game.
 - **Draw changes** are sampled twice a second while Studio is open and checked during conversion. Model, material or texture changes can occur together. Face scans and saves retry missing model or texture data up to five times over about two seconds. A changed scan still requires a rescan. Competing face materials and conflicting samplers block conversion.
@@ -125,7 +132,7 @@ If something disappears, compare the counts retained on return with the current 
 
 ## Downloads
 
-**Testing 0.2.7.13** · [Plugin ZIP](SharpieStudio-0.2.7.13-dist.zip) · [Matching source](SharpieStudio-0.2.7.13-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.7.14** · [Plugin ZIP](SharpieStudio-0.2.7.14-dist.zip) · [Matching source](SharpieStudio-0.2.7.14-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 
