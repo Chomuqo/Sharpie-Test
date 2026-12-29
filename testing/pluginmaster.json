@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.2",
+    "AssemblyVersion": "0.2.7.3",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.2-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.2-dist.zip",
-    "LastUpdate": 1798500252,
-    "Changelog": "Save your drawing before updating. Stamp area defaults to Both on yourself. Face and Both stay local. Choose Body for sharing. For mirrored faces, try Draw → Controls → Check and separate cheeks. Use a dedicated personal Penumbra collection. Other sync plugins may share temporary files. Check their settings first."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.3-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.3-dist.zip",
+    "LastUpdate": 1798502823,
+    "Changelog": "Save your drawing before updating. Separate cheeks supports more face models and textures. Use Draw → Controls → Copy face details even if preparation fails. For slow first stamps, use Draw → Copy details. Face and Both stay local in Sharpie. Use a personal Penumbra collection and check other sync plugins before separating cheeks."
   }
 ]

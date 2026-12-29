@@ -1,16 +1,18 @@
-# Sharpie Studio · Testing 0.2.7.2
+# Sharpie Studio · Testing 0.2.7.3
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
 ## Separate cheeks preview
 
-If a single stamp shows up on both cheeks, the face may use the same texture pixels on each side. Sharpie can flag likely mirroring as you aim. The new **Check and separate cheeks** option lets you try a temporary layout with independent sides. Please help test it on vanilla and modded faces.
+This update supports more face models, including some with small UV rounding errors, extra detail records or short texture names. If a stamp or face check waits in the background queue for more than 250 ms, a backup thread can start it. Only one thread can claim each job.
+
+**New in Controls** · Use **Copy face details** to copy the result of a cheek check, even if it stops before you can stamp. In **Both**, the placement report now shows face and body texture sizes and UV ranges separately.
 
 ### Get the update
 
 1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
 2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.2**. Your existing privacy choice carries over on the same character and PC.
+3. Open `/sharpie` and check the title for **Testing 0.2.7.3**. Your existing privacy choice carries over on the same character and PC.
 
 ### Choose a stamp area
 
@@ -36,11 +38,17 @@ Choose **Body** to share an eligible self-stamp. In **Both**, you can still stam
 
 **Limits.** This preview needs a readable face model, a standard primary skin material and three supported textures up to 4096 × 4096 each. Shared resources, custom materials and unusual UV layouts may prevent conversion. Separate eyes, hair and accessories can cover a mark. Use **Export → UV Artwork** to save eligible ink. Skin Copy cannot install a temporary face layout. A crash may leave unpainted copies in Sharpie’s FacePreview folder.
 
-[Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) with your stamp area, race, clan, face number if known, vanilla or modded layout and the status shown in **Controls**. After a failed click, include **Draw → Copy details**. The report stays on your clipboard until you share it. Leave out player names, private artwork, file paths and full logs.
+### What to report
+
+- **Unsupported face** — Use **Draw → Controls → Copy face details** after the check finishes. Include the face number, race, clan and whether the model or textures are modded. We especially need results for male Highlander faces 1 and 3, male Roegadyn face 4, male Rava and Veena face 2, female Dunesfolk and modded Xaela faces.
+- **Slow first stamp** — In **Draw**, use **Copy details** after the first stamp, then again after the second. Include **Copy face details** if you also tried separation. Male Hellsguard face 2 and male Helions faces 2 and 3 are especially helpful for comparing preparation, redraw and stamp times.
+- **Mirrored body stamps** — This preview changes only the face. Vanilla Lalafell bodies can still mirror stamps.
+
+Both reports stay on your clipboard until you share them. [Report a problem](https://github.com/mendeko/Sharpie-Test/issues/new) without including player names, file paths, private artwork or full logs.
 
 ## Downloads
 
-**Testing 0.2.7.2** · [Plugin ZIP](SharpieStudio-0.2.7.2-dist.zip) · [Matching source](SharpieStudio-0.2.7.2-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.7.3** · [Plugin ZIP](SharpieStudio-0.2.7.3-dist.zip) · [Matching source](SharpieStudio-0.2.7.3-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 
