@@ -8,8 +8,8 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 
 | Channel | Version | Highlights |
 | --- | --- | --- |
-| **Official** | [0.2.7.0](release/README.md) | Improved skin compatibility, redraw recovery and installer shortcuts |
-| **Testing** | [0.2.7.14](testing/README.md) | Sharpie recognizes more custom face texture names. New [face and body conversions](testing/README.md#face-and-body-converter) use folders for Penumbra’s editor. [Get the update](testing/README.md#get-the-update) |
+| **Official** | [0.2.8.0](release/README.md) | Face painting and sync, one-sided face and body conversions, and stamps that keep their timers during travel |
+| **Testing** | [0.2.7.14](testing/README.md) | Included in Official. The separate feed stays available for testers. |
 
 ## Install in Dalamud
 
@@ -22,14 +22,14 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 2. Save any drawing before updating. Open `/xlplugins` and install **Sharpie Studio** by **Mendeko**. Keep only one copy enabled. Leave **Receive plugin testing versions** off for Official.
 3. In game, type `/sharpie`. Choose **Stay offline** to draw right away or review privacy and click **Enable sync**. Choose your character, draw, then click **Stamp**. Press **Esc** to finish placing it.
 
-**Updating from Official 0.2.6.0?** Open `/sharpie` to review privacy once per character. If you already chose on Testing 0.2.6.7, Sharpie remembers that choice on the same PC and profile. Both builds use the same sync service.
+**Updating from Official 0.2.7.0 or Testing 0.2.7.14?** Your privacy choice carries over on the same character and PC. Reloading Sharpie ends your session and clears temporary marks.
 
-## What’s new in 0.2.7.0
+## What’s new in 0.2.8.0
 
-- **Skin compatibility.** Better support for vanilla and modded bodies, including Hrothgar, Roegadyn and Lalafell. Some vanilla layouts still mirror ink on both sides.
-- **Redraws.** Removing a friend’s mark during a skin reload keeps your remaining marks. If a body change hides ink, check **Marks**.
-- **Performance.** Sharpie prepares stamps in the background and uses less temporary memory for some large textures.
-- **Installer.** In `/xlplugins`, **Open** goes to **Draw** and **Settings** opens **Access**. Use `/sharpie` to return to your last tab.
+- **[Face painting and sync](release/README.md#stamping-and-sharing).** Aim at a face or body. Sharpie picks the surface automatically. Face Sync starts on and follows your existing permissions. Turn it off in **Access** to keep new stamps that touch your face local. A saved choice from Testing carries over.
+- **[One-sided stamps](release/README.md#when-stamps-show-on-both-sides).** Seeing the same mark on both cheeks or limbs? Use **Convert & Export → Converter** to make a private Penumbra mod for a supported face or body, including more custom sculpts.
+- **[Changing areas](release/README.md#taking-stamps-into-a-venue).** Approved marks keep their original expiry when you travel during a session.
+- **[Diagnostics](release/README.md#diagnostics).** Check which face material Sharpie found, why a scan stopped or where a stamp landed.
 
 ## In the studio
 
@@ -40,7 +40,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 | **Library** | Save your designs or add **RAWR! Hands Off My Man!** from **Official stamps**. |
 | **Marks** | Remove a stamp on you or withdraw your stamps on others. |
 | **Access** | Set painting permissions, choose viewers or go offline with **Privacy Mode**. |
-| **Export** | Save your own marks as transparent artwork or make an eligible personal skin copy. |
+| **Convert & Export** | Convert a face or body, save your own marks as transparent artwork or make a personal skin copy. |
 
 ## Sharing & Privacy
 
@@ -53,7 +53,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 <details>
 <summary>What leaves my PC?</summary>
 
-Testing 0.2.7.14 includes a short layout code with shared face stamps so viewers can check compatibility. **Face Sync** starts on and remembers your choice per character in **Access**. Your audience and painting permissions still apply. [How Face Sync works](testing/README.md#face-sync)
+Sharpie includes a short layout code with shared face stamps so viewers can check compatibility. **Face Sync** starts on and remembers your choice per character in **Access**. Your audience and painting permissions still apply. [How Face Sync works](release/README.md#who-can-see-a-face-stamp)
 
 Sync sends a character matching code, a connection key, pairing codes, permissions and shared artwork over an encrypted connection. Temporary codes can include nearby PlayerSync or Lightless pairs who do not use Sharpie. Skin textures, sampled tones and imported images stay local to Sharpie.
 
@@ -67,7 +67,7 @@ Cloudflare sees your public IP during sync and official stamp downloads. The dow
 
 ## Official releases
 
-**0.2.7.0** · [Plugin ZIP](release/SharpieStudio-0.2.7.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.7.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
+**0.2.8.0** · [Plugin ZIP](release/SharpieStudio-0.2.8.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.8.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
 
 ### Help improve Sharpie
 

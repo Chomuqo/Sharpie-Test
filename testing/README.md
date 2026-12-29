@@ -6,9 +6,12 @@
 
 ## Get the update
 
-1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
-2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.14**. Your existing privacy choice carries over on the same character and PC.
+**Testing 0.2.7.14 is now in [Official 0.2.8.0](../release/README.md).** Both versions share the same features, sync service and privacy notice. Your settings carry over on the same character and PC.
+
+- **For Official**, save your drawing and use the [regular repository](../README.md#install-in-dalamud). In `/xlplugins`, turn off **Receive plugin testing versions** and update to **0.2.8.0**.
+- **For future tests**, the regular repository will offer the testing option again when a newer preview is available. The [separate testing feed](pluginmaster.json) still serves **0.2.7.14**.
+
+Keep one copy enabled. Reloading Sharpie ends the current sync session and clears temporary marks.
 
 **What’s new in 0.2.7.14**
 

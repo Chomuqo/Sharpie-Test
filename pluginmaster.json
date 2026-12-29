@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.0",
+    "AssemblyVersion": "0.2.8.0",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,13 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
-    "LastUpdate": 1798492964,
-    "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.14",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.14-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. Sharpie now recognizes supported face textures with extra identifiers in their names. Retry painting or scanning the original sculpt without renaming files. New face and body converter PMPs use subfolders for Penumbra’s editor. Existing conversions can stay installed."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.8.0-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.8.0-dist.zip",
+    "LastUpdate": 1798527778,
+    "Changelog": "Save your drawing before updating. Sharpie now targets faces and bodies automatically. Face Sync is on by default and follows your sharing and painting permissions. Change it in Access. Convert & Export can make a personal Penumbra mod for one-sided stamps. Approved stamps keep their timers when you change areas. Open Diagnostics to check a sculpt or stamp."
   }
 ]
