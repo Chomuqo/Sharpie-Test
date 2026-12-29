@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.9",
+    "AssemblyVersion": "0.2.7.10",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.9-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.9-dist.zip",
-    "LastUpdate": 1798515410,
-    "Changelog": "Save your drawing before updating. Face and body conversion now keeps the full-resolution image when smaller base texture levels are unreadable. If a scan failed with “invalid mip”, try it again in Convert & Export → Converter. For one-sided stamps, save the PMP, enable it above your original mods in Penumbra and redraw. Check shading when zoomed out."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.10-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.10-dist.zip",
+    "LastUpdate": 1798519021,
+    "Changelog": "Save your drawing before updating. Diagnostics now stays open at a readable size and shows converter warnings, failed checks, face sync status and timings. The face and body converter can skip verified empty mesh sections. If a modded face failed to scan, rescan it in Convert & Export → Converter. If it still fails, open Diagnostics and copy the full report."
   }
 ]
