@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
     "LastUpdate": 1798492964,
     "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.3",
+    "TestingAssemblyVersion": "0.2.7.4",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.3-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. Separate cheeks supports more face models and textures. Use Draw → Controls → Copy face details even if preparation fails. For slow first stamps, use Draw → Copy details. Face and Both stay local in Sharpie. Use a personal Penumbra collection and check other sync plugins before separating cheeks."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.4-dist.zip",
+    "TestingChangelog": "Save your drawing before updating. Separate cheeks now handles small UV crossings and can keep a valid full-size normal map when a smaller level is damaged. Use a personal Penumbra collection and check other sync plugins first. Finish placement, clear face marks and go to Draw → Controls → Check and separate cheeks. Use Copy face details to report the result. Face and Both stay local in Sharpie."
   }
 ]

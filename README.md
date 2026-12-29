@@ -9,7 +9,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 | Channel | Version | Highlights |
 | --- | --- | --- |
 | **Official** | [0.2.7.0](release/README.md) | Improved skin compatibility, redraw recovery and installer shortcuts |
-| **Testing** | [0.2.7.3](testing/README.md) | Wider face compatibility, copyable face checks and separate face and body UV reports. [How to opt in](testing/README.md#get-the-update) |
+| **Testing** | [0.2.7.4](testing/README.md) | Separate cheeks handles more face layouts and recovers some modded normal maps. [How to opt in](testing/README.md#get-the-update) |
 
 ## Install in Dalamud
 
