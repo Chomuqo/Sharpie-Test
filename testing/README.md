@@ -1,4 +1,4 @@
-# Sharpie Studio · Testing 0.2.7.11
+# Sharpie Studio · Testing 0.2.7.12
 
 [Install Sharpie](../README.md#install-in-dalamud) · [Official guide](../release/README.md) · [Privacy](../README.md#sharing--privacy) · [Downloads](#downloads)
 
@@ -8,12 +8,12 @@
 
 1. Save your drawing. Reloading Sharpie ends the current sync session and clears temporary marks.
 2. Using the [regular repository](../README.md#install-in-dalamud), enable plugin testing in Dalamud. In `/xlplugins`, right-click **Sharpie Studio**, enable **Receive plugin testing versions**, reopen the installer and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled.
-3. Open `/sharpie` and check the title for **Testing 0.2.7.11**. Your existing privacy choice carries over on the same character and PC.
+3. Open `/sharpie` and check the title for **Testing 0.2.7.12**. Your existing privacy choice carries over on the same character and PC.
 
-**What’s new in 0.2.7.11**
+**What’s new in 0.2.7.12**
 
-- **Face and body scans** can now handle empty parts left by some mods. If you saw **empty mesh still declares submeshes**, rescan the original face or outfit with your usual mods enabled. You can leave the model as it is.
-- **[Diagnostics](#diagnostics)** shows how many empty parts Sharpie verified. If a part still lists geometry, the report identifies the part and the conflicting data. If the scan stops, copy the full report.
+- **Face and body scans** can now preserve unused bone references on verified empty parts. If you saw **bone range exceeds the bone map**, rescan your original face or outfit with your usual mods enabled. No model edits are needed.
+- **[Diagnostics](#diagnostics)** shows the first affected part and bone range. If the scan says **Ready**, save the PMP. If it stops, copy the full report.
 
 **Previously saw “invalid mip” during a face or body scan?** Try the [converter](#face-and-body-converter) again with your usual mods enabled. Recovery is automatic. For one-sided stamps on a mirrored model, you still need to save the PMP, enable it in Penumbra and redraw. If your existing conversion works, you can keep it.
 
@@ -64,7 +64,7 @@ The quick check estimates overlap on the visible model. Some custom materials or
 
 ## Face and body converter
 
-Testing 0.2.7.11 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
+Testing 0.2.7.12 can make a reusable asymmetric face or body mod from supported mirrored models. Sharpie does the UV and texture work. You decide whether to enable the result in Penumbra.
 
 | In Convert & Export | What it saves |
 | --- | --- |
@@ -77,9 +77,9 @@ Testing 0.2.7.11 can make a reusable asymmetric face or body mod from supported 
 3. **Enable.** Click **Open layouts folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
 4. **Stamp.** Use **Draw** normally. Try different colors on opposite cheeks or shoulders. The new layout remains enabled when you remove your stamps. To go back, disable the conversion and redraw.
 
-A face or body mod can leave an empty mesh with named parts after removing geometry. Sharpie keeps those records in place. It skips a mesh only if it has no vertices, indices or matching expression references and its buffer offsets are valid. Each listed part must belong only to that mesh, have zero indices and pass the offset and bone range checks. Each converted detail level still needs a usable skin mesh.
+A face or body mod can leave an empty mesh with named parts after removing geometry. Sharpie keeps those records in place. It skips a mesh only if it has no vertices, indices or matching expression references and its buffer offsets are valid. Each listed part must belong only to that mesh, have zero indices and pass the offset checks. If an empty part points past the bone map, Sharpie leaves the reference untouched. Each converted detail level still needs a usable skin mesh.
 
-In **Diagnostics**, `emptySkipped` counts the empty meshes left intact and `emptySubmeshes` counts their verified parts. If a part still lists geometry, the report gives its mesh and part number, the record in the model’s submesh table and the index count. A stopped scan leaves the original files untouched.
+In **Diagnostics**, `emptySkipped` counts the empty meshes left intact and `emptySubmeshes` counts their verified parts. `unusedBoneRanges` counts references beyond the bone map on those empty parts. If the scan says **Ready**, you can save the PMP. If a part still lists geometry, the report gives its mesh and part number, the record in the model’s submesh table and the index count. A stopped scan leaves the original files untouched.
 
 **Recovered at full resolution** means the face or body copy kept the full-size image. Some smaller versions of the base color, normal or mask texture were missing, incomplete or had invalid offsets. Sharpie keeps the consecutive usable levels before the first problem on each map. It copies only whole pixels and compression blocks. If the scan says **Ready**, you can save the PMP. Check the shading when you zoom out. An unreadable full-size image, invalid header or ambiguous material still stops preparation. Original files stay untouched.
 
@@ -119,7 +119,7 @@ If something disappears, compare the counts retained on return with the current 
 
 ## Downloads
 
-**Testing 0.2.7.11** · [Plugin ZIP](SharpieStudio-0.2.7.11-dist.zip) · [Matching source](SharpieStudio-0.2.7.11-source.zip) · [Checksums](SHA256SUMS)
+**Testing 0.2.7.12** · [Plugin ZIP](SharpieStudio-0.2.7.12-dist.zip) · [Matching source](SharpieStudio-0.2.7.12-source.zip) · [Checksums](SHA256SUMS)
 
 The source ZIP includes the guide, tests and build instructions. To return to Official, use the regular repository, turn off **Receive plugin testing versions** and check the installed version in `/xlplugins`.
 

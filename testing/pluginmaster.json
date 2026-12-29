@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.11",
+    "AssemblyVersion": "0.2.7.12",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.11-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.11-dist.zip",
-    "LastUpdate": 1798522892,
-    "Changelog": "Save your drawing before updating. The face and body converter can now handle empty parts left by some mods. If you saw “empty mesh still declares submeshes,” rescan the original in Convert & Export → Converter with your usual mods enabled. If the scan stops, check Diagnostics for the part number and reason."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.12-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.12-dist.zip",
+    "LastUpdate": 1798523513,
+    "Changelog": "Save your drawing before updating. If a face or body scan stopped with “bone range exceeds the bone map”, retry in Convert & Export → Converter with your usual mods enabled. Sharpie now preserves unused bone references on verified empty parts. Diagnostics shows the affected part and bone range."
   }
 ]

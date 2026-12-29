@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
     "LastUpdate": 1798492964,
     "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.11",
+    "TestingAssemblyVersion": "0.2.7.12",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.11-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. The face and body converter can now handle empty parts left by some mods. If you saw “empty mesh still declares submeshes,” rescan the original in Convert & Export → Converter with your usual mods enabled. If the scan stops, check Diagnostics for the part number and reason."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.12-dist.zip",
+    "TestingChangelog": "Save your drawing before updating. If a face or body scan stopped with “bone range exceeds the bone map”, retry in Convert & Export → Converter with your usual mods enabled. Sharpie now preserves unused bone references on verified empty parts. Diagnostics shows the affected part and bone range."
   }
 ]
