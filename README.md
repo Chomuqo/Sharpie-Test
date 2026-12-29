@@ -13,8 +13,8 @@
 
 | Channel | Build | Which one should I use? |
 | --- | --- | --- |
-| **Official** | [0.2.8.0](release/README.md) | Current Sharpie release for Dalamud API 15. Includes face painting, one-sided layouts and travel fixes. |
-| **Testing** | [0.2.8.1](testing/README.md) | Try the new Convert & Export screens and choose a folder and name for each PNG or Penumbra mod. |
+| **Official** | [0.2.9.0](release/README.md) | Includes the new export previews, folder browser and Save As dialog. |
+| **Testing** | [0.2.8.1](testing/README.md) | Available on its separate feed. Official includes this preview’s export features. |
 
 Sharpie uses a custom Dalamud repository. **Official** is Sharpie’s regular release channel.
 
@@ -29,16 +29,17 @@ Sharpie uses a custom Dalamud repository. **Official** is Sharpie’s regular re
 2. **Save your drawing before updating.** In `/xlplugins`, install or update **Sharpie Studio** by **Mendeko**. Leave **Receive plugin testing versions** off for Official. Keep only one copy enabled.
 3. Open `/sharpie`. On first use, choose **Stay offline** or review the privacy notice before enabling sync. In **Draw**, select yourself, draw a shape and choose **Stamp**. Press **Esc** to stop placing it.
 
-Upgrading from Official 0.2.7.0 or Testing 0.2.7.14 preserves your privacy choice on the same character and PC. Reloading the plugin ends the current session and clears temporary marks.
+Your privacy and Face Sync choices carry over from Official 0.2.8.0 and Testing 0.2.8.1 on the same character and PC. Reloading Sharpie ends the current session and clears temporary marks.
 
-## What’s new in 0.2.8.0
+## What’s new in 0.2.9.0
 
-| If you want to… | Start here |
+In **Convert & Export**, choose what you want to save. Each option lets you browse folders, paste a path or create a folder, then name your export. [Open saved folder](release/README.md#choose-where-to-save) takes you to the result.
+
+| Choose | What you get |
 | --- | --- |
-| Paint a cheek, an arm or both | [Draw](release/README.md#stamping-and-sharing) checks the surface under the cursor automatically. |
-| Keep a stamp on just one side | Aim at your own character. If the mark appears twice, try [Convert & Export → Converter](release/README.md#when-stamps-show-on-both-sides). |
-| Take an approved mark into a venue | [Changing areas](release/README.md#taking-stamps-into-a-venue) keeps the original timer running while the wearer stays connected. |
-| Find out why a sculpt won’t take ink | Open [Diagnostics](release/README.md#diagnostics) after a scan or stamp. Check the latest result and any warning. |
+| [Save stamps as PNG](release/README.md#save-stamps-as-png) | Transparent artwork from your own stamps. Save a single drawing or a set of images aligned to your skin textures. |
+| [Export stamped skin](release/README.md#personal-skin-copies) | A new Penumbra mod with your skin and the stamps you have permission to keep. Preview each texture before saving. |
+| [Face & body conversion](release/README.md#when-stamps-show-on-both-sides) | A separate mod to fix mirrored stamps on a supported face or body. Your original files stay untouched. |
 
 **Using the converter?** Keep the original mods enabled. Save the new package, import it into your personal Penumbra collection at a higher priority, enable it and redraw. Check for **Sharpie layout** in Diagnostics. Each face or body conversion is a private copy. Only copy resources you have permission to use. Other sync plugins may share installed files.
 
@@ -69,7 +70,7 @@ Cloudflare sees the public IP address during sync and official stamp downloads. 
 
 ## Official releases
 
-**0.2.8.0** · [Plugin ZIP](release/SharpieStudio-0.2.8.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.8.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
+**0.2.9.0** · [Plugin ZIP](release/SharpieStudio-0.2.9.0-dist.zip) · [Matching source](release/SharpieStudio-0.2.9.0-source.zip) · [Checksums](release/SHA256SUMS) · [Build instructions](release/README.md#build-and-verify)
 
 ## Report a problem
 

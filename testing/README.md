@@ -10,9 +10,11 @@
   <a href="#downloads">Downloads</a>
 </p>
 
-## Get the update
+## Choose your channel
 
-**Save your drawing first.** Reloading Sharpie clears temporary stamps. In `/xlplugins`, enable **Receive plugin testing versions** for Sharpie Studio on the [regular repository](../README.md#install-in-dalamud) and update. If you already use the [separate testing feed](pluginmaster.json), update there. Keep one copy enabled. Check that `/sharpie` shows **Testing 0.2.8.1**. Official stays on **0.2.8.0**.
+**Official 0.2.9.0 includes these export features.** The [separate Testing feed](pluginmaster.json) stays on **0.2.8.1**. The regular feed offers Official only.
+
+To move to Official, save your drawing first. Use the [regular repository](../README.md#install-in-dalamud), turn off **Receive plugin testing versions** and update in `/xlplugins`. Keep one copy enabled. Reloading Sharpie clears temporary stamps.
 
 ## Try the new exports
 

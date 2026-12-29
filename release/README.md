@@ -1,15 +1,17 @@
-# Sharpie Studio 0.2.8.0
+# Sharpie Studio 0.2.9.0
 
 **Sharpie Studio © 2026 Mendeko** · [GNU AGPLv3](../LICENSE) · [Release notice](../NOTICE.md)
 
-## What’s new in 0.2.8.0
+## Choose where to save
 
-Save your drawing before updating. Reloading Sharpie clears temporary stamps. Your privacy choice from Official 0.2.7.0 or Testing 0.2.7.14 carries over on the same character and PC.
+Save your drawing before updating. Reloading Sharpie clears temporary stamps. Your privacy and Face Sync choices from Official 0.2.8.0 or Testing 0.2.8.1 carry over on the same character and PC.
 
-- **Face painting.** Aim at a face or body in Draw. Sharpie picks the surface automatically. Use **Access → Face Sync** to control sharing of new face stamps. It starts on and follows your existing permissions. You can still draw offline.
-- **One-sided stamps.** If a stamp appears on both cheeks or limbs, use **Convert & Export → Converter** to make a personal Penumbra mod for a supported face or body. Keep your original mods enabled.
-- **Changing areas.** Approved stamps keep their original time remaining when you travel within a session. The timer continues during loading.
-- **Diagnostics.** Review face materials, scan results and placement details in one window. The report stays on your PC unless you choose to share it.
+In **Convert & Export**, choose **Save stamps as PNG**, **Export stamped skin** or **Face & body conversion**. Each opens **Save As** when you’re ready to save. Conversions help when a stamp appears on both sides. They create separate Penumbra mods and leave your source files untouched.
+
+1. Browse with the shortcuts, drives, **Back** and **Up**, or paste a full folder path into **Save in**. Choose **Go** to see its subfolders.
+2. To make a folder, select **New folder**, enter its name and choose **Create & open**. This creates the folder immediately. Cancelling the export leaves that folder in place.
+3. Enter a file name. Sharpie adds the extension. If you export more than one PNG, name the new folder for the set. If a name is taken, choose another. **Cancel** closes the dialog without exporting.
+4. Click **Save**, then **Open saved folder**. The last location is kept in memory for the current session. Choose a private location for personal mods. Your folder path stays out of the package and Diagnostics.
 
 ## When stamps show on both sides
 
@@ -19,7 +21,7 @@ Select your own character in **Draw** and aim at a cheek, shoulder, hand, leg or
 | --- | --- |
 | **This face may mirror stamps** | Choose **Convert face** to open the face converter. |
 | **Torso**, **Hands**, **Legs** or **Feet** may mirror stamps | Choose **Convert body** to open the body converter with that piece selected. |
-| **Sharpie layout active** in green | Stamp normally. To keep selected marks, use **Convert & Export → Skin copy** and keep the conversion enabled underneath it. |
+| **Sharpie layout active** in green | Stamp normally. To keep selected marks, use **Convert & Export → Export stamped skin** and keep the conversion enabled underneath it. |
 | **Naturally asymmetric** | The check found no shared samples between sides. Try a small letter on one side. |
 | **One-sided stamps** | Open **Face converter** or **Body converter** to check manually. The general body shortcut selects **All equipped skin**. |
 
@@ -27,7 +29,7 @@ The tip follows the surface you aim at. Move back to Draw to click the shortcut.
 
 The quick check estimates overlap on the visible model. Some custom materials or hidden areas may give no hint. Use a manual scan if you still see a duplicate. The converter checks all detail levels and maps before offering a package.
 
-## Make one-sided stamps with Convert & Export → Converter
+## Make one-sided stamps with Convert & Export → Face & body conversion
 
 New **Face** and **Body** converter PMPs keep `meta.json` at the top and place the model, material and texture files in `chara/` subfolders. This lets Penumbra’s advanced editor index them. The model and material follow their active game paths. The converted textures use private names under the skin’s texture folder. Pieces sharing a converted skin can share one set of maps.
 
@@ -37,18 +39,18 @@ If a previous scan stopped at **bone range exceeds the bone map** or **empty mes
 
 | In Convert & Export | What it saves |
 | --- | --- |
-| **UV Artwork** | Your own ink on a transparent PNG |
-| **Skin copy** | Your skin with selected, permitted stamps baked into a PMP |
-| **Converter** | A private PMP with a remapped model, material and textures, without any Sharpie marks |
+| **Save stamps as PNG** | Your own ink on a transparent PNG |
+| **Export stamped skin** | Your skin with selected, permitted stamps baked into a PMP |
+| **Face & body conversion** | A private PMP with a remapped model, material and textures, without any Sharpie marks |
 
-1. **Scan.** Choose **My character**. Keep your usual mods enabled. Choose **Convert & Export → Converter → Face** or **Body**. For a body, wear the pieces you want to convert. Choose all equipped skin or one piece such as the torso. Click **Scan my face** or **Scan my body**.
-2. **Save.** Check which parts are ready and which have no significant mirrored overlap. Save the new `.pmp` within three minutes. A changed outfit, redraw or collection change may require a fresh scan. Closing the window or leaving the converter cancels pending work.
-3. **Enable.** Click **Open layouts folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
+1. **Scan.** Choose **My character**. Keep your usual mods enabled. Choose **Convert & Export → Face & body conversion → Face** or **Body**. For a body, wear the pieces you want to convert. Choose all equipped skin or one piece such as the torso. Click **Scan my face** or **Scan my body**.
+2. **Save.** Check which parts are ready. Choose a location and save within three minutes. Renaming the PMP file does not change layout detection. A changed outfit, redraw or collection change may require a fresh scan. Closing the window or leaving the converter cancels pending work.
+3. **Enable.** Click **Open saved folder**. In Penumbra, import the PMP and enable it only for your personal collection. Keep the original mods enabled and give the conversion higher priority. Redraw once and wait for it to finish.
 4. **Stamp.** Use **Draw** normally. Try different colors on opposite cheeks or shoulders. The new layout remains enabled when you remove your stamps. To go back, disable the conversion and redraw.
 
 To convert both areas, make one PMP per area. Each body package is specific to the equipment models included in the scan. Changing outfits can bring back a mirrored layout. Disable an earlier conversion before regenerating it for a different sculpt, skin or model. If a piece is unsupported, select another piece and retry. Open **Diagnostics** at the bottom of the window to review both scan reports.
 
-**Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves it locally under `%LOCALAPPDATA%\Sharpie Studio\Exports\Layouts`. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
+**Personal use only.** The package includes copies of game or mod resources. Use only assets you have permission to copy. Keep it private. Sharpie saves the copy in the folder you select. Sharpie does not install the package, change a collection, force a redraw or upload the converted assets. Other sync plugins may share installed files. A viewer using a different body layout may see different stamp placement.
 
 ## Stamping and sharing
 
@@ -69,7 +71,7 @@ If access changes while you aim, start placement again. Turning Face Sync on doe
 
 Your audience settings determine who may see stamps on you. Sharpie sends the projected ink and a short layout code. Models, skin, makeup and conversion packages stay on your PC in Sharpie. A viewer can see a converted face stamp when their loaded layout matches, even if local file names differ.
 
-If one person sees the original face and another sees a conversion, Sharpie hides the affected stamp, including any connected body piece, until the layout matches. A different layout on the wearer can cancel a pending placement. Unrelated body stamps can still show. For a mirrored face, use **Convert & Export → Converter** to make a reusable layout for one-sided stamps. Import and enable the PMP in Penumbra and redraw once. Stamping and viewing artwork do not trigger a Penumbra redraw.
+If one person sees the original face and another sees a conversion, Sharpie hides the affected stamp, including any connected body piece, until the layout matches. A different layout on the wearer can cancel a pending placement. Unrelated body stamps can still show. For a mirrored face, use **Convert & Export → Face & body conversion** to make a reusable layout for one-sided stamps. Import and enable the PMP in Penumbra and redraw once. Stamping and viewing artwork do not trigger a Penumbra redraw.
 
 ### Taking stamps into a venue
 
@@ -93,7 +95,7 @@ In **Diagnostics**, `emptySkipped` counts the empty meshes left intact and `empt
 - Borders take extra space. Each affected axis grows by 12.5% on top of the usual two copies. Preparation stops if the output would exceed 8192 pixels on either axis, split a pixel or compressed block at full resolution, or exceed the memory budget. For example, a 4096-pixel-wide map has no room for a horizontal border.
 - **Recovered at full resolution** means the face or body copy kept the full-size image. Some smaller versions of the base color, normal or mask texture were missing, incomplete or had invalid offsets. Sharpie keeps the consecutive usable levels before the first problem on each map. It copies only whole pixels and compression blocks. If the scan says **Ready**, you can save the PMP. Check the shading when you zoom out. An unreadable full-size image, invalid header or ambiguous material still stops preparation. Original files stay untouched.
 
-**Try it in game.** With placement shortcuts enabled, hold **Shift** by default to check the mesh. Place a small asymmetric mark on one cheek, then turn your head. Try a line across the jaw and neck. Check **Marks**, **Convert & Export → UV Artwork** and **Undo last stamp**. Change your face in Glamourer and back. A mark on an incompatible face should stay hidden. Wait for redraw before stamping again.
+**Try it in game.** With placement shortcuts enabled, hold **Shift** by default to check the mesh. Place a small asymmetric mark on one cheek, then turn your head. Try a line across the jaw and neck. Check **Marks**, **Convert & Export → Save stamps as PNG** and **Undo last stamp**. Change your face in Glamourer and back. A mark on an incompatible face should stay hidden. Wait for redraw before stamping again.
 
 ### Diagnostics
 
@@ -130,13 +132,13 @@ For a slow first stamp, compare `pending` (time before placement starts), `rebui
 
 **Changing bodies.** Your header follows the drawn character when that information is available. If Sharpie detects a change in the body or skin mapping, affected marks stay listed in **Marks** as **Hidden on this body** or **Partly hidden**. Return to the original appearance to see eligible ink again. You can remove hidden marks and any timer keeps running. A redraw does not send another stamp.
 
-**Limits.** These checks use the drawn model, declared skin texture, material variant and sampler settings. A compatible replacement can sometimes hide a mark. Two different layouts can also look identical to these checks. A received mark is associated with the first body on which this client successfully displays it. Different Penumbra collections can still show different results. Sharpie does not convert stamps between body layouts. Some vanilla bodies, including Lalafell, use the same texture coordinates on both sides. A stamp can appear mirrored there. For one-sided stamps, use **Convert & Export → Converter → Body** on supported equipment.
+**Limits.** These checks use the drawn model, declared skin texture, material variant and sampler settings. A compatible replacement can sometimes hide a mark. Two different layouts can also look identical to these checks. A received mark is associated with the first body on which this client successfully displays it. Different Penumbra collections can still show different results. Sharpie does not convert stamps between body layouts. Some vanilla bodies, including Lalafell, use the same texture coordinates on both sides. A stamp can appear mirrored there. For one-sided stamps, use **Convert & Export → Face & body conversion → Body** on supported equipment.
 
 **Large textures.** Sharpie prepares the stamp in the background and limits temporary ink storage to the affected area where possible. It still needs to read and upload the skin. Wait for confirmation between clicks.
 
 **Troubleshooting.** After a placement attempt, use **Draw → Diagnostics → Copy full report** at the bottom of the window. The stamp section includes the version, placement stage, texture dimensions, coordinate ranges, how the sampler was identified, the pixel source, skipped hair sections, sample counts, input mode and timings. Copying puts it on your clipboard. Sharpie does not send it. No character names, file paths, keys or artwork are included.
 
-**Version check.** Official 0.2.8.0 uses the same body sync format as Official 0.2.7.0. Face Sync needs a compatible service and clients. Older versions can still exchange ordinary body stamps. Reloading the plugin ends the current session.
+**Version check.** Official 0.2.9.0 uses the same body sync format as Official 0.2.7.0. Face Sync needs a compatible service and clients. Older versions can still exchange ordinary body stamps. Reloading the plugin ends the current session.
 
 **Try it with a friend.** Place a stamp with permission, wait for acceptance and have the artist leave the area. Have the connected wearer enter a venue, then meet up again. When the artist comes back, let the character finish loading. Check that the stamp stays visible, appears once under **Marks** and has its original time left. Remove it and check that it stays gone after another redraw.
 
@@ -178,8 +180,8 @@ The sync service delivers eligible projected artwork. Sharpie applies import res
    https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/pluginmaster.json
    ```
 
-2. In `/xlplugins`, install or update **Sharpie Studio** by **Mendeko**. To stay on Official, turn off **Receive plugin testing versions**. If you previously used the separate testing feed, switch to the regular address above. Keep one copy enabled.
-3. Once your character is in the world, type `/sharpie` and check the title for **0.2.8.0**. Use the arrow beside **X** to collapse the window. You can continue placing a stamp while collapsed. Press **Esc** while aiming in the game world to stop.
+2. In `/xlplugins`, install or update **Sharpie Studio** by **Mendeko**. Use the regular repository above and turn off **Receive plugin testing versions** for Official. If you use the separate Testing feed, switch to the regular address to receive Official updates. Keep one copy enabled.
+3. Once your character is in the world, type `/sharpie` and check the title for **0.2.9.0**. Use the arrow beside **X** to collapse the window. You can continue placing a stamp while collapsed. Press **Esc** while aiming in the game world to stop.
 
 Studio starts closed. Type `/sharpie` to return to your last tab with your last layout, collapsed or expanded. Type it again or click **X** to close. Studio hides during area changes. Logging out or reloading the plugin closes it until you open it again.
 
@@ -211,17 +213,17 @@ With the option on, Sharpie sends temporary codes for your blocked players to th
 
 Changes can affect existing shared marks immediately. Previously private self-stamps are never replayed. Imports always stay private. Choosing a viewer grants no permission to paint.
 
-Official 0.2.8.0 and Testing 0.2.7.14 share the same sync service. If a friend is missing, compare version numbers and check that both players enabled sync.
+Official 0.2.9.0 and Testing 0.2.8.1 share the same sync service. If a friend is missing, compare version numbers and check that both players enabled sync.
 
-## UV Artwork Export
+## Save stamps as PNG
 
-1. Place a stamp on yourself. Under **Marks → You → By You**, click **Export PNG** beside it. You can also open **Convert & Export → UV Artwork** and select your stamps.
-2. Choose **Mapped PNG** for the transparent layer at its original position and texture dimensions. The placement can look split where it wraps around the body. Lay the PNG over a matching UV layout without cropping, scaling or flipping it.
+1. Place a stamp on yourself. Under **Marks → You → By You**, click **Export PNG** beside it. You can also open **Convert & Export → Save stamps as PNG** and select your stamps.
+2. Choose **As placed** for the transparent layer at its original position and texture dimensions. The placement can look split where it wraps around the body. Lay the PNG over a matching UV layout without cropping, scaling or flipping it.
 3. Select more stamps to combine them in the order you painted them. Each affected texture sheet gets its own file, such as `Face.png`, `Body.png` or `Legs.png`. Use **Next sheet** to check the previews. The checkerboard shows transparency.
-4. For a single stamp, **Original PNG** gives you the visible 384 × 384 artwork as stamped, including Shade boost and before wrapping. This is the Studio canvas. To keep a larger imported source, keep the original image file.
-5. Save and click **Open saved PNG folder**. Each save creates a new folder under `%LOCALAPPDATA%\Sharpie Studio\Exports\Artwork`.
+4. For a single stamp, **Original drawing** gives you the visible 384 × 384 artwork as stamped, including Shade boost and before wrapping. This is the Studio canvas. To keep a larger imported source, keep the original image file.
+5. Choose a name and location. One sheet saves as one file. For multiple sheets, choose a new folder name. Click **Open saved folder** to find the result.
 
-PNG export works offline. It uses your current self-stamps and never adds the paper, underlying skin or other artists’ marks. Save while the mark is still present. A saved PNG stays on disk when you remove the stamp. The existing **Skin copy · PMP** option has separate permissions.
+PNG export works offline. It uses your current self-stamps and never adds the paper, underlying skin or other artists’ marks. Save while the mark is still present. A saved PNG stays on disk when you remove the stamp. The existing **Export stamped skin** option has separate permissions.
 
 ## Photo and shading tools
 
@@ -279,7 +281,7 @@ If a stamp stays in **Marks** but disappears from the skin, let the redraw finis
 
 ## Personal skin copies
 
-For someone else's stamp, the artist must enable **Let others keep new marks** before placing it. Select yourself and choose marks under **Convert & Export → Skin copy · PMP**. Preview the affected textures and save a new numbered PMP. **Open exports folder** opens `%LOCALAPPDATA%\Sharpie Studio\Exports`. Studio leaves the original and prior copies untouched. Only supported game textures and verified installed Penumbra skins for your own character are eligible. Sync caches and other players’ skins are excluded.
+For someone else's stamp, the artist must enable **Let others keep new marks** before placing it. Select yourself and choose marks under **Convert & Export → Export stamped skin**. Review the flat texture preview, then choose **Save stamped skin as .pmp…**. Enter a file name you’re comfortable seeing as the mod name in Penumbra. Click **Open saved folder** to find the new copy. Studio leaves the original and prior copies untouched. Only supported game textures and verified installed Penumbra skins for your own character are eligible. Sync caches and other players’ skins are excluded.
 
 Each PMP contains a full personal diffuse texture. Use art and skins you have permission to use. Keep the package private. Import it as a new mod into your personal Penumbra collection. Leave your base skin enabled and give the copy higher priority. Clear live stamps to avoid double application. Check what your other plugins sync before enabling it. Disable the copy to return to the base skin.
 
@@ -332,6 +334,6 @@ Each body holds up to 13 marks, including pending artwork. The sync service supp
 
 Use Bash with .NET SDK 10, NuGet package access or a populated cache, curl, sha256sum, zip and unzip. Set DALAMUD_HOME to an absolute directory containing matching Dalamud API 15 files, or the script will download and verify the pinned distribution. Run `bash build.sh` from the extracted folder. The out folder receives the compiled plugin, its manifest, license notices, a distribution ZIP and checksums. The packaged plugin uses a fixed revision of the quill icon. The installed plugin shows the /sharpie command in Dalamud’s command list.
 
-The offline checks use generated test data and simulated events. They build and reread face and body PMP archives, verify private material references and shared texture sheets, project stamps on both sides, and check cancellation and changed equipment. They cover doubled face textures, repeated borders, recovery of lower base, normal and mask levels, duplicated seam vertices, expression replacements across detail levels, original and converted projections, layout matching, mixed face and body packets and privacy checks. They exercise face material selection, joint transforms, cross-sheet painting, local privacy, export and redraw handling. Live facial animations and mod compatibility still need in-game verification. No live sync calls are made. They check automatic targeting, saved Face Sync choices, approvals and withdrawals during travel, original deadlines, startup, installer buttons, command handling, loading screens, logout, placement, scaling, rotation, controls, texture sharing, redraw detection, body slot selection after a skin change, UV seams, resampling, image transforms, saved ink, permissions, request behavior, mark management, message encoding and TEX/PMP output. Live testing still needs FFXIV, Windows audio, actual pairing, the service and Penumbra. Try a rotated asymmetric mark on yourself first. Then test an incoming request with the main window closed, review a deferred request and try a new skin copy.
+The offline checks use generated test data and simulated events. They cover browsing folders, custom filenames, invalid paths, cancelled conversions and simultaneous saves. They build and reread face and body PMP archives, verify private material references and shared texture sheets, project stamps on both sides, and check cancellation and changed equipment. They cover doubled face textures, repeated borders, recovery of lower base, normal and mask levels, duplicated seam vertices, expression replacements across detail levels, original and converted projections, layout matching, mixed face and body packets and privacy checks. They exercise face material selection, joint transforms, cross-sheet painting, local privacy, export and redraw handling. Live facial animations and mod compatibility still need in-game verification. No live sync calls are made. They check automatic targeting, saved Face Sync choices, approvals and withdrawals during travel, original deadlines, startup, installer buttons, command handling, loading screens, logout, placement, scaling, rotation, controls, texture sharing, redraw detection, body slot selection after a skin change, UV seams, resampling, image transforms, saved ink, permissions, request behavior, mark management, message encoding and TEX/PMP output. Live testing still needs FFXIV, Windows audio, actual pairing, the service and Penumbra. Try a rotated asymmetric mark on yourself first. Then test an incoming request with the main window closed, review a deferred request and try a new skin copy.
 
 Back up your INK2 files before using versions older than 0.2.5.0. Those versions skip INK2 files and may have different import restrictions. See [LICENSE](../LICENSE) and [the release notice](../NOTICE.md) for redistribution information.
