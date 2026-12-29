@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.12",
+    "AssemblyVersion": "0.2.7.13",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.12-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.12-dist.zip",
-    "LastUpdate": 1798523513,
-    "Changelog": "Save your drawing before updating. If a face or body scan stopped with “bone range exceeds the bone map”, retry in Convert & Export → Converter with your usual mods enabled. Sharpie now preserves unused bone references on verified empty parts. Diagnostics shows the affected part and bone range."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.13-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.13-dist.zip",
+    "LastUpdate": 1798525488,
+    "Changelog": "Save your drawing before updating. If a sculpt won’t take a stamp or save a conversion, open Diagnostics after the attempt. The report now shows which face materials Sharpie found, why it rejected them and what changed after a redraw. The converter briefly retries missing face data. Rescan if your appearance changed."
   }
 ]
