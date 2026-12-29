@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.4",
+    "AssemblyVersion": "0.2.7.5",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.4-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.4-dist.zip",
-    "LastUpdate": 1798504266,
-    "Changelog": "Save your drawing before updating. Separate cheeks now handles small UV crossings and can keep a valid full-size normal map when a smaller level is damaged. Use a personal Penumbra collection and check other sync plugins first. Finish placement, clear face marks and go to Draw → Controls → Check and separate cheeks. Use Copy face details to report the result. Face and Both stay local in Sharpie."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.5-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.5-dist.zip",
+    "LastUpdate": 1798505725,
+    "Changelog": "Save your drawing before updating. New in Export → Converter, scan your face or equipped body pieces and save a private Penumbra mod for one-sided stamps on supported layouts. Enable it above the original mods in your personal collection. Check other sync plugins before enabling it. Use Copy scan details to report problems. Face and Both stamps stay local in Sharpie."
   }
 ]

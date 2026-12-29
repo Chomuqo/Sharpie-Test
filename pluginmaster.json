@@ -24,9 +24,9 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/release/SharpieStudio-0.2.7.0-dist.zip",
     "LastUpdate": 1798492964,
     "Changelog": "Save your drawing before updating. Open /sharpie to review privacy once per character. Your choice from Testing 0.2.6.7 carries over. This release improves skin compatibility, keeps remaining marks during redraws and reduces memory use on some skins. In /xlplugins, Open goes to Draw and Settings opens Access.",
-    "TestingAssemblyVersion": "0.2.7.4",
+    "TestingAssemblyVersion": "0.2.7.5",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.4-dist.zip",
-    "TestingChangelog": "Save your drawing before updating. Separate cheeks now handles small UV crossings and can keep a valid full-size normal map when a smaller level is damaged. Use a personal Penumbra collection and check other sync plugins first. Finish placement, clear face marks and go to Draw → Controls → Check and separate cheeks. Use Copy face details to report the result. Face and Both stay local in Sharpie."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.5-dist.zip",
+    "TestingChangelog": "Save your drawing before updating. New in Export → Converter, scan your face or equipped body pieces and save a private Penumbra mod for one-sided stamps on supported layouts. Enable it above the original mods in your personal collection. Check other sync plugins before enabling it. Use Copy scan details to report problems. Face and Both stamps stay local in Sharpie."
   }
 ]
