@@ -9,7 +9,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 | Channel | Version | Highlights |
 | --- | --- | --- |
 | **Official** | [0.2.7.0](release/README.md) | Improved skin compatibility, redraw recovery and installer shortcuts |
-| **Testing** | [0.2.7.7](testing/README.md) | [Face sync](testing/README.md#face-sync), one-sided face and body layouts, and combined diagnostics. [Get the update](testing/README.md#get-the-update) |
+| **Testing** | [0.2.7.8](testing/README.md) | [Face Sync](testing/README.md#face-sync) starts on. Aim at face or body automatically and [keep approved stamps when changing areas](testing/README.md#taking-stamps-into-a-venue). [Get the update](testing/README.md#get-the-update) |
 
 ## Install in Dalamud
 
@@ -53,7 +53,7 @@ Draw a stamp in FFXIV, place it on your character or share it with a friend. Imp
 <details>
 <summary>What leaves my PC?</summary>
 
-Testing 0.2.7.7 adds a short layout code to shared face stamps so viewers can check compatibility. Face sharing starts off each session. [How face sync works](testing/README.md#face-sync)
+Testing 0.2.7.8 includes a short layout code with shared face stamps so viewers can check compatibility. **Face Sync** starts on and remembers your choice per character in **Access**. Your audience and painting permissions still apply. [How Face Sync works](testing/README.md#face-sync)
 
 Sync sends a character matching code, a connection key, pairing codes, permissions and shared artwork over an encrypted connection. Temporary codes can include nearby PlayerSync or Lightless pairs who do not use Sharpie. Skin textures, sampled tones and imported images stay local to Sharpie.
 

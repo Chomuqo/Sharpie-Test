@@ -3,7 +3,7 @@
     "Author": "Mendeko",
     "Name": "Sharpie Studio",
     "InternalName": "SharpieStudio",
-    "AssemblyVersion": "0.2.7.7",
+    "AssemblyVersion": "0.2.7.8",
     "Description": "Share drawings with friends. Imported images stay on your own character.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/mendeko/Sharpie-Test",
@@ -20,9 +20,9 @@
     "Punchline": "Create and share stamps with nearby friends.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/studio-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.7-dist.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.7-dist.zip",
-    "LastUpdate": 1798510398,
-    "Changelog": "Save your drawing before updating. Share new Face and Both stamps through Access → Face sync for this session. It starts off each time you connect. Both players must opt in to paint each other’s faces. Imports and earlier private stamps stay local. Use Convert & Export for one-sided layouts and Diagnostics in Draw or Convert & Export for reports. The temporary cheek preview is retired."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.8-dist.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mendeko/Sharpie-Test/main/testing/SharpieStudio-0.2.7.8-dist.zip",
+    "LastUpdate": 1798513732,
+    "Changelog": "Save your drawing before updating. Face Sync starts on. Change it in Access for this character. Your existing painting and viewing permissions still apply. Aim at face or body automatically on yourself and compatible friends. Approved marks keep their original timers through area changes while you stay connected. Imports stay local. Open Diagnostics to check targeting and mark counts after travel."
   }
 ]
