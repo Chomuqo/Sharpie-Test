@@ -16,8 +16,7 @@
 | **Official** | [0.2.8.0](release/README.md) | Current Sharpie release for Dalamud API 15. Includes face painting, one-sided layouts and travel fixes. |
 | **Testing** | [0.2.7.14](testing/README.md) | Previous preview. Its features are in Official. The separate feed remains available for testers. |
 
-> [!IMPORTANT]
-> Sharpie is a third-party plugin distributed through a custom repository. “Official” means the project’s release channel. [Dalamud’s main repository review](https://dalamud.dev/plugin-publishing/approval-process/) does not cover custom feeds. [Square Enix prohibits unauthorized mods](https://support.na.square-enix.com/rule.php?id=5382&la=1&tag=users_en). Using them can lead to account suspension or a permanent ban. Drawing offline in Sharpie still uses a game plugin.
+Sharpie uses a custom Dalamud repository. **Official** is Sharpie’s regular release channel.
 
 ## Install in Dalamud
 

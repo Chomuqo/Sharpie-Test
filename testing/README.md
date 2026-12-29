@@ -11,7 +11,7 @@
 </p>
 
 > [!NOTE]
-> **Official 0.2.8.0 includes this preview.** There is no newer test build on the regular feed. [Read the account risk notice](../README.md) before installing any version.
+> **Official 0.2.8.0 includes this preview.** There is no newer test build on the regular feed.
 
 ## Get the update
 
